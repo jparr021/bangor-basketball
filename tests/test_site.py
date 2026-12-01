@@ -46,6 +46,7 @@ class BuiltSite(unittest.TestCase):
             self.assertIn('class="card story game-story"', html)
             self.assertIn(head["title"].replace("'", "&#39;"), html)
             self.assertNotIn('game-recap auto', html)
+            self.assertNotIn("QUOTE TO CONFIRM", html.upper())  # unapproved quotes never reach the page
 
     def test_every_season_on_file_has_a_page(self):
         with open(os.path.join(ROOT, "data", "games.csv")) as f:

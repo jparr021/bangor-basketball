@@ -12,6 +12,19 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 
 from sitegen import common  # noqa: E402
 
+
+class UnconfirmedQuotes(unittest.TestCase):
+    def test_quote_waiting_for_approval_is_left_off_the_page(self):
+        import tempfile
+        from sitegen.data import load_story
+        with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False) as f:
+            f.write('date: 2026-12-03\ntitle: T\n---\nOne.\n'
+                    'QUOTE TO CONFIRM: "We played hard," said head coach Nick Meacham.\nTwo.\n')
+        st = load_story(f.name)
+        os.unlink(f.name)
+        self.assertEqual([b for p in st["parts"] for b in p["blocks"]], [("p", "One."), ("p", "Two.")])
+        self.assertEqual(len(st["unconfirmed"]), 1)
+
 ROOT = common.ROOT
 
 

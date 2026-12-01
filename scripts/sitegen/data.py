@@ -136,14 +136,22 @@ for g in games_by_id.values():
     games_by_season[g["season"]].append(g)
 # Archive stories for a season (overrides/stories/*.txt): "key: value" lines, then "---", then the text.
 # "# " starts a part, "## " a section, "> " a note set apart, "* " a bulleted list item; other lines are paragraphs.
+# A line starting "QUOTE TO CONFIRM:" is left off the page and named in the build log.
+UNCONFIRMED = "QUOTE TO CONFIRM:"
+
+
 def load_story(path):
     with open(path, encoding="utf-8") as f:
         head, _, body = f.read().partition("\n---\n")
     st = dict(l.split(": ", 1) for l in head.strip().splitlines() if ": " in l)
     parts, cur = [], None
+    st["unconfirmed"] = []
     for line in body.splitlines():
         line = line.strip()
         if not line:
+            continue
+        if line.upper().startswith(UNCONFIRMED):  # a proposed quote nobody has approved: never published
+            st["unconfirmed"].append(line)
             continue
         if line.startswith("## ") or line.startswith("# "):
             cur = {"title": line.lstrip("# ").strip(), "level": 2 if line.startswith("# ") else 3, "blocks": []}
@@ -173,6 +181,9 @@ for _p in sorted(glob.glob(os.path.join(OV, "stories", "*.txt"))):
 GAME_STORIES = {}
 for _p in sorted(glob.glob(os.path.join(OV, "game_stories", "*.txt"))):
     _st = load_story(_p)
+    if _st["unconfirmed"]:
+        print(f"game story {os.path.basename(_p)}: {len(_st['unconfirmed'])} quote(s) waiting for approval, "
+              f"left off the page. Delete '{UNCONFIRMED}' from the start of the line once it's approved.")
     GAME_STORIES[(_st.get("date", ""), _st.get("opponent", "").strip().lower())] = _st
 
 

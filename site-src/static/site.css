@@ -129,7 +129,9 @@ h3 { font-size: 1.05rem; }
 .book-tag { display: inline-block; font-size: .64rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; padding: 0 5px; border-radius: 3px; border: 1px solid var(--red); color: var(--red); margin-left: 4px; vertical-align: middle; }
 .note { color: var(--muted); font-size: .88rem; background: #fafafa; border: 1px dashed var(--line); padding: 10px 12px; border-radius: 6px; }
 .game-recap { max-width: 720px; margin: 0 auto 18px; text-align: center; font-size: 1.02rem; }
-.story.game-story { margin-bottom: 22px; }  /* .story (further down) resets margins to 0 auto */
+/* as wide as the cards below it; .story (further down) would center it at 760px with no bottom margin */
+.story.game-story { max-width: none; margin: 0 0 22px; }
+.game-story > * { max-width: 50em; }  /* keep lines of text a readable length on wide screens */
 .game-story h2 { margin: 0 0 .2em; line-height: 1.25; }
 .game-story .story-byline { margin: 0 0 1em; }
 .game-story h3 { margin-top: 1.4em; }

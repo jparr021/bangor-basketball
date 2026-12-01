@@ -87,16 +87,6 @@
   {% elif g.replay_url %}
   <p class="center"><a class="btn" href="{{ g.replay_url }}" target="_blank" rel="noopener">Watch the replay</a></p>
   {% endif %}
-  {# the score by quarter or half, before the story of the game #}
-  {% if periods %}
-  <section class="card narrow">
-    <table class="tbl linescore">
-      <thead><tr><th></th>{% for l in periods.labels %}<th class="num">{{ l }}</th>{% endfor %}<th class="num">T</th></tr></thead>
-      <tr><td>Bangor</td>{% for v in periods.bangor %}<td class="num">{{ v }}</td>{% endfor %}<td class="num strong">{{ g.bangor_score }}</td></tr>
-      <tr><td>{{ g.opponent }}</td>{% for v in periods.opp %}<td class="num">{{ v }}</td>{% endfor %}<td class="num strong">{{ g.opp_score }}</td></tr>
-    </table>
-  </section>
-  {% endif %}
   {% if gstory %}
   {# the story itself on the left; sections with a heading (Top Performers) beside it on wide screens #}
   {% macro story_blocks(blocks) %}{% for kind, text in blocks %}
@@ -117,6 +107,16 @@
   </article>
   {% elif g.recap %}<p class="game-recap">{{ g.recap }}</p>{% elif auto_recap %}<p class="game-recap auto">{{ auto_recap }}</p>{% endif %}
   {{ news.card(g.stories, heading='Game coverage') }}
+
+  {% if periods %}
+  <section class="card narrow">
+    <table class="tbl linescore">
+      <thead><tr><th></th>{% for l in periods.labels %}<th class="num">{{ l }}</th>{% endfor %}<th class="num">T</th></tr></thead>
+      <tr><td>Bangor</td>{% for v in periods.bangor %}<td class="num">{{ v }}</td>{% endfor %}<td class="num strong">{{ g.bangor_score }}</td></tr>
+      <tr><td>{{ g.opponent }}</td>{% for v in periods.opp %}<td class="num">{{ v }}</td>{% endfor %}<td class="num strong">{{ g.opp_score }}</td></tr>
+    </table>
+  </section>
+  {% endif %}
 
   {{ rb.card(record_badges, when=False) }}
 

@@ -43,7 +43,7 @@ class BuiltSite(unittest.TestCase):
                       and (not head.get("opponent") or g["opponent"].lower() == head["opponent"].lower())), None)
             self.assertIsNotNone(g, f"{os.path.basename(path)}: no game on {head['date']}")
             html = read(page(f"games/{g['game_id']}.html"))
-            self.assertIn('class="card story game-story"', html)
+            self.assertIn('class="card story game-story', html)
             self.assertIn(head["title"].replace("'", "&#39;"), html)
             self.assertNotIn('game-recap auto', html)
             self.assertNotIn("QUOTE TO CONFIRM", html.upper())  # unapproved quotes never reach the page

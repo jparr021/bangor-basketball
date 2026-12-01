@@ -87,20 +87,7 @@
   {% elif g.replay_url %}
   <p class="center"><a class="btn" href="{{ g.replay_url }}" target="_blank" rel="noopener">Watch the replay</a></p>
   {% endif %}
-  {% if gstory %}
-  <article class="card story game-story">
-    <h2>{{ gstory.title }}</h2>
-    {% if gstory.byline %}<p class="muted story-byline">{{ gstory.byline }}</p>{% endif %}
-    {% for p in gstory.parts %}
-    {% if p.title %}<h3>{{ p.title }}</h3>{% endif %}
-    {% for kind, text in p.blocks %}
-    {% if kind == 'list' %}<ul>{% for item in text %}<li>{{ item }}</li>{% endfor %}</ul>{% elif kind == 'note' %}<aside class="story-note">{{ text }}</aside>{% else %}<p>{{ text }}</p>{% endif %}
-    {% endfor %}
-    {% endfor %}
-  </article>
-  {% elif g.recap %}<p class="game-recap">{{ g.recap }}</p>{% elif auto_recap %}<p class="game-recap auto">{{ auto_recap }}</p>{% endif %}
-  {{ news.card(g.stories, heading='Game coverage') }}
-
+  {# the score by quarter or half, before the story of the game #}
   {% if periods %}
   <section class="card narrow">
     <table class="tbl linescore">
@@ -110,6 +97,26 @@
     </table>
   </section>
   {% endif %}
+  {% if gstory %}
+  {# the story itself on the left; sections with a heading (Top Performers) beside it on wide screens #}
+  {% macro story_blocks(blocks) %}{% for kind, text in blocks %}
+    {% if kind == 'list' %}<ul>{% for item in text %}<li>{{ item }}</li>{% endfor %}</ul>{% elif kind == 'note' %}<aside class="story-note">{{ text }}</aside>{% else %}<p>{{ text }}</p>{% endif %}
+  {% endfor %}{% endmacro %}
+  {% set side = gstory.parts | selectattr('title') | list %}
+  <article class="card story game-story{{ ' has-side' if side }}">
+    <div class="game-story-main">
+      <h2>{{ gstory.title }}</h2>
+      {% if gstory.byline %}<p class="muted story-byline">{{ gstory.byline }}</p>{% endif %}
+      {% for p in gstory.parts if not p.title %}{{ story_blocks(p.blocks) }}{% endfor %}
+    </div>
+    {% if side %}
+    <aside class="game-story-side">
+      {% for p in side %}<h3>{{ p.title }}</h3>{{ story_blocks(p.blocks) }}{% endfor %}
+    </aside>
+    {% endif %}
+  </article>
+  {% elif g.recap %}<p class="game-recap">{{ g.recap }}</p>{% elif auto_recap %}<p class="game-recap auto">{{ auto_recap }}</p>{% endif %}
+  {{ news.card(g.stories, heading='Game coverage') }}
 
   {{ rb.card(record_badges, when=False) }}
 

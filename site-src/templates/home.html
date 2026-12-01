@@ -107,7 +107,7 @@
     <table class="tbl compact">
       {% for e in top_game %}
       <tr><td class="rank">{{ e.rank }}</td><td>{% if e.player %}<a href="players/{{ e.player }}.html">{{ e.name }}</a>{% else %}{{ e.name }}{% endif %}</td>
-        <td class="muted">{% if e.game_id %}<a href="games/{{ e.game_id }}.html">{% endif %}vs {{ e.opponent }}, {{ e.date | d }}{% if e.game_id %}</a>{% endif %}</td><td class="num strong">{{ e.display }}</td></tr>
+        <td class="muted">{% if e.game_id %}<a href="games/{{ e.game_id }}.html">{% endif %}{{ 'at' if e.site == 'away' else 'vs' }} {{ e.opponent }}, {{ e.date | d }}{% if e.game_id %}</a>{% endif %}</td><td class="num strong">{{ e.display }}</td></tr>
       {% endfor %}
     </table>
   </section>

@@ -76,6 +76,14 @@ if os.path.exists(_ovsr):
     with open(_ovsr) as f:
         for r in csv.DictReader(f):
             RESULTS[r["season"]].append(r)
+# Games in each season by its record in the record book (overrides/season_history.csv), for seasons whose
+# results aren't all typed in
+_ovsh = os.path.join(ROOT, "overrides", "season_history.csv")
+HISTORY_GP = {}
+if os.path.exists(_ovsh):
+    with open(_ovsh) as f:
+        for r in csv.DictReader(f):
+            HISTORY_GP[r["season"]] = sum(num(r.get(k)) or 0 for k in ("w", "l", "t"))
 
 # ------------------------------------------------------------- player seasons
 box = defaultdict(lambda: {"gp": 0, **{k: None for k in STATS}})
@@ -271,10 +279,11 @@ def slug(name):
 
 # Minimums for percentage records (same as the existing record book where it states one)
 MIN = {"season_fg": 25, "season_tp": 75, "season_ft": 25, "career_fg": 100, "career_tp": 75, "career_ft": 100,
-       "season_ppg_gp": 10}
+       "season_ppg_gp": 10, "team_season_gp": 10}
 
 game_label = lambda r: {"name": canon(r["name"]), "player": slug(canon(r["name"])), "date": r["date"],
-                        "opponent": r["opponent"], "season": r["season"], "game_id": r["game_id"]}
+                        "opponent": r["opponent"], "site": games[r["game_id"]]["site"] if r["game_id"] in games else "",
+                        "season": r["season"], "game_id": r["game_id"]}
 season_label = lambda s: {"name": s["name"], "player": slug(s["name"]), "season": s["season"],
                           "gp": i(s["gp"]) if s["gp"] else None}
 career_label = lambda c: {"name": c["name"], "player": slug(c["name"]),
@@ -329,7 +338,7 @@ tg_rows = []
 for gid, g in games.items():
     if g["season"] < RECORDS_FROM:
         continue
-    row = {"game_id": gid, "season": g["season"], "date": g["date"], "opponent": g["opponent"],
+    row = {"game_id": gid, "season": g["season"], "date": g["date"], "opponent": g["opponent"], "site": g["site"],
            "pts": num(g["bangor_score"]), "opp_pts": num(g["opp_score"]),
            "margin": (num(g["bangor_score"]) - num(g["opp_score"])) if g["bangor_score"] else None,
            "quarter_pts": None, "half_pts": None}
@@ -349,7 +358,8 @@ for gid, g in games.items():
             if k != "pts" and tt.get(k) is not None:
                 row[k] = tt[k]
     tg_rows.append(row)
-tlabel = lambda r: {"date": r["date"], "opponent": r["opponent"], "season": r["season"], "game_id": r["game_id"]}
+tlabel = lambda r: {"date": r["date"], "opponent": r["opponent"], "site": r["site"], "season": r["season"],
+                    "game_id": r["game_id"]}
 for k in ["pts", "margin", "quarter_pts", "half_pts", "fgm", "fga", "tpm", "tpa", "ftm", "fta", "reb", "ast", "stl", "blk"]:
     R["team"]["game"][k] = top(tg_rows, lambda r, k=k: r[k], tlabel)
 R["team"]["game"]["fewest_opp_pts"] = top(tg_rows, lambda r: r["opp_pts"], tlabel, reverse=False)
@@ -371,6 +381,7 @@ for s in season_rows:
             ts[s["season"]][k] = ts[s["season"]].get(k, 0) + s[k]
 for season, r in TEAM_TOTALS.items():
     t = ts[season]
+    t["gp_sheet"] = num(r.get("GP")) or 0
     for k, col in SRC_COL.items():
         if k != "pts" and num(r.get(col)) is not None:
             t[k] = num(r.get(col))
@@ -383,15 +394,21 @@ for season, r in TEAM_TOTALS.items():
             t["pts"] += b; t["opp"] += o; t["g"] += 1
 ts_rows = [{"season": k, **v} for k, v in ts.items()]
 sl = lambda r: {"season": r["season"], "detail": f"{r['w']}-{r['l']}"}
-R["team"]["season"]["ppg"] = top(ts_rows, lambda r: r["pts"] / r["g"] if r["g"] else None, sl)
-R["team"]["season"]["opp_ppg"] = top(ts_rows, lambda r: r["opp"] / r["g"] if r["g"] else None, sl, reverse=False)
+# Per-game averages and percentages need a full-enough season, so a season a game or two old (the current one in
+# November) doesn't rank. Games come from the results, the printed stat sheet's GP, or the record book's W-L.
+# The current season's record-book line is blank or last year's carry-over, so only its played games count.
+enough = lambda r: max(r["g"], r.get("gp_sheet", 0),
+                       HISTORY_GP.get(r["season"], 0) if r["g"] == 0 else 0) >= MIN["team_season_gp"]
+R["team"]["season"]["ppg"] = top(ts_rows, lambda r: r["pts"] / r["g"] if r["g"] and enough(r) else None, sl)
+R["team"]["season"]["opp_ppg"] = top(ts_rows, lambda r: r["opp"] / r["g"] if r["g"] and enough(r) else None, sl,
+                                     reverse=False)
 for k in ["tpm", "tpa", "ftm", "fta", "reb", "ast", "stl", "blk"]:
     R["team"]["season"][k] = top(ts_rows, lambda r, k=k: r.get(k), sl)
-R["team"]["season"]["fg_pct"] = top(ts_rows, lambda r: r["fgm"] / r["fga"] if r.get("fga") else None,
+R["team"]["season"]["fg_pct"] = top(ts_rows, lambda r: r["fgm"] / r["fga"] if r.get("fga") and enough(r) else None,
                                     lambda r: {"season": r["season"], "detail": f"{i(r['fgm'])}-{i(r['fga'])}"})
-R["team"]["season"]["tp_pct"] = top(ts_rows, lambda r: r["tpm"] / r["tpa"] if r.get("tpa") else None,
+R["team"]["season"]["tp_pct"] = top(ts_rows, lambda r: r["tpm"] / r["tpa"] if r.get("tpa") and enough(r) else None,
                                     lambda r: {"season": r["season"], "detail": f"{i(r['tpm'])}-{i(r['tpa'])}"})
-R["team"]["season"]["ft_pct"] = top(ts_rows, lambda r: r["ftm"] / r["fta"] if r.get("fta") else None,
+R["team"]["season"]["ft_pct"] = top(ts_rows, lambda r: r["ftm"] / r["fta"] if r.get("fta") and enough(r) else None,
                                     lambda r: {"season": r["season"], "detail": f"{i(r['ftm'])}-{i(r['fta'])}"})
 R["team"]["season"]["games"] = top(ts_rows, lambda r: r["g"], sl)
 

@@ -83,7 +83,7 @@
     <h2>Career highs</h2>
     <div class="highs">
       {% for h in highs %}
-      <div class="high"><span class="val">{{ h.value }}</span><span class="lbl">{{ h.label }}</span><a class="muted small" href="../games/{{ h.g.game_id }}.html">vs {{ h.g.opponent }}, {{ h.g.date | d }}</a></div>
+      <div class="high"><span class="val">{{ h.value }}</span><span class="lbl">{{ h.label }}</span><a class="muted small" href="../games/{{ h.g.game_id }}.html">{{ 'at' if h.g.site == 'away' else 'vs' }} {{ h.g.opponent }}, {{ h.g.date | d }}</a></div>
       {% endfor %}
     </div>
   </section>

@@ -32,6 +32,21 @@ class BuiltSite(unittest.TestCase):
         missing = [i for i in ids if not os.path.exists(os.path.join(SITE, "games", f"{i}.html"))]
         self.assertEqual(missing, [])
 
+    def test_game_write_ups_replace_the_automatic_summary(self):
+        """Every overrides/game_stories/*.txt shows on its game page, in place of the automatic summary."""
+        with open(os.path.join(ROOT, "data", "games.csv")) as f:
+            games = list(csv.DictReader(f))
+        for path in glob.glob(os.path.join(ROOT, "overrides", "game_stories", "*.txt")):
+            with open(path, encoding="utf-8") as f:
+                head = dict(l.split(": ", 1) for l in f.read().partition("\n---\n")[0].splitlines() if ": " in l)
+            g = next((g for g in games if g["date"] == head["date"]
+                      and (not head.get("opponent") or g["opponent"].lower() == head["opponent"].lower())), None)
+            self.assertIsNotNone(g, f"{os.path.basename(path)}: no game on {head['date']}")
+            html = read(page(f"games/{g['game_id']}.html"))
+            self.assertIn('class="card story game-story"', html)
+            self.assertIn(head["title"].replace("'", "&#39;"), html)
+            self.assertNotIn('game-recap auto', html)
+
     def test_every_season_on_file_has_a_page(self):
         with open(os.path.join(ROOT, "data", "games.csv")) as f:
             seasons = {g["season"] for g in csv.DictReader(f)}

@@ -172,7 +172,8 @@ def game_pages(B, PREVIEWS):
                         tot[k] = None
         ind = [b for r in bangor for b in B["game_ind"].get((gid, r["slug"]), [])]
         ind += [b for (bg, bs), bl in B["game_ind"].items() if bg == gid and bs not in {r["slug"] for r in bangor} for b in bl]
-        auto_recap = "" if g["recap"] else recaps.write(g, bangor, opp, games_by_season[g["season"]], ind,
+        gstory = game_story(g)
+        auto_recap = "" if g["recap"] or gstory else recaps.write(g, bangor, opp, games_by_season[g["season"]], ind,
                                                          final_season=g["season"] != CURRENT)
         otd_game(g, f"games/{gid}.html", recaps.write(g, bangor, opp, [], ind, False, link=False, short=True),
                  [b for b in ind if b["period"] == "game"])
@@ -180,7 +181,7 @@ def game_pages(B, PREVIEWS):
                edit={"kind": "game", "date": g["date"], "opponent": g["opponent"], "season": g["season"],
                      "played": g["result"] in ("W", "L", "T")},
                ld=[ld_game(g), ld_crumbs(("Seasons", "seasons/index.html"), (g["season"].replace("-", "–"), f"seasons/{g['season']}.html"),
-                                         (f"{'at' if g['site'] == 'away' else 'vs'} {g['opponent']}, {fmt_date(g['date'])}", f"games/{gid}.html"))], **game_share(g), auto_recap=auto_recap,
+                                         (f"{'at' if g['site'] == 'away' else 'vs'} {g['opponent']}, {fmt_date(g['date'])}", f"games/{gid}.html"))], **game_share(g), auto_recap=auto_recap, gstory=gstory,
                record_badges=sorted(B["game_team"].get(gid, []) + ind, key=lambda b: (b["rank"], b["title"])),
                bangor=[{"name": r["name"], "slug": r["slug"], "number": r["number"], "cls": r.get("class", ""),
                         "badges": B["game_ind"].get((gid, r["slug"]), []), **box_row(r)} for r in bangor],

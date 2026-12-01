@@ -87,7 +87,18 @@
   {% elif g.replay_url %}
   <p class="center"><a class="btn" href="{{ g.replay_url }}" target="_blank" rel="noopener">Watch the replay</a></p>
   {% endif %}
-  {% if g.recap %}<p class="game-recap">{{ g.recap }}</p>{% elif auto_recap %}<p class="game-recap auto">{{ auto_recap }}</p>{% endif %}
+  {% if gstory %}
+  <article class="card story game-story">
+    <h2>{{ gstory.title }}</h2>
+    {% if gstory.byline %}<p class="muted story-byline">{{ gstory.byline }}</p>{% endif %}
+    {% for p in gstory.parts %}
+    {% if p.title %}<h3>{{ p.title }}</h3>{% endif %}
+    {% for kind, text in p.blocks %}
+    {% if kind == 'list' %}<ul>{% for item in text %}<li>{{ item }}</li>{% endfor %}</ul>{% elif kind == 'note' %}<aside class="story-note">{{ text }}</aside>{% else %}<p>{{ text }}</p>{% endif %}
+    {% endfor %}
+    {% endfor %}
+  </article>
+  {% elif g.recap %}<p class="game-recap">{{ g.recap }}</p>{% elif auto_recap %}<p class="game-recap auto">{{ auto_recap }}</p>{% endif %}
   {{ news.card(g.stories, heading='Game coverage') }}
 
   {% if periods %}

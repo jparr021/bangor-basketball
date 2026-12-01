@@ -135,7 +135,7 @@ for g in games_by_id.values():
     g["opp_slug"] = slug(g["opponent"])
     games_by_season[g["season"]].append(g)
 # Archive stories for a season (overrides/stories/*.txt): "key: value" lines, then "---", then the text.
-# "# " starts a part, "## " a section, "> " a note set apart; other lines are paragraphs.
+# "# " starts a part, "## " a section, "> " a note set apart, "* " a bulleted list item; other lines are paragraphs.
 def load_story(path):
     with open(path, encoding="utf-8") as f:
         head, _, body = f.read().partition("\n---\n")
@@ -152,6 +152,11 @@ def load_story(path):
         if cur is None:
             cur = {"title": "", "level": 3, "blocks": []}
             parts.append(cur)
+        if line.startswith(("* ", "- ")):
+            if not cur["blocks"] or cur["blocks"][-1][0] != "list":
+                cur["blocks"].append(("list", []))
+            cur["blocks"][-1][1].append(line[2:].strip())
+            continue
         cur["blocks"].append(("note", line[2:]) if line.startswith("> ") else ("p", line))
     st["parts"] = parts
     return st
@@ -161,6 +166,18 @@ STORIES = {}
 for _p in sorted(glob.glob(os.path.join(OV, "stories", "*.txt"))):
     _st = load_story(_p)
     STORIES[_st["season"]] = _st
+
+# Write-ups of single games (overrides/game_stories/*.txt), same format as the season stories, with
+# `date` (and `opponent` when there were two games that day), `title` and `byline` at the top.
+# Shown on the game page in place of the automatic game summary.
+GAME_STORIES = {}
+for _p in sorted(glob.glob(os.path.join(OV, "game_stories", "*.txt"))):
+    _st = load_story(_p)
+    GAME_STORIES[(_st.get("date", ""), _st.get("opponent", "").strip().lower())] = _st
+
+
+def game_story(g):
+    return GAME_STORIES.get((g["date"], g["opponent"].lower())) or GAME_STORIES.get((g["date"], ""))
 
 def complete_schedule(s, gs):
     """A printed results list with every game's date and site, and every game the record book counts."""

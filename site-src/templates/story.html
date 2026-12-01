@@ -25,7 +25,7 @@
     <section class="story-part{{ ' story-major' if p.level == 2 }}"{% if p.level == 3 %} id="s{{ n.i }}"{% endif %}>
       {% if p.title %}{% if p.level == 2 %}<h2>{{ p.title }}</h2>{% else %}<h3>{{ p.title }}</h3>{% endif %}{% endif %}
       {% for kind, text in p.blocks %}
-      {% if kind == 'note' %}<aside class="story-note">{{ text }}</aside>{% else %}<p>{{ text }}</p>{% endif %}
+      {% if kind == 'list' %}<ul>{% for item in text %}<li>{{ item }}</li>{% endfor %}</ul>{% elif kind == 'note' %}<aside class="story-note">{{ text }}</aside>{% else %}<p>{{ text }}</p>{% endif %}
       {% endfor %}
     </section>
     {% endfor %}

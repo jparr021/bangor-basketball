@@ -93,6 +93,8 @@ def career_years(season_text):
 def career_boards():
     """Every player's career total for each stat, ranked: stat sheets plus record-book careers."""
     latest = DATA_SEASONS[-1]
+    # Seniors are still active while the current season has games left; after that only underclassmen are.
+    in_season = latest == CURRENT and any(g["season"] == CURRENT for g in UPCOMING)
     cls_last = {}
     for r in sorted(pg, key=lambda r: r["date"]):
         if r.get("class"):
@@ -118,7 +120,7 @@ def career_boards():
                 "years": f"{seasons[0][:4]}–{season_end_year(seasons[-1])}" if seasons else "",
                 "gp": int(gp) if gp else "", "avg": fmt_avg(v, tracked) if stat != "gp" else "",
                 "avg_raw": v / tracked if tracked and stat != "gp" else None, "avg_gp": int(tracked or 0),
-                "book": f"{stat}:" in ov, "active": bool(seasons) and seasons[-1] == latest and last_season == latest and cls not in ("SR", "Sr", "12"),
+                "book": f"{stat}:" in ov, "active": bool(seasons) and seasons[-1] == latest and last_season == latest and (in_season or cls not in ("SR", "Sr", "12")),
             }
         for h in hist_records:
             if (h["scope"], h["period"], h["stat"]) != ("individual", "career", stat) or not h["value"] or not h["name"]:

@@ -1,5 +1,7 @@
 """Load the data (data/*.csv, overrides/) into games, player rows, rosters, film, stories and photos."""
 from sitegen.common import *  # noqa: F401,F403  (everything defined before this part of the build)
+import base64
+import urllib.parse
 
 
 # ---------------------------------------------------------------- load data
@@ -351,6 +353,23 @@ for g in games_by_id.values():
     g["film_title"] = films[0].get("title", "") if films else ""
 # Hudl replays / recaps (overrides/hudl_video.csv). YouTube always wins the main spot;
 # Hudl stays as a secondary link. A current-season Hudl stream link becomes the replay.
+def hudl_embed_url(url):
+    """Hudl's embeddable player for a highlight or game recap link, or "" if the link isn't one.
+    Two link styles: www.hudl.com/video/2/<team>/<id>, and the fan page's watch?hr=<base64 of
+    "HighlightReelSummary<id>">&oi=<team>."""
+    m = re.search(r"hudl\.com/video/(\d+)/(\d+)/([0-9a-f]{24})", url or "")
+    if m:
+        return f"https://www.hudl.com/embed/video/{m.group(1)}/{m.group(2)}/{m.group(3)}"
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(url or "").query)
+    team = (q.get("oi") or re.findall(r"/team/(\d+)/", url or "") or [""])[0]
+    try:
+        hr = base64.b64decode(q.get("hr", [""])[0] + "==").decode("ascii")
+    except ValueError:
+        return ""
+    m = re.fullmatch(r"HighlightReelSummary([0-9a-f]{24})", hr)
+    return f"https://www.hudl.com/embed/video/2/{team}/{m.group(1)}" if m and team.isdigit() else ""
+
+
 hudl = defaultdict(dict)
 hpath = os.path.join(OV, "hudl_video.csv")
 if os.path.exists(hpath):
@@ -369,6 +388,7 @@ for g in games_by_id.values():
         full = {"url": url, "access": "free"}
     g["hudl_full"] = full
     g["hudl_recap"] = h.get("recap")
+    g["hudl_recap_embed"] = hudl_embed_url((g["hudl_recap"] or {}).get("url", ""))
     g["has_video"] = bool(g["film_id"] or full or g["hudl_recap"])
 # Local news stories (overrides/news_stories.csv, filled by scripts/match_stories.py). A headline that
 # an outlet posted as both an article and a video becomes one entry with both links.

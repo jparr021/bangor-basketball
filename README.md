@@ -119,7 +119,7 @@ Only add photos you have permission to share (your own, the school's, or with th
 ## Game film
 **Automatic:** every 3 hours, GitHub checks the YouTube channel for new videos (`.github/workflows/film.yml`). It matches them to games by the date and opponent in the title, for example *Bangor vs Necedah - February 10, 2026*, and republishes the site. It only adds film and never removes any. To check right away: GitHub → Actions → *Add new YouTube game film* → **Run workflow**.
 
-**Priority on a game page:** YouTube film plays right on the page. Hudl full-game replays and recaps (`overrides/hudl_video.csv`) appear as buttons, and drop to "Also on Hudl" once a game has YouTube film.
+**Priority on a game page:** YouTube film plays right on the page. Until a game has YouTube film, its Hudl game recap (`overrides/hudl_video.csv`, either link style) plays there instead, in Hudl's own embeddable player, which may show an ad first. Hudl full-game replays are always a button (most need a paid Hudl pass). Once a game has YouTube film, the Hudl links drop to buttons under "Also on Hudl". Hudl's terms don't allow automated checking, so Hudl links are added by hand (or on the admin page).
 
 **By hand:** matches are saved in `overrides/game_film.csv`. Anything uncertain goes to `data/film_review.csv`, including a new video for a game that already has film; check those on the admin page's *To review* tab. To fix, swap or add one, edit `game_film.csv` and set `matched_by` to `manual`. Manual rows are never overwritten. To re-match the whole channel:
 ```

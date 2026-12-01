@@ -74,12 +74,17 @@
     {% if g.film_id %}
     <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ g.film_id }}" title="{{ g.film_title or ('Bangor vs ' ~ g.opponent ~ ' game film') }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
     <p class="muted small"><a href="https://www.youtube.com/watch?v={{ g.film_id }}" target="_blank" rel="noopener">Watch on YouTube</a></p>
+    {% elif g.hudl_recap_embed %}
+    {# no YouTube film: the Hudl game recap plays here, in Hudl's own embeddable player #}
+    <div class="video"><iframe src="{{ g.hudl_recap_embed }}" title="{{ g.hudl_recap.title or ('Bangor vs ' ~ g.opponent ~ ' game recap') }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <p class="muted small">Game recap · <a href="{{ g.hudl_recap.url }}" target="_blank" rel="noopener">Watch on Hudl</a></p>
     {% endif %}
-    {% if g.hudl_full or g.hudl_recap %}
+    {% set recap_button = g.hudl_recap and (g.film_id or not g.hudl_recap_embed) %}
+    {% if g.hudl_full or recap_button %}
     <div class="hudl-links">
       {% if g.film_id %}<span class="muted small">Also on Hudl:</span>{% endif %}
-      {% if g.hudl_full %}<a class="btn {{ 'live big' if not g.film_id }}" href="{{ g.hudl_full.url }}" target="_blank" rel="noopener">▶ Full game on Hudl</a>{% endif %}
-      {% if g.hudl_recap %}<a class="btn {{ 'big' if not g.film_id }}" href="{{ g.hudl_recap.url }}" target="_blank" rel="noopener">Highlights</a>{% endif %}
+      {% if g.hudl_full %}<a class="btn {{ 'live big' if not g.film_id and not g.hudl_recap_embed }}" href="{{ g.hudl_full.url }}" target="_blank" rel="noopener">▶ Full game on Hudl</a>{% endif %}
+      {% if recap_button %}<a class="btn {{ 'big' if not g.film_id }}" href="{{ g.hudl_recap.url }}" target="_blank" rel="noopener">Highlights</a>{% endif %}
       {% if g.hudl_full and g.hudl_full.access == 'login' %}<p class="muted small">This game was streamed by the other school; Hudl may ask you to sign in.</p>{% elif g.hudl_full and g.hudl_full.access == 'paid' %}<p class="muted small">Hudl requires paid access for this game's replay.</p>{% endif %}
     </div>
     {% endif %}

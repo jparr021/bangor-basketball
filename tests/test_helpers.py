@@ -13,6 +13,24 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 from sitegen import common  # noqa: E402
 
 
+class HudlEmbed(unittest.TestCase):
+    def test_both_recap_link_styles_give_the_embed_player(self):
+        from sitegen.data import hudl_embed_url
+        want = "https://www.hudl.com/embed/video/2/26707/6b0eab219a2fbc183e41bac3"
+        self.assertEqual(hudl_embed_url("https://www.hudl.com/video/2/26707/6b0eab219a2fbc183e41bac3"), want)
+        fan = ("https://fan.hudl.com/usa/wi/bangor/organization/7161/bangor-high-school/team/26707/"
+               "boys-varsity-basketball/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OWFiYzdhNTJjMjQxYjgyMWFmNzNkY2E%3D"
+               "&ot=TEAM&oi=26707")
+        self.assertEqual(hudl_embed_url(fan), "https://www.hudl.com/embed/video/2/26707/69abc7a52c241b821af73dca")
+
+    def test_other_links_give_nothing(self):
+        from sitegen.data import hudl_embed_url
+        for url in ("", "https://fan.hudl.com/usa/wi/bangor/organization/7161/bangor-high-school/team/26707/"
+                        "boys-varsity-basketball/watch?b=QnJvYWRjYXN0Mzc5ODYzOQ%3D%3D",
+                    "https://www.youtube.com/watch?v=abc", "https://fan.hudl.com/x/watch?hr=!!!"):
+            self.assertEqual(hudl_embed_url(url), "", url)
+
+
 class UnconfirmedQuotes(unittest.TestCase):
     def test_quote_waiting_for_approval_is_left_off_the_page(self):
         import tempfile

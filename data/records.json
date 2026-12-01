@@ -2142,6 +2142,15 @@
      "opponent": "Royall",
      "season": "2025-26",
      "game_id": "2025-26-23"
+    },
+    {
+     "value": 2,
+     "name": "Grant Anderson",
+     "player": "grant-anderson",
+     "date": "2026-11-30",
+     "opponent": "Black River Falls",
+     "season": "2026-27",
+     "game_id": "2026-27-01"
     }
    ],
    "fgm": [
@@ -2970,6 +2979,15 @@
     },
     {
      "value": 5,
+     "name": "Holton Reetz",
+     "player": "holton-reetz",
+     "date": "2026-11-30",
+     "opponent": "Black River Falls",
+     "season": "2026-27",
+     "game_id": "2026-27-01"
+    },
+    {
+     "value": 5,
      "name": "Brad Skaer",
      "player": "brad-skaer",
      "date": "2002-01-21",
@@ -3185,6 +3203,15 @@
      "opponent": "Birchwood",
      "season": "2025-26",
      "game_id": "2025-26-24"
+    },
+    {
+     "value": 10,
+     "name": "Holton Reetz",
+     "player": "holton-reetz",
+     "date": "2026-11-30",
+     "opponent": "Black River Falls",
+     "season": "2026-27",
+     "game_id": "2026-27-01"
     },
     {
      "value": 9,
@@ -4129,6 +4156,15 @@
      "game_id": "2025-26-24"
     },
     {
+     "value": 4,
+     "name": "Owyn Huffman",
+     "player": "owyn-huffman",
+     "date": "2026-11-30",
+     "opponent": "Black River Falls",
+     "season": "2026-27",
+     "game_id": "2026-27-01"
+    },
+    {
      "value": 3,
      "name": "Ben Puent",
      "player": "ben-puent",
@@ -4453,6 +4489,15 @@
      "opponent": "Birchwood",
      "season": "2025-26",
      "game_id": "2025-26-24"
+    },
+    {
+     "value": 10,
+     "name": "Grant Anderson",
+     "player": "grant-anderson",
+     "date": "2026-11-30",
+     "opponent": "Black River Falls",
+     "season": "2026-27",
+     "game_id": "2026-27-01"
     },
     {
      "value": 9,
@@ -8075,11 +8120,11 @@
      "gp": 55
     },
     {
-     "value": 111,
+     "value": 112,
      "name": "Alex Felch",
      "player": "alex-felch",
-     "season": "2024-25 to 2025-26",
-     "gp": 52
+     "season": "2024-25 to 2026-27",
+     "gp": 53
     },
     {
      "value": 110,
@@ -8231,11 +8276,11 @@
      "gp": 57
     },
     {
-     "value": 63,
+     "value": 65,
      "name": "Alex Felch",
      "player": "alex-felch",
-     "season": "2024-25 to 2025-26",
-     "gp": 52
+     "season": "2024-25 to 2026-27",
+     "gp": 53
     },
     {
      "value": 63,
@@ -8655,6 +8700,13 @@
      "gp": 58
     },
     {
+     "value": 165,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 53
+    },
+    {
      "value": 164,
      "name": "Nolan Michek",
      "player": "nolan-michek",
@@ -8970,8 +9022,8 @@
      "value": 36,
      "name": "Alex Felch",
      "player": "alex-felch",
-     "season": "2024-25 to 2025-26",
-     "gp": 52
+     "season": "2024-25 to 2026-27",
+     "gp": 53
     },
     {
      "value": 36,
@@ -9137,18 +9189,18 @@
      "gp": 55
     },
     {
+     "value": 107,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 53
+    },
+    {
      "value": 106,
      "name": "Samuel Cropp",
      "player": "samuel-cropp",
      "season": "2021-22 to 2023-24",
      "gp": 64
-    },
-    {
-     "value": 105,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2025-26",
-     "gp": 52
     },
     {
      "value": 102,
@@ -9868,14 +9920,6 @@
      "detail": "104-220"
     },
     {
-     "value": 0.47076,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2025-26",
-     "gp": 52,
-     "detail": "161-342"
-    },
-    {
      "value": 0.469767,
      "name": "Chad Johnson",
      "player": "chad-johnson",
@@ -9914,6 +9958,14 @@
      "season": "2024-25 to 2025-26",
      "gp": 51,
      "detail": "255-547"
+    },
+    {
+     "value": 0.466102,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 53,
+     "detail": "165-354"
     },
     {
      "value": 0.463785,
@@ -10030,20 +10082,28 @@
      "detail": "35-102"
     },
     {
-     "value": 0.342857,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2025-26",
-     "gp": 52,
-     "detail": "36-105"
-    },
-    {
      "value": 0.336957,
      "name": "Jaymeson Freit",
      "player": "jaymeson-freit",
      "season": "2017-18 to 2018-19",
      "gp": 48,
      "detail": "31-92"
+    },
+    {
+     "value": 0.336449,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 53,
+     "detail": "36-107"
+    },
+    {
+     "value": 0.328947,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "season": "2024-25 to 2026-27",
+     "gp": 28,
+     "detail": "25-76"
     },
     {
      "value": 0.32,
@@ -10132,14 +10192,6 @@
      "season": "1988-89 to 1989-90",
      "gp": 35,
      "detail": "23-83"
-    },
-    {
-     "value": 0.273684,
-     "name": "Garrett Brezany",
-     "player": "garrett-brezany",
-     "season": "2021-22 to 2023-24",
-     "gp": 43,
-     "detail": "26-95"
     }
    ],
    "ft_pct": [
@@ -11756,6 +11808,13 @@
      "opponent": "Gale-Ettrick-Trempealeau",
      "season": "2025-26",
      "game_id": "2025-26-16"
+    },
+    {
+     "value": 29,
+     "date": "2026-11-30",
+     "opponent": "Black River Falls",
+     "season": "2026-27",
+     "game_id": "2026-27-01"
     },
     {
      "value": 28,
@@ -13660,6 +13719,11 @@
      "detail": "19-3"
     },
     {
+     "value": 71,
+     "season": "2026-27",
+     "detail": "0-1"
+    },
+    {
      "value": 69.72,
      "season": "2022-23",
      "detail": "21-4"
@@ -13748,11 +13812,6 @@
      "value": 54.857143,
      "season": "2005-06",
      "detail": "14-7"
-    },
-    {
-     "value": 54.619048,
-     "season": "1997-98",
-     "detail": "13-8"
     }
    ],
    "opp_ppg": [
@@ -14841,6 +14900,11 @@
      "value": 14,
      "season": "2001-02",
      "detail": "17-7"
+    },
+    {
+     "value": 2,
+     "season": "2026-27",
+     "detail": "0-1"
     }
    ],
    "fg_pct": [
@@ -14950,6 +15014,11 @@
      "detail": "483-1214"
     },
     {
+     "value": 0.391304,
+     "season": "2026-27",
+     "detail": "27-69"
+    },
+    {
      "value": 0.385609,
      "season": "1992-93",
      "detail": "418-1084"
@@ -14963,11 +15032,6 @@
      "value": 0.384255,
      "season": "1997-98",
      "detail": "410-1067"
-    },
-    {
-     "value": 0.383065,
-     "season": "2024-25",
-     "detail": "570-1488"
     }
    ],
    "tp_pct": [
@@ -15072,6 +15136,11 @@
      "detail": "32-114"
     },
     {
+     "value": 0.275862,
+     "season": "2026-27",
+     "detail": "8-29"
+    },
+    {
      "value": 0.274074,
      "season": "2023-24",
      "detail": "111-405"
@@ -15090,11 +15159,6 @@
      "value": 0.265217,
      "season": "1994-95",
      "detail": "61-230"
-    },
-    {
-     "value": 0.206897,
-     "season": "1992-93",
-     "detail": "30-145"
     }
    ],
    "ft_pct": [

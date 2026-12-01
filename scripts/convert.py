@@ -412,6 +412,48 @@ def parse_app_tab(season, rows):
     return out
 
 
+def parse_flat_game_stats(season, wb, sched_by_date, skip=()):
+    """A "Game Stats" tab with one row per player per game (Opponent, Date, Athlete, ...).
+    Returns {date: game} in the same shape as the one-tab-per-game stat-app layout,
+    leaving out dates in `skip` (games that have their own tab, as in 2025-26).
+    The score comes from the Schedule tab's Result column."""
+    games = {}
+    for tab in wb.sheetnames:
+        if not tab.strip().lower().endswith("game stats"):
+            continue
+        rows = [r for r in rows_of(wb[tab]) if r]
+        if not rows:
+            continue
+        hdr = [str(h).strip() for h in rows[0]]
+        if hdr[:3] != ["Opponent", "Date", "Athlete"]:
+            warn(season, f"'{tab}': expected Opponent, Date, Athlete as the first columns; skipped")
+            continue
+        by_date = OrderedDict()
+        for r in rows[1:]:
+            d = r[1] if len(r) > 1 else ""
+            if isinstance(d, dt.datetime):
+                d = d.date()
+            if not isinstance(d, dt.date) or d in skip or len(r) < 3 or not str(r[2]).strip():
+                continue
+            by_date.setdefault(d, {"opp": str(r[0]).strip(), "rows": []})["rows"].append(r[2:])
+        for date, grp in by_date.items():
+            players = parse_app_tab(season, [hdr[2:]] + grp["rows"])
+            sg = sched_by_date.get(date)
+            opp = canon_opp(grp["opp"])
+            wl, bs, os_ = "", "", ""
+            if sg and sg.get("result") in ("W", "L"):
+                wl, bs, os_ = sg["result"], sg["bangor_score"], sg["opp_score"]
+                opp = sg["opponent"] or opp
+            else:
+                bs = sum(p["pts"] or 0 for p in players)
+                warn(season, f"'{tab}' {date} vs {opp}: no final score found. Put the result (e.g. 'W 77-53') "
+                             f"in the Schedule tab's Result column. Using Bangor's {bs} points from the box score.")
+            games[date] = {"date": date, "opponent": opp, "bangor_score": bs, "opp_score": os_,
+                           "result": wl, "event": "", "players": players, "opp_players": None,
+                           "periods": None, "source_tab": tab, "box": "full"}
+    return games
+
+
 # ---------------------------------------------------------------- season "Player Stats" tab
 def parse_player_stats_tab(season, ws):
     rows = rows_of(ws)
@@ -647,6 +689,11 @@ def main():
                     "result": "W" if bs > os_ else "L", "event": g["event"], "players": players,
                     "opp_players": opp_players, "periods": periods, "source_tab": tab, "tab_site": site,
                     "box": None}
+
+            # 2026-27 on: every game's stat-app rows in one "<season> Game Stats" tab
+            # (Opponent | Date | Athlete | ...). A game with its own tab keeps that tab.
+            if season not in RESULT_SCHEDULES:
+                tab_games.update(parse_flat_game_stats(season, wb, sched_by_date, skip=set(tab_games)))
 
         # ---- merge schedule + tabs into one game list
         all_dates = sorted(set(sched_by_date) | set(tab_games))

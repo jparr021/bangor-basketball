@@ -388,6 +388,35 @@ def box_rows_to_stats(season, tab, team_rows):
 
 
 # ---------------------------------------------------------------- 2025-26 stat-app tabs
+POSITION = r"(?:PG|SG|SF|PF|G|F|C)"
+ATHLETE_NEW = re.compile(rf"^(.+?)\s*({POSITION}(?:/{POSITION})*)?\s*#\s*(\d+)\s*$")
+
+
+def parse_athlete(who):
+    """The stat app's Athlete cell -> (jersey, name, class).
+    Up to Nov 2026: "1, Holton Reetz, SR". From Dec 2026 (Bound's new copy-paste): "Holton ReetzG #1",
+    the name with the position stuck to it and no class (filled in later from earlier games or the roster)."""
+    who = str(who).strip()
+    m = ATHLETE_NEW.match(who)
+    if m and "," not in who:
+        return m.group(3), m.group(1).strip(), ""
+    parts = [p.strip() for p in who.split(",")]
+    return tuple((parts + ["", "", ""])[:3])
+
+
+GRADE_CLASS = {"9": "FR", "10": "SO", "11": "JR", "12": "SR"}
+
+
+def roster_classes(season):
+    """{name: class} from the season's rows in overrides/rosters.csv (grade 9-12)."""
+    p = os.path.join(ROOT, "overrides", "rosters.csv")
+    if not os.path.exists(p):
+        return {}
+    with open(p, newline="", encoding="utf-8") as f:
+        return {r["name"].strip(): GRADE_CLASS.get((r.get("grade") or "").strip(), "")
+                for r in csv.DictReader(f) if r["season"] == season and r.get("name")}
+
+
 def parse_app_tab(season, rows):
     hdr = [str(h) for h in rows[0]]
     col = {h: i for i, h in enumerate(hdr)}
@@ -399,8 +428,7 @@ def parse_app_tab(season, rows):
         who = str(r[0])
         if who.strip() == "Team":
             continue
-        parts = [p.strip() for p in who.split(",")]
-        jersey, name, cls = (parts + ["", "", ""])[:3]
+        jersey, name, cls = parse_athlete(who)
         fg, tp, ft = made_att(r[col["FGMA"]]), made_att(r[col["3PMA"]]), made_att(r[col["FTMA"]])
         g = lambda k: num(r[col[k]]) if k in col else None
         out.append({"number": jersey, "name": name, "class": cls,
@@ -428,6 +456,14 @@ def parse_flat_game_stats(season, wb, sched_by_date, skip=()):
         if hdr[:3] != ["Opponent", "Date", "Athlete"]:
             warn(season, f"'{tab}': expected Opponent, Date, Athlete as the first columns; skipped")
             continue
+        # class years: the new Athlete format has none, so take them from the player's other games in
+        # this tab ("1, Holton Reetz, SR"), then from the season's roster (grade 9-12)
+        classes = {k: v for k, v in roster_classes(season).items() if v}
+        for r in rows[1:]:
+            if len(r) > 2 and str(r[2]).strip():
+                _, n, c = parse_athlete(r[2])
+                if c:
+                    classes[n] = c
         by_date = OrderedDict()
         for r in rows[1:]:
             d = r[1] if len(r) > 1 else ""
@@ -438,6 +474,13 @@ def parse_flat_game_stats(season, wb, sched_by_date, skip=()):
             by_date.setdefault(d, {"opp": str(r[0]).strip(), "rows": []})["rows"].append(r[2:])
         for date, grp in by_date.items():
             players = parse_app_tab(season, [hdr[2:]] + grp["rows"])
+            for p in players:
+                p["class"] = p["class"] or classes.get(p["name"], "")
+                if not p["name"] or not p["number"].isdigit():
+                    warn(season, f"'{tab}' {date}: couldn't read the player in '{p['number']}, {p['name']}'")
+                elif not p["class"]:
+                    warn(season, f"'{tab}' {date}: no class year for {p['name']} (add his grade to "
+                                 f"overrides/rosters.csv)")
             sg = sched_by_date.get(date)
             opp = canon_opp(grp["opp"])
             wl, bs, os_ = "", "", ""

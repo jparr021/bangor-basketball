@@ -4465,6 +4465,16 @@
      "game_id": "2012-13-01"
     },
     {
+     "value": 6,
+     "name": "Easton Cavadini",
+     "player": "easton-cavadini",
+     "date": "2026-12-03",
+     "opponent": "Arcadia",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-02"
+    },
+    {
      "value": 5,
      "name": "Canon O'Heron",
      "player": "canon-oheron",
@@ -4623,6 +4633,16 @@
      "site": "away",
      "season": "2026-27",
      "game_id": "2026-27-01"
+    },
+    {
+     "value": 4,
+     "name": "Grant Anderson",
+     "player": "grant-anderson",
+     "date": "2026-12-03",
+     "opponent": "Arcadia",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-02"
     },
     {
      "value": 3,
@@ -4903,6 +4923,16 @@
      "site": "home",
      "season": "2025-26",
      "game_id": "2025-26-25"
+    },
+    {
+     "value": 3,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "date": "2026-12-03",
+     "opponent": "Arcadia",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-02"
     }
    ],
    "dreb": [
@@ -8628,17 +8658,17 @@
     },
     {
      "value": 113,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 54
+    },
+    {
+     "value": 113,
      "name": "Trevor Jones",
      "player": "trevor-jones",
      "season": "2017-18 to 2018-19",
      "gp": 55
-    },
-    {
-     "value": 112,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 53
     },
     {
      "value": 110,
@@ -8790,11 +8820,11 @@
      "gp": 57
     },
     {
-     "value": 65,
+     "value": 66,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 53
+     "gp": 54
     },
     {
      "value": 63,
@@ -9214,11 +9244,11 @@
      "gp": 58
     },
     {
-     "value": 165,
+     "value": 168,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 53
+     "gp": 54
     },
     {
      "value": 164,
@@ -9533,11 +9563,11 @@
      "gp": 87
     },
     {
-     "value": 36,
+     "value": 37,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 53
+     "gp": 54
     },
     {
      "value": 36,
@@ -9587,6 +9617,13 @@
      "player": "trevor-jones",
      "season": "2017-18 to 2018-19",
      "gp": 55
+    },
+    {
+     "value": 28,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "season": "2024-25 to 2026-27",
+     "gp": 29
     }
    ],
    "tpa": [
@@ -9697,17 +9734,17 @@
     },
     {
      "value": 109,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 54
+    },
+    {
+     "value": 109,
      "name": "Trevor Jones",
      "player": "trevor-jones",
      "season": "2017-18 to 2018-19",
      "gp": 55
-    },
-    {
-     "value": 107,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 53
     },
     {
      "value": 106,
@@ -10474,12 +10511,12 @@
      "detail": "255-547"
     },
     {
-     "value": 0.466102,
+     "value": 0.465374,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 53,
-     "detail": "165-354"
+     "gp": 54,
+     "detail": "168-361"
     },
     {
      "value": 0.463785,
@@ -10596,6 +10633,14 @@
      "detail": "35-102"
     },
     {
+     "value": 0.33945,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 54,
+     "detail": "37-109"
+    },
+    {
      "value": 0.336957,
      "name": "Jaymeson Freit",
      "player": "jaymeson-freit",
@@ -10604,20 +10649,12 @@
      "detail": "31-92"
     },
     {
-     "value": 0.336449,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 53,
-     "detail": "36-107"
-    },
-    {
-     "value": 0.328947,
+     "value": 0.333333,
      "name": "Sawyer Jacobson",
      "player": "sawyer-jacobson",
      "season": "2024-25 to 2026-27",
-     "gp": 28,
-     "detail": "25-76"
+     "gp": 29,
+     "detail": "28-84"
     },
     {
      "value": 0.32,
@@ -12438,6 +12475,14 @@
      "site": "away",
      "season": "2025-26",
      "game_id": "2025-26-14"
+    },
+    {
+     "value": 10,
+     "date": "2026-12-03",
+     "opponent": "Arcadia",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-02"
     }
    ],
    "tpa": [
@@ -12552,6 +12597,14 @@
      "site": "away",
      "season": "2025-26",
      "game_id": "2025-26-26"
+    },
+    {
+     "value": 28,
+     "date": "2026-12-03",
+     "opponent": "Arcadia",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-02"
     },
     {
      "value": 27,
@@ -15876,9 +15929,9 @@
      "detail": "17-7"
     },
     {
-     "value": 2,
+     "value": 4,
      "season": "2026-27",
-     "detail": "0-1"
+     "detail": "0-2"
     }
    ],
    "fg_pct": [

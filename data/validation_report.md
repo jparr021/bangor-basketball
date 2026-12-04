@@ -36,7 +36,7 @@
 | 2006-07 | 21 | 12-9 | 0 / 0 / 21 | 0 |
 | 2007-08 | 21 | 3-18 | 0 / 10 / 11 | 1 |
 | 2008-09 | 21 | 3-18 | 0 / 21 / 0 | 3 |
-| 2009-10 | 23 | 15-8 | 0 / 23 / 0 | 2 |
+| 2009-10 | 23 | 15-8 | 0 / 23 / 0 | 1 |
 | 2010-11 | 24 | 18-6 | 0 / 21 / 3 | 0 |
 | 2011-12 | 25 | 18-7 | 0 / 24 / 1 | 13 |
 | 2012-13 | 24 | 17-7 | 7 / 17 / 0 | 4 |
@@ -63,7 +63,6 @@ A check compares one player's season total for one stat. A match means the sum o
 |---|---|---|---|---|
 | 2007-08 | 14 | 14 | 0 | 0 |
 | 2008-09 | 16 | 16 | 0 | 0 |
-| 2009-10 | 14 | 14 | 0 | 0 |
 | 2010-11 | 12 | 12 | 0 | 0 |
 | 2011-12 | 11 | 11 | 0 | 0 |
 | 2013-14 | 10 | 10 | 0 | 0 |
@@ -112,7 +111,6 @@ A check compares one player's season total for one stat. A match means the sum o
 - 2008-12-06 vs Blair-Taylor: box score adds to 28, final 31
 - 2008-12-12 vs Brookwood: box score adds to 31, final 34
 - 2009-01-17 vs West Salem: box score adds to 44, final 41
-- 2009-11-24 vs Alma Center Lincoln: box score adds to 60, final 62
 - 2009-12-29 vs Westby: box score adds to 30, final 43
 - 2011-11-29 vs Luther: box score adds to 12, final 61
 - 2011-12-06 vs Alma Center Lincoln: box score adds to 67, final 66

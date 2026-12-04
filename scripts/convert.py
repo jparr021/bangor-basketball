@@ -429,6 +429,9 @@ def parse_app_tab(season, rows):
         if who.strip() == "Team":
             continue
         jersey, name, cls = parse_athlete(who)
+        if not name:  # an Athlete cell in a format this doesn't know: skip it rather than make a nameless player
+            warn(season, f"couldn't read the player name in '{who}'; row skipped. Check the Athlete column.")
+            continue
         fg, tp, ft = made_att(r[col["FGMA"]]), made_att(r[col["3PMA"]]), made_att(r[col["FTMA"]])
         g = lambda k: num(r[col[k]]) if k in col else None
         out.append({"number": jersey, "name": name, "class": cls,

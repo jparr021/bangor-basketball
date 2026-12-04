@@ -62,6 +62,13 @@ class FlatGameStats(unittest.TestCase):
         later = games[dt.date(2026, 12, 3)]["players"][0]
         self.assertEqual((later["number"], later["name"], later["class"]), ("1", "Holton Reetz", "SR"))
 
+    def test_unreadable_athlete_is_skipped_not_left_nameless(self):
+        self.wb.active.append(["Black River Falls", dt.datetime(2026, 11, 30), "#7", 0, "1/1", "0/0", "0/0",
+                               0, 0, 0, 0, 0, 0, 0, 0, 0, 2])
+        players = parse_flat_game_stats("2026-27", self.wb, {})[dt.date(2026, 11, 30)]["players"]
+        self.assertTrue(all(p["name"] for p in players))
+        self.assertEqual(len(players), 2)
+
     def test_skips_games_that_have_their_own_tab(self):
         games = parse_flat_game_stats("2026-27", self.wb, {}, skip={dt.date(2026, 11, 30)})
         self.assertEqual(list(games), [dt.date(2026, 12, 3)])

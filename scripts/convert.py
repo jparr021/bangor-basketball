@@ -608,7 +608,16 @@ def load_extra_boxscores():
             for r in csv.DictReader(f):
                 box[r["date"]].append({"number": (r.get("number") or "").strip(), "name": r["name"].strip(),
                                        **{k: num(r.get(k)) for k in STAT_COLS}})
-    return opp, lines, news, box
+    # Full Bangor box scores from Hudl box-score reports (overrides/hudl_boxscores.csv). Where a game has one,
+    # it replaces the season sheet's game tab: the sheets were typed from these reports, with typos.
+    hudl = defaultdict(list)
+    p5 = os.path.join(ROOT, "overrides", "hudl_boxscores.csv")
+    if os.path.exists(p5):
+        with open(p5) as f:
+            for r in csv.DictReader(f):
+                hudl[r["date"]].append({"number": (r.get("number") or "").strip(), "name": r["name"].strip(),
+                                        **{k: num(r.get(k)) for k in STAT_COLS}})
+    return opp, lines, news, box, hudl
 
 
 
@@ -661,7 +670,7 @@ def dated_results(sheet_seasons):
 
 # ---------------------------------------------------------------- main
 def main():
-    extra_opp, extra_lines, extra_news, extra_box = load_extra_boxscores()
+    extra_opp, extra_lines, extra_news, extra_box, extra_hudl = load_extra_boxscores()
     os.makedirs(OUT, exist_ok=True)
     games_out, pg_out, opp_out, totals_out = [], [], [], []
     sources = [p for p in sorted(glob.glob(os.path.join(SRC, "*.xlsx")))]
@@ -828,6 +837,10 @@ def main():
                     for q in extra_opp[g["date"]]:
                         names = full.get(q["name"].lower(), [])
                         opp_players.append(dict(q, name=names[0]) if len(names) == 1 and " " not in q["name"] else q)
+            if extra_hudl.get(g["date"]):  # a Hudl box-score report: every stat, for every player
+                cls = {q["name"]: q.get("class", "") for q in (players or [])}
+                players = [dict(q, **{"class": cls.get(q["name"], "")}) for q in extra_hudl[g["date"]]]
+                g["box_source"] = "hudl"
             nw = extra_news.get(g["date"])
             if nw and not players:  # newspaper leaders only: points and rebounds for a few players
                 players = nw["bangor"]

@@ -2483,301 +2483,299 @@ game_id,season,date,opponent,player_id,name,number,class,min,fgm,fga,tpm,tpa,ftm
 2017-18-29,2017-18,2018-03-17,McDonell Central,grant-manke,Grant Manke,35,,31,6,10,0,0,7,8,,,13,2,0,2,2,2,19,
 2017-18-29,2017-18,2018-03-17,McDonell Central,zane-langrehr,Zane Langrehr,53,,0,0,0,0,0,0,0,,,0,0,0,0,0,0,0,
 2017-18-29,2017-18,2018-03-17,McDonell Central,garrett-krueger,Garrett Krueger,55,,16,3,4,0,0,1,2,,,5,1,0,1,2,3,7,
-2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,jaymeson-freit,Jaymeson Freit,1,,,2,6,1,4,2,4,,,6,4,,0,,,7,
-2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,trevor-jones,Trevor Jones,2,,,1,10,0,7,4,6,,,5,4,,0,,,6,
-2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,dalton-peters,Dalton Peters,3,,,0,2,0,2,2,2,,,1,0,,0,,,2,
-2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,dylan-sprain,Dylan Sprain,5,,,1,1,0,0,2,3,,,2,0,,0,,,4,
-2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,jaden-fargen,Jaden Fargen,11,,,1,2,0,0,0,0,,,5,0,,0,,,2,
-2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,zane-langrehr,Zane Langrehr,12,,,4,11,3,8,0,0,,,4,1,,0,,,11,
-2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,0,0,,,2,0,,0,,,2,
-2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,hank-reader,Hank Reader,31,,,1,7,0,4,0,0,,,4,7,,0,,,2,
-2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,grant-manke,Grant Manke,35,,,14,21,0,0,8,13,,,12,0,,0,,,36,
-2018-19-02,2018-19,2018-12-01,West Salem,jaymeson-freit,Jaymeson Freit,1,,,2,5,1,3,1,4,,,4,3,4,0,,,6,
-2018-19-02,2018-19,2018-12-01,West Salem,trevor-jones,Trevor Jones,2,,,3,10,0,5,6,10,,,3,2,3,1,,,12,
-2018-19-02,2018-19,2018-12-01,West Salem,dylan-sprain,Dylan Sprain,5,,,0,2,0,1,3,6,,,2,0,1,0,,,3,
-2018-19-02,2018-19,2018-12-01,West Salem,jaden-fargen,Jaden Fargen,11,,,1,3,0,0,0,0,,,1,1,0,0,,,2,
-2018-19-02,2018-19,2018-12-01,West Salem,zane-langrehr,Zane Langrehr,12,,,4,8,3,4,4,5,,,4,2,0,2,,,15,
-2018-19-02,2018-19,2018-12-01,West Salem,brayden-horstman,Brayden Horstman,23,,,2,2,0,0,1,4,,,2,2,0,0,,,5,
-2018-19-02,2018-19,2018-12-01,West Salem,hank-reader,Hank Reader,31,,,5,10,2,3,4,5,,,7,5,0,0,,,16,
-2018-19-02,2018-19,2018-12-01,West Salem,grant-manke,Grant Manke,35,,,5,7,2,2,3,6,,,12,1,2,0,,,15,
-2018-19-03,2018-19,2018-12-07,New Lisbon,jaymeson-freit,Jaymeson Freit,1,,,4,8,4,4,3,6,,,8,10,1,0,,,15,
-2018-19-03,2018-19,2018-12-07,New Lisbon,trevor-jones,Trevor Jones,2,,,2,7,0,1,4,4,,,4,1,2,0,,,8,
-2018-19-03,2018-19,2018-12-07,New Lisbon,dalton-peters,Dalton Peters,3,,,2,3,2,3,2,4,,,1,1,2,0,,,8,
-2018-19-03,2018-19,2018-12-07,New Lisbon,dylan-sprain,Dylan Sprain,5,,,1,3,0,2,1,2,,,0,0,0,0,,,3,
-2018-19-03,2018-19,2018-12-07,New Lisbon,jaden-fargen,Jaden Fargen,11,,,1,4,0,0,1,2,,,7,0,1,0,,,3,
-2018-19-03,2018-19,2018-12-07,New Lisbon,zane-langrehr,Zane Langrehr,12,,,4,9,2,7,2,2,,,1,4,0,0,,,12,
-2018-19-03,2018-19,2018-12-07,New Lisbon,cody-lambert,Cody Lambert,20,,,0,1,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-03,2018-19,2018-12-07,New Lisbon,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,0,2,,,2,0,1,0,,,2,
-2018-19-03,2018-19,2018-12-07,New Lisbon,hank-reader,Hank Reader,31,,,0,3,0,1,13,14,,,4,2,5,0,,,13,
-2018-19-03,2018-19,2018-12-07,New Lisbon,grant-manke,Grant Manke,35,,,10,15,0,0,7,11,,,8,0,0,0,,,27,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,jaymeson-freit,Jaymeson Freit,1,,,3,9,1,6,0,0,,,4,5,3,0,,,7,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,trevor-jones,Trevor Jones,2,,,5,11,0,3,0,1,,,9,1,3,0,,,10,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,dalton-peters,Dalton Peters,3,,,0,1,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,dylan-sprain,Dylan Sprain,5,,,0,1,0,0,0,0,,,2,0,1,0,,,0,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,jaden-fargen,Jaden Fargen,11,,,1,4,0,1,2,3,,,1,1,0,0,,,4,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,zane-langrehr,Zane Langrehr,12,,,5,18,2,9,3,3,,,5,2,2,0,,,15,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,brayden-horstman,Brayden Horstman,23,,,1,1,0,0,0,0,,,2,0,0,0,,,2,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,hank-reader,Hank Reader,31,,,2,6,0,0,0,1,,,2,3,0,0,,,0,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,grant-manke,Grant Manke,35,,,8,15,0,0,8,9,,,18,1,3,2,,,24,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,sam-wittmershaus,Sam Wittmershaus,52,,,,,,,,,,,0,0,0,0,,,,
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,will-reader,Will Reader,53,,,,,,,,,,,0,0,0,0,,,,
-2018-19-05,2018-19,2018-12-14,Necedah,jaymeson-freit,Jaymeson Freit,1,,,1,2,0,1,0,0,,,2,4,1,0,,,2,
-2018-19-05,2018-19,2018-12-14,Necedah,trevor-jones,Trevor Jones,2,,,3,6,2,2,1,2,,,8,8,3,0,,,9,
-2018-19-05,2018-19,2018-12-14,Necedah,dalton-peters,Dalton Peters,3,,,1,3,1,2,1,2,,,2,1,0,0,,,4,
-2018-19-05,2018-19,2018-12-14,Necedah,dylan-sprain,Dylan Sprain,5,,,1,2,0,1,0,1,,,1,0,0,0,,,2,
-2018-19-05,2018-19,2018-12-14,Necedah,jaden-fargen,Jaden Fargen,11,,,3,7,0,0,0,0,,,3,0,1,0,,,6,
-2018-19-05,2018-19,2018-12-14,Necedah,zane-langrehr,Zane Langrehr,12,,,7,10,0,1,0,0,,,6,3,0,0,,,14,
-2018-19-05,2018-19,2018-12-14,Necedah,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,1,,,2,0,0,0,,,0,
-2018-19-05,2018-19,2018-12-14,Necedah,brayden-horstman,Brayden Horstman,23,,,2,3,0,0,0,0,,,2,0,2,0,,,4,
-2018-19-05,2018-19,2018-12-14,Necedah,hank-reader,Hank Reader,31,,,3,3,1,1,1,1,,,1,3,1,0,,,8,
-2018-19-05,2018-19,2018-12-14,Necedah,mathieu-oesterle,Mathieu Oesterle,33,,,0,1,0,0,0,0,,,1,1,0,0,,,0,
-2018-19-05,2018-19,2018-12-14,Necedah,grant-manke,Grant Manke,35,,,10,11,0,0,1,2,,,4,2,2,0,,,21,
-2018-19-05,2018-19,2018-12-14,Necedah,sam-wittmershaus,Sam Wittmershaus,52,,,0,3,0,2,0,0,,,1,0,0,0,,,0,
-2018-19-05,2018-19,2018-12-14,Necedah,will-reader,Will Reader,53,,,0,2,0,0,2,2,,,1,0,0,0,,,2,
-2018-19-06,2018-19,2018-12-20,Wonewoc-Center,jaymeson-freit,Jaymeson Freit,1,,,2,5,0,1,0,0,,,7,4,2,0,,,4,
-2018-19-06,2018-19,2018-12-20,Wonewoc-Center,trevor-jones,Trevor Jones,2,,,4,10,0,4,1,1,,,3,4,2,0,,,8,
-2018-19-06,2018-19,2018-12-20,Wonewoc-Center,dylan-sprain,Dylan Sprain,5,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-06,2018-19,2018-12-20,Wonewoc-Center,jaden-fargen,Jaden Fargen,11,,,3,9,1,2,0,0,,,2,0,0,0,,,7,
-2018-19-06,2018-19,2018-12-20,Wonewoc-Center,zane-langrehr,Zane Langrehr,12,,,8,13,2,5,0,0,,,1,5,1,0,,,18,
-2018-19-06,2018-19,2018-12-20,Wonewoc-Center,brayden-horstman,Brayden Horstman,23,,,2,2,0,0,0,0,,,3,0,1,0,,,4,
-2018-19-06,2018-19,2018-12-20,Wonewoc-Center,hank-reader,Hank Reader,31,,,3,6,1,1,0,0,,,4,4,1,0,,,7,
-2018-19-06,2018-19,2018-12-20,Wonewoc-Center,grant-manke,Grant Manke,35,,,8,14,0,1,4,5,,,7,1,3,2,,,20,
-2018-19-07,2018-19,2018-12-27,De Soto,jaymeson-freit,Jaymeson Freit,1,,,6,11,3,5,0,0,,,5,5,1,0,,,15,
-2018-19-07,2018-19,2018-12-27,De Soto,trevor-jones,Trevor Jones,2,,,2,6,1,4,0,0,,,6,4,0,0,,,5,
-2018-19-07,2018-19,2018-12-27,De Soto,dalton-peters,Dalton Peters,3,,,0,3,0,3,0,0,,,1,0,0,0,,,0,
-2018-19-07,2018-19,2018-12-27,De Soto,dylan-sprain,Dylan Sprain,5,,,0,0,0,3,0,0,,,2,1,1,0,,,0,
-2018-19-07,2018-19,2018-12-27,De Soto,jaden-fargen,Jaden Fargen,11,,,3,7,0,2,0,0,,,2,1,0,0,,,6,
-2018-19-07,2018-19,2018-12-27,De Soto,zane-langrehr,Zane Langrehr,12,,,6,13,1,3,0,0,,,3,4,2,1,,,13,
-2018-19-07,2018-19,2018-12-27,De Soto,cody-lambert,Cody Lambert,20,,,0,0,0,0,1,2,,,2,0,1,0,,,1,
-2018-19-07,2018-19,2018-12-27,De Soto,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,0,0,,,2,1,0,0,,,2,
-2018-19-07,2018-19,2018-12-27,De Soto,hank-reader,Hank Reader,31,,,5,11,1,2,0,0,,,5,3,3,1,,,11,
-2018-19-07,2018-19,2018-12-27,De Soto,mathieu-oesterle,Mathieu Oesterle,33,,,0,2,0,1,0,0,,,0,0,2,0,,,0,
-2018-19-07,2018-19,2018-12-27,De Soto,grant-manke,Grant Manke,35,,,8,11,1,1,0,0,,,11,1,1,0,,,17,
-2018-19-07,2018-19,2018-12-27,De Soto,sam-wittmershaus,Sam Wittmershaus,52,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-07,2018-19,2018-12-27,De Soto,will-reader,Will Reader,53,,,0,1,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-07,2018-19,2018-12-27,De Soto,michael-reed,Michael Reed,54,,,1,1,0,0,0,0,,,2,0,0,0,,,2,
-2018-19-08,2018-19,2018-12-28,Westby,jaymeson-freit,Jaymeson Freit,1,,,3,12,0,4,0,0,,,8,6,3,0,,,6,
-2018-19-08,2018-19,2018-12-28,Westby,trevor-jones,Trevor Jones,2,,,5,13,2,4,1,3,,,4,2,2,1,,,13,
-2018-19-08,2018-19,2018-12-28,Westby,dalton-peters,Dalton Peters,3,,,0,0,0,0,2,2,,,0,0,0,0,,,2,
-2018-19-08,2018-19,2018-12-28,Westby,dylan-sprain,Dylan Sprain,5,,,1,1,0,0,0,0,,,0,0,0,0,,,2,
-2018-19-08,2018-19,2018-12-28,Westby,jaden-fargen,Jaden Fargen,11,,,2,5,0,1,1,1,,,2,0,0,0,,,5,
-2018-19-08,2018-19,2018-12-28,Westby,zane-langrehr,Zane Langrehr,12,,,4,10,3,7,1,3,,,4,3,0,0,,,12,
-2018-19-08,2018-19,2018-12-28,Westby,brayden-horstman,Brayden Horstman,23,,,0,1,0,0,0,0,,,2,0,0,0,,,0,
-2018-19-08,2018-19,2018-12-28,Westby,hank-reader,Hank Reader,31,,,4,6,0,1,1,2,,,6,4,0,0,,,9,
-2018-19-08,2018-19,2018-12-28,Westby,grant-manke,Grant Manke,35,,,2,3,0,0,1,2,,,10,1,0,0,,,5,
-2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,jaymeson-freit,Jaymeson Freit,1,,,5,9,2,2,0,2,,,2,6,2,0,,,12,
-2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,trevor-jones,Trevor Jones,2,,,4,10,2,4,0,4,,,2,2,0,0,,,10,
-2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,dylan-sprain,Dylan Sprain,5,,,1,1,0,0,0,0,,,1,0,0,0,,,2,
-2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,jaden-fargen,Jaden Fargen,11,,,1,1,1,1,0,0,,,1,0,0,0,,,3,
-2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,zane-langrehr,Zane Langrehr,12,,,5,14,3,6,0,1,,,4,1,1,1,,,13,
-2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,brayden-horstman,Brayden Horstman,23,,,1,1,0,0,0,0,,,1,0,0,0,,,2,
-2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,hank-reader,Hank Reader,31,,,3,8,1,2,1,4,,,6,4,0,1,,,8,
-2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,grant-manke,Grant Manke,35,,,7,10,0,1,1,3,,,15,1,2,0,,,15,
-2018-19-10,2018-19,2019-01-08,Royall,jaymeson-freit,Jaymeson Freit,1,,,0,8,0,3,0,1,,,2,3,0,0,,,0,
-2018-19-10,2018-19,2019-01-08,Royall,trevor-jones,Trevor Jones,2,,,1,5,1,4,3,4,,,1,1,1,0,,,6,
-2018-19-10,2018-19,2019-01-08,Royall,dalton-peters,Dalton Peters,3,,,1,1,1,1,2,2,,,0,0,0,0,,,5,
-2018-19-10,2018-19,2019-01-08,Royall,dylan-sprain,Dylan Sprain,5,,,2,3,0,1,0,0,,,1,0,0,0,,,4,
-2018-19-10,2018-19,2019-01-08,Royall,jaden-fargen,Jaden Fargen,11,,,1,3,0,0,0,0,,,1,0,2,0,,,2,
-2018-19-10,2018-19,2019-01-08,Royall,zane-langrehr,Zane Langrehr,12,,,3,10,2,4,0,0,,,8,1,2,0,,,8,
-2018-19-10,2018-19,2019-01-08,Royall,brayden-horstman,Brayden Horstman,23,,,0,1,0,0,1,2,,,1,0,0,0,,,1,
-2018-19-10,2018-19,2019-01-08,Royall,hank-reader,Hank Reader,31,,,2,4,0,1,0,0,,,0,2,2,0,,,4,
-2018-19-10,2018-19,2019-01-08,Royall,grant-manke,Grant Manke,35,,,10,15,0,0,2,6,,,19,5,0,0,,,22,
-2018-19-11,2018-19,2019-01-11,Hillsboro,jaymeson-freit,Jaymeson Freit,1,,,4,7,0,2,2,2,,,1,2,4,0,,,10,
-2018-19-11,2018-19,2019-01-11,Hillsboro,trevor-jones,Trevor Jones,2,,,2,6,2,3,2,4,,,6,2,1,0,,,8,
-2018-19-11,2018-19,2019-01-11,Hillsboro,dalton-peters,Dalton Peters,3,,,1,3,0,1,1,2,,,0,1,0,0,,,3,
-2018-19-11,2018-19,2019-01-11,Hillsboro,dylan-sprain,Dylan Sprain,5,,,0,3,0,0,0,0,,,4,1,0,0,,,0,
-2018-19-11,2018-19,2019-01-11,Hillsboro,jaden-fargen,Jaden Fargen,11,,,1,8,0,2,3,4,,,3,1,1,0,,,5,
-2018-19-11,2018-19,2019-01-11,Hillsboro,zane-langrehr,Zane Langrehr,12,,,4,10,1,6,3,4,,,7,3,1,0,,,12,
-2018-19-11,2018-19,2019-01-11,Hillsboro,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-11,2018-19,2019-01-11,Hillsboro,brayden-horstman,Brayden Horstman,23,,,0,0,0,0,0,0,,,1,1,1,0,,,0,
-2018-19-11,2018-19,2019-01-11,Hillsboro,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,1,2,,,1,0,0,0,,,1,
-2018-19-11,2018-19,2019-01-11,Hillsboro,mathieu-oesterle,Mathieu Oesterle,33,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-11,2018-19,2019-01-11,Hillsboro,grant-manke,Grant Manke,35,,,10,15,0,1,4,6,,,14,0,1,4,,,24,
-2018-19-11,2018-19,2019-01-11,Hillsboro,will-reader,Will Reader,53,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-12,2018-19,2019-01-17,Cashton,jaymeson-freit,Jaymeson Freit,1,,,7,10,1,1,2,2,,,5,4,1,0,,,17,
-2018-19-12,2018-19,2019-01-17,Cashton,trevor-jones,Trevor Jones,2,,,3,8,0,4,2,2,,,8,3,1,0,,,8,
-2018-19-12,2018-19,2019-01-17,Cashton,dalton-peters,Dalton Peters,3,,,0,2,0,2,0,0,,,1,0,1,0,,,0,
-2018-19-12,2018-19,2019-01-17,Cashton,dylan-sprain,Dylan Sprain,5,,,0,0,0,0,0,2,,,0,0,0,0,,,0,
-2018-19-12,2018-19,2019-01-17,Cashton,jaden-fargen,Jaden Fargen,11,,,2,5,0,0,0,0,,,1,2,4,0,,,4,
-2018-19-12,2018-19,2019-01-17,Cashton,zane-langrehr,Zane Langrehr,12,,,4,17,0,6,2,4,,,5,4,2,0,,,10,
-2018-19-12,2018-19,2019-01-17,Cashton,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-12,2018-19,2019-01-17,Cashton,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,1,2,,,0,0,0,0,,,3,
-2018-19-12,2018-19,2019-01-17,Cashton,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-12,2018-19,2019-01-17,Cashton,hank-reader,Hank Reader,31,,,3,11,0,2,4,4,,,7,4,2,0,,,10,
-2018-19-12,2018-19,2019-01-17,Cashton,grant-manke,Grant Manke,35,,,13,19,0,0,7,9,,,18,0,0,1,,,33,
-2018-19-13,2018-19,2019-01-25,New Lisbon,jaymeson-freit,Jaymeson Freit,1,,,8,16,2,4,0,0,,,3,2,2,0,,,18,
-2018-19-13,2018-19,2019-01-25,New Lisbon,trevor-jones,Trevor Jones,2,,,4,9,0,2,3,5,,,2,0,0,1,,,11,
-2018-19-13,2018-19,2019-01-25,New Lisbon,dylan-sprain,Dylan Sprain,5,,,0,2,0,1,0,0,,,2,0,0,0,,,0,
-2018-19-13,2018-19,2019-01-25,New Lisbon,jaden-fargen,Jaden Fargen,11,,,1,3,0,1,1,2,,,5,2,1,0,,,3,
-2018-19-13,2018-19,2019-01-25,New Lisbon,zane-langrehr,Zane Langrehr,12,,,3,11,1,4,0,0,,,4,3,2,0,,,7,
-2018-19-13,2018-19,2019-01-25,New Lisbon,cody-lambert,Cody Lambert,20,,,2,4,1,1,0,0,,,0,0,0,0,,,5,
-2018-19-13,2018-19,2019-01-25,New Lisbon,brayden-horstman,Brayden Horstman,23,,,2,4,0,0,5,6,,,4,0,0,0,,,9,
-2018-19-13,2018-19,2019-01-25,New Lisbon,dalton-johnson,Dalton Johnson,24,,,1,1,0,0,0,0,,,1,0,0,0,,,2,
-2018-19-13,2018-19,2019-01-25,New Lisbon,hank-reader,Hank Reader,31,,,6,10,2,3,2,2,,,4,3,3,0,,,16,
-2018-19-13,2018-19,2019-01-25,New Lisbon,mathieu-oesterle,Mathieu Oesterle,33,,,0,0,0,0,0,0,,,1,0,0,0,,,0,
-2018-19-13,2018-19,2019-01-25,New Lisbon,grant-manke,Grant Manke,35,,,7,9,0,0,5,7,,,18,0,1,1,,,19,
-2018-19-13,2018-19,2019-01-25,New Lisbon,sam-wittmershaus,Sam Wittmershaus,52,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-13,2018-19,2019-01-25,New Lisbon,will-reader,Will Reader,53,,,0,0,0,0,0,2,,,0,0,0,0,,,0,
-2018-19-13,2018-19,2019-01-25,New Lisbon,michael-reed,Michael Reed,54,,,0,0,0,0,0,0,,,,0,0,0,,,0,
-2018-19-14,2018-19,2019-02-04,Brookwood,jaymeson-freit,Jaymeson Freit,1,,,2,8,1,6,1,2,,,3,2,2,0,,,6,
-2018-19-14,2018-19,2019-02-04,Brookwood,trevor-jones,Trevor Jones,2,,,2,9,1,3,1,2,,,7,8,2,0,,,6,
-2018-19-14,2018-19,2019-02-04,Brookwood,dylan-sprain,Dylan Sprain,5,,,1,2,0,1,0,0,,,3,2,0,0,,,2,
-2018-19-14,2018-19,2019-02-04,Brookwood,jaden-fargen,Jaden Fargen,11,,,0,4,0,1,1,2,,,2,1,0,0,,,1,
-2018-19-14,2018-19,2019-02-04,Brookwood,zane-langrehr,Zane Langrehr,12,,,5,10,3,7,2,2,,,4,2,1,0,,,15,
-2018-19-14,2018-19,2019-02-04,Brookwood,cody-lambert,Cody Lambert,20,,,1,1,0,0,0,0,,,0,0,0,0,,,2,
-2018-19-14,2018-19,2019-02-04,Brookwood,brayden-horstman,Brayden Horstman,23,,,0,1,0,0,0,0,,,1,0,0,0,,,0,
-2018-19-14,2018-19,2019-02-04,Brookwood,dalton-johnson,Dalton Johnson,24,,,1,1,0,0,0,0,,,1,0,0,0,,,2,
-2018-19-14,2018-19,2019-02-04,Brookwood,hank-reader,Hank Reader,31,,,5,9,0,3,0,0,,,5,5,4,0,,,10,
-2018-19-14,2018-19,2019-02-04,Brookwood,mathieu-oesterle,Mathieu Oesterle,33,,,1,1,1,1,0,0,,,0,1,0,0,,,3,
-2018-19-14,2018-19,2019-02-04,Brookwood,grant-manke,Grant Manke,35,,,11,14,0,0,3,4,,,16,2,1,3,,,25,
-2018-19-15,2018-19,2019-02-05,Wonewoc-Center,jaymeson-freit,Jaymeson Freit,1,,,1,5,0,2,0,0,,,6,9,3,0,,,2,
-2018-19-15,2018-19,2019-02-05,Wonewoc-Center,trevor-jones,Trevor Jones,2,,,7,14,1,4,0,0,,,5,5,0,0,,,15,
-2018-19-15,2018-19,2019-02-05,Wonewoc-Center,dylan-sprain,Dylan Sprain,5,,,1,1,0,0,0,0,,,1,1,0,0,,,2,
-2018-19-15,2018-19,2019-02-05,Wonewoc-Center,jaden-fargen,Jaden Fargen,11,,,2,2,0,0,0,0,,,3,0,2,0,,,4,
-2018-19-15,2018-19,2019-02-05,Wonewoc-Center,zane-langrehr,Zane Langrehr,12,,,4,13,1,5,0,0,,,5,4,0,0,,,9,
-2018-19-15,2018-19,2019-02-05,Wonewoc-Center,brayden-horstman,Brayden Horstman,23,,,0,3,0,0,0,0,,,1,0,0,0,,,0,
-2018-19-15,2018-19,2019-02-05,Wonewoc-Center,hank-reader,Hank Reader,31,,,9,19,3,7,0,0,,,2,5,6,0,,,21,
-2018-19-15,2018-19,2019-02-05,Wonewoc-Center,grant-manke,Grant Manke,35,,,12,16,0,1,0,1,,,18,1,0,1,,,24,
-2018-19-16,2018-19,2019-02-08,Royall,jaymeson-freit,Jaymeson Freit,1,,,3,8,0,2,3,4,,,5,3,4,1,,,9,
-2018-19-16,2018-19,2019-02-08,Royall,trevor-jones,Trevor Jones,2,,,2,11,1,4,1,3,,,3,1,1,0,,,6,
-2018-19-16,2018-19,2019-02-08,Royall,dylan-sprain,Dylan Sprain,5,,,0,0,0,0,2,2,,,3,0,0,0,,,2,
-2018-19-16,2018-19,2019-02-08,Royall,jaden-fargen,Jaden Fargen,11,,,1,3,0,1,0,0,,,1,0,0,1,,,2,
-2018-19-16,2018-19,2019-02-08,Royall,zane-langrehr,Zane Langrehr,12,,,7,10,3,3,0,0,,,6,1,1,0,,,17,
-2018-19-16,2018-19,2019-02-08,Royall,cody-lambert,Cody Lambert,20,,,0,1,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-16,2018-19,2019-02-08,Royall,brayden-horstman,Brayden Horstman,23,,,0,0,0,0,0,2,,,0,0,0,0,,,0,
-2018-19-16,2018-19,2019-02-08,Royall,dalton-johnson,Dalton Johnson,24,,,1,1,0,0,0,0,,,0,0,0,0,,,2,
-2018-19-16,2018-19,2019-02-08,Royall,hank-reader,Hank Reader,31,,,3,6,1,2,2,2,,,5,5,2,0,,,9,
-2018-19-16,2018-19,2019-02-08,Royall,mathieu-oesterle,Mathieu Oesterle,33,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-16,2018-19,2019-02-08,Royall,grant-manke,Grant Manke,35,,,8,14,0,1,11,12,,,8,3,0,0,,,27,
-2018-19-17,2018-19,2019-02-14,Hillsboro,jaymeson-freit,Jaymeson Freit,1,,,5,6,3,3,0,0,,,2,5,3,0,,,13,
-2018-19-17,2018-19,2019-02-14,Hillsboro,trevor-jones,Trevor Jones,2,,,1,8,0,0,0,0,,,5,1,0,0,,,2,
-2018-19-17,2018-19,2019-02-14,Hillsboro,dylan-sprain,Dylan Sprain,5,,,0,2,0,1,0,1,,,1,0,0,0,,,0,
-2018-19-17,2018-19,2019-02-14,Hillsboro,jaden-fargen,Jaden Fargen,11,,,2,4,0,0,1,1,,,7,0,0,0,,,5,
-2018-19-17,2018-19,2019-02-14,Hillsboro,zane-langrehr,Zane Langrehr,12,,,5,8,3,5,2,2,,,0,1,4,0,,,15,
-2018-19-17,2018-19,2019-02-14,Hillsboro,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-17,2018-19,2019-02-14,Hillsboro,brayden-horstman,Brayden Horstman,23,,,0,2,0,0,0,2,,,6,0,0,0,,,0,
-2018-19-17,2018-19,2019-02-14,Hillsboro,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-17,2018-19,2019-02-14,Hillsboro,hank-reader,Hank Reader,31,,,6,17,3,7,4,4,,,4,2,3,0,,,19,
-2018-19-17,2018-19,2019-02-14,Hillsboro,grant-manke,Grant Manke,35,,,10,14,0,0,5,8,,,9,1,1,0,,,25,
-2018-19-18,2018-19,2019-02-15,Black River Falls,jaymeson-freit,Jaymeson Freit,1,,,4,7,2,3,2,2,,,3,3,1,0,,,12,
-2018-19-18,2018-19,2019-02-15,Black River Falls,trevor-jones,Trevor Jones,2,,,0,4,0,2,2,4,,,6,7,4,0,,,2,
-2018-19-18,2018-19,2019-02-15,Black River Falls,dalton-peters,Dalton Peters,3,,,0,2,0,0,0,0,,,1,0,1,1,,,0,
-2018-19-18,2018-19,2019-02-15,Black River Falls,dylan-sprain,Dylan Sprain,5,,,0,0,0,0,0,0,,,1,1,0,0,,,0,
-2018-19-18,2018-19,2019-02-15,Black River Falls,jaden-fargen,Jaden Fargen,11,,,0,3,0,1,0,0,,,1,1,1,0,,,0,
-2018-19-18,2018-19,2019-02-15,Black River Falls,zane-langrehr,Zane Langrehr,12,,,3,13,2,7,2,2,,,2,1,1,0,,,10,
-2018-19-18,2018-19,2019-02-15,Black River Falls,brayden-horstman,Brayden Horstman,23,,,0,0,0,0,0,0,,,3,0,0,0,,,0,
-2018-19-18,2018-19,2019-02-15,Black River Falls,hank-reader,Hank Reader,31,,,6,12,4,5,2,5,,,5,2,1,0,,,18,
-2018-19-18,2018-19,2019-02-15,Black River Falls,grant-manke,Grant Manke,35,,,7,11,0,0,7,9,,,19,1,0,0,,,21,
-2018-19-19,2018-19,2019-02-16,Necedah,jaymeson-freit,Jaymeson Freit,1,,,2,4,0,1,0,0,,,4,4,1,0,,,4,
-2018-19-19,2018-19,2019-02-16,Necedah,trevor-jones,Trevor Jones,2,,,5,12,1,4,0,0,,,3,5,0,0,,,11,
-2018-19-19,2018-19,2019-02-16,Necedah,dalton-peters,Dalton Peters,3,,,0,3,0,1,0,0,,,1,0,0,0,,,0,
-2018-19-19,2018-19,2019-02-16,Necedah,dylan-sprain,Dylan Sprain,5,,,0,2,0,0,0,0,,,3,0,0,0,,,0,
-2018-19-19,2018-19,2019-02-16,Necedah,jaden-fargen,Jaden Fargen,11,,,3,6,0,0,1,2,,,1,0,2,0,,,7,
-2018-19-19,2018-19,2019-02-16,Necedah,zane-langrehr,Zane Langrehr,12,,,5,7,4,6,0,0,,,0,0,0,1,,,14,
-2018-19-19,2018-19,2019-02-16,Necedah,cody-lambert,Cody Lambert,20,,,1,3,0,1,0,0,,,3,0,1,0,,,2,
-2018-19-19,2018-19,2019-02-16,Necedah,brayden-horstman,Brayden Horstman,23,,,3,3,0,0,1,1,,,6,0,3,0,,,7,
-2018-19-19,2018-19,2019-02-16,Necedah,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,,,0,0,0,1,,,0,
-2018-19-19,2018-19,2019-02-16,Necedah,hank-reader,Hank Reader,31,,,3,7,0,3,2,2,,,3,3,1,0,,,8,
-2018-19-19,2018-19,2019-02-16,Necedah,grant-manke,Grant Manke,35,,,15,19,0,0,1,2,,,17,4,0,0,,,31,
-2018-19-20,2018-19,2019-02-18,Cashton,jaymeson-freit,Jaymeson Freit,1,,,2,9,0,3,4,6,,,8,9,5,0,,,8,
-2018-19-20,2018-19,2019-02-18,Cashton,trevor-jones,Trevor Jones,2,,,4,12,0,2,4,6,,,10,1,1,0,,,12,
-2018-19-20,2018-19,2019-02-18,Cashton,dalton-peters,Dalton Peters,3,,,1,4,0,1,1,2,,,1,0,1,0,,,3,
-2018-19-20,2018-19,2019-02-18,Cashton,dylan-sprain,Dylan Sprain,5,,,0,1,0,0,1,2,,,1,0,0,0,,,1,
-2018-19-20,2018-19,2019-02-18,Cashton,jaden-fargen,Jaden Fargen,11,,,0,2,0,0,0,0,,,1,0,1,0,,,0,
-2018-19-20,2018-19,2019-02-18,Cashton,zane-langrehr,Zane Langrehr,12,,,2,7,0,2,2,2,,,2,0,0,0,,,6,
-2018-19-20,2018-19,2019-02-18,Cashton,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-20,2018-19,2019-02-18,Cashton,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,0,0,,,2,0,1,0,,,2,
-2018-19-20,2018-19,2019-02-18,Cashton,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,,,1,0,0,0,,,0,
-2018-19-20,2018-19,2019-02-18,Cashton,hank-reader,Hank Reader,31,,,3,9,4,7,1,5,,,5,1,2,0,,,11,
-2018-19-20,2018-19,2019-02-18,Cashton,mathieu-oesterle,Mathieu Oesterle,33,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-20,2018-19,2019-02-18,Cashton,grant-manke,Grant Manke,35,,,9,16,1,1,11,14,,,15,1,0,2,,,30,
-2018-19-20,2018-19,2019-02-18,Cashton,sam-wittmershaus,Sam Wittmershaus,52,,,0,0,0,0,0,0,,,1,0,0,0,,,0,
-2018-19-20,2018-19,2019-02-18,Cashton,will-reader,Will Reader,53,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-21,2018-19,2019-02-21,Brookwood,jaymeson-freit,Jaymeson Freit,1,,,2,7,1,5,0,0,,,3,3,0,1,,,5,
-2018-19-21,2018-19,2019-02-21,Brookwood,trevor-jones,Trevor Jones,2,,,4,10,0,2,2,3,,,2,6,1,0,,,10,
-2018-19-21,2018-19,2019-02-21,Brookwood,dalton-peters,Dalton Peters,3,,,0,1,0,1,0,0,,,2,1,0,0,,,0,
-2018-19-21,2018-19,2019-02-21,Brookwood,dylan-sprain,Dylan Sprain,5,,,2,3,1,1,1,2,,,3,1,1,0,,,6,
-2018-19-21,2018-19,2019-02-21,Brookwood,jaden-fargen,Jaden Fargen,11,,,2,4,2,2,0,0,,,2,0,0,1,,,6,
-2018-19-21,2018-19,2019-02-21,Brookwood,zane-langrehr,Zane Langrehr,12,,,8,15,7,13,1,2,,,6,5,0,0,,,24,
-2018-19-21,2018-19,2019-02-21,Brookwood,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,,,1,1,0,1,,,0,
-2018-19-21,2018-19,2019-02-21,Brookwood,brayden-horstman,Brayden Horstman,23,,,0,1,0,0,0,0,,,2,0,0,0,,,0,
-2018-19-21,2018-19,2019-02-21,Brookwood,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,2,,,2,2,0,0,,,0,
-2018-19-21,2018-19,2019-02-21,Brookwood,hank-reader,Hank Reader,31,,,1,8,0,2,0,0,,,8,4,0,0,,,2,
-2018-19-21,2018-19,2019-02-21,Brookwood,mathieu-oesterle,Mathieu Oesterle,33,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-21,2018-19,2019-02-21,Brookwood,grant-manke,Grant Manke,35,,,11,15,0,0,7,8,,,17,1,1,1,,,29,
-2018-19-21,2018-19,2019-02-21,Brookwood,sam-wittmershaus,Sam Wittmershaus,52,,,1,1,1,1,0,0,,,1,0,0,0,,,3,
-2018-19-21,2018-19,2019-02-21,Brookwood,will-reader,Will Reader,53,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-21,2018-19,2019-02-21,Brookwood,michael-reed,Michael Reed,54,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-22,2018-19,2019-02-26,La Farge,jaymeson-freit,Jaymeson Freit,1,,,1,4,0,2,0,0,,,1,2,2,0,,,2,
-2018-19-22,2018-19,2019-02-26,La Farge,trevor-jones,Trevor Jones,2,,,7,8,0,0,0,0,,,3,3,3,0,,,14,
-2018-19-22,2018-19,2019-02-26,La Farge,dalton-peters,Dalton Peters,3,,,1,3,0,1,0,0,,,2,1,3,0,,,2,
-2018-19-22,2018-19,2019-02-26,La Farge,dylan-sprain,Dylan Sprain,5,,,1,3,0,0,0,0,,,4,1,0,0,,,2,
-2018-19-22,2018-19,2019-02-26,La Farge,jaden-fargen,Jaden Fargen,11,,,3,3,1,1,0,1,,,3,1,2,1,,,7,
-2018-19-22,2018-19,2019-02-26,La Farge,zane-langrehr,Zane Langrehr,12,,,1,8,1,4,1,4,,,2,3,1,0,,,4,
-2018-19-22,2018-19,2019-02-26,La Farge,cody-lambert,Cody Lambert,20,,,1,5,0,0,0,0,,,3,0,0,0,,,2,
-2018-19-22,2018-19,2019-02-26,La Farge,brayden-horstman,Brayden Horstman,23,,,1,1,0,0,4,4,,,8,1,0,0,,,6,
-2018-19-22,2018-19,2019-02-26,La Farge,hank-reader,Hank Reader,31,,,6,9,1,1,2,2,,,7,6,3,2,,,15,
-2018-19-22,2018-19,2019-02-26,La Farge,mathieu-oesterle,Mathieu Oesterle,33,,,3,4,0,1,0,0,,,2,1,1,0,,,6,
-2018-19-22,2018-19,2019-02-26,La Farge,grant-manke,Grant Manke,35,,,9,12,0,0,2,4,,,6,1,1,0,,,20,
-2018-19-22,2018-19,2019-02-26,La Farge,sam-wittmershaus,Sam Wittmershaus,52,,,0,1,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-22,2018-19,2019-02-26,La Farge,will-reader,Will Reader,53,,,0,0,0,0,0,1,,,3,0,0,0,,,0,
-2018-19-22,2018-19,2019-02-26,La Farge,michael-reed,Michael Reed,54,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,jaymeson-freit,Jaymeson Freit,1,,,4,10,1,4,0,0,,,3,3,1,0,,,9,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,trevor-jones,Trevor Jones,2,,,3,6,2,4,2,2,,,6,4,2,0,,,10,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,dalton-peters,Dalton Peters,3,,,0,1,0,1,0,0,,,2,1,0,0,,,0,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,dylan-sprain,Dylan Sprain,5,,,0,1,0,1,0,0,,,0,1,0,0,,,0,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,jaden-fargen,Jaden Fargen,11,,,2,7,1,2,0,2,,,3,2,1,0,,,5,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,zane-langrehr,Zane Langrehr,12,,,2,11,1,7,1,2,,,5,3,1,0,,,6,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,cody-lambert,Cody Lambert,20,,,1,1,1,1,0,0,,,0,0,0,0,,,3,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,brayden-horstman,Brayden Horstman,23,,,1,1,0,0,2,2,,,2,1,0,0,,,4,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,hank-reader,Hank Reader,31,,,6,10,2,2,0,0,,,0,2,3,0,,,14,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,mathieu-oesterle,Mathieu Oesterle,33,,,0,1,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,grant-manke,Grant Manke,35,,,8,16,0,0,5,7,,,17,1,1,2,,,21,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,sam-wittmershaus,Sam Wittmershaus,52,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,will-reader,Will Reader,53,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,michael-reed,Michael Reed,54,,,0,1,0,0,0,0,,,1,0,0,0,,,0,
-2018-19-24,2018-19,2019-03-02,New Lisbon,jaymeson-freit,Jaymeson Freit,1,,,1,7,0,1,0,0,,,5,4,3,0,,,2,
-2018-19-24,2018-19,2019-03-02,New Lisbon,trevor-jones,Trevor Jones,2,,,4,8,1,3,0,2,,,3,4,1,0,,,9,
-2018-19-24,2018-19,2019-03-02,New Lisbon,dalton-peters,Dalton Peters,3,,,0,0,0,0,0,0,,,1,1,1,0,,,0,
-2018-19-24,2018-19,2019-03-02,New Lisbon,dylan-sprain,Dylan Sprain,5,,,1,3,0,1,0,0,,,0,0,0,0,,,2,
-2018-19-24,2018-19,2019-03-02,New Lisbon,jaden-fargen,Jaden Fargen,11,,,2,4,0,0,0,1,,,2,1,1,0,,,4,
-2018-19-24,2018-19,2019-03-02,New Lisbon,zane-langrehr,Zane Langrehr,12,,,5,14,2,8,0,2,,,1,2,4,0,,,12,
-2018-19-24,2018-19,2019-03-02,New Lisbon,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,,,2,0,0,0,,,0,
-2018-19-24,2018-19,2019-03-02,New Lisbon,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,0,0,,,2,0,1,0,,,2,
-2018-19-24,2018-19,2019-03-02,New Lisbon,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-24,2018-19,2019-03-02,New Lisbon,hank-reader,Hank Reader,31,,,5,10,2,5,6,7,,,5,5,2,0,,,18,
-2018-19-24,2018-19,2019-03-02,New Lisbon,mathieu-oesterle,Mathieu Oesterle,33,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-24,2018-19,2019-03-02,New Lisbon,grant-manke,Grant Manke,35,,,15,18,0,0,6,8,,,18,3,3,1,,,36,
-2018-19-24,2018-19,2019-03-02,New Lisbon,will-reader,Will Reader,53,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-24,2018-19,2019-03-02,New Lisbon,michael-reed,Michael Reed,54,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-25,2018-19,2019-03-07,Blair-Taylor,jaymeson-freit,Jaymeson Freit,1,,,4,13,2,3,0,0,,,1,5,4,0,,,10,
-2018-19-25,2018-19,2019-03-07,Blair-Taylor,trevor-jones,Trevor Jones,2,,,3,10,0,4,0,5,,,7,1,2,0,,,6,
-2018-19-25,2018-19,2019-03-07,Blair-Taylor,dylan-sprain,Dylan Sprain,5,,,0,1,0,1,0,0,,,2,0,1,0,,,0,
-2018-19-25,2018-19,2019-03-07,Blair-Taylor,jaden-fargen,Jaden Fargen,11,,,1,3,0,0,0,0,,,1,0,0,0,,,2,
-2018-19-25,2018-19,2019-03-07,Blair-Taylor,zane-langrehr,Zane Langrehr,12,,,7,15,3,6,0,0,,,7,3,1,0,,,17,
-2018-19-25,2018-19,2019-03-07,Blair-Taylor,brayden-horstman,Brayden Horstman,23,,,0,2,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-25,2018-19,2019-03-07,Blair-Taylor,hank-reader,Hank Reader,31,,,3,9,1,1,2,2,,,1,3,1,0,,,9,
-2018-19-25,2018-19,2019-03-07,Blair-Taylor,grant-manke,Grant Manke,35,,,9,16,0,0,6,8,,,18,1,2,2,,,24,
-2018-19-26,2018-19,2019-03-09,Southwestern,jaymeson-freit,Jaymeson Freit,1,,,0,5,0,3,3,4,,,2,4,2,0,,,3,
-2018-19-26,2018-19,2019-03-09,Southwestern,trevor-jones,Trevor Jones,2,,,0,0,0,0,0,0,,,6,2,1,0,,,12,
-2018-19-26,2018-19,2019-03-09,Southwestern,dalton-peters,Dalton Peters,3,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-26,2018-19,2019-03-09,Southwestern,dylan-sprain,Dylan Sprain,5,,,0,0,0,0,0,0,,,1,0,0,0,,,0,
-2018-19-26,2018-19,2019-03-09,Southwestern,jaden-fargen,Jaden Fargen,11,,,2,3,1,1,0,0,,,1,0,0,1,,,5,
-2018-19-26,2018-19,2019-03-09,Southwestern,zane-langrehr,Zane Langrehr,12,,,6,11,4,5,0,0,,,2,4,0,0,,,16,
-2018-19-26,2018-19,2019-03-09,Southwestern,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-26,2018-19,2019-03-09,Southwestern,brayden-horstman,Brayden Horstman,23,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-26,2018-19,2019-03-09,Southwestern,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2018-19-26,2018-19,2019-03-09,Southwestern,hank-reader,Hank Reader,31,,,4,8,1,3,2,2,,,9,7,3,0,,,11,
-2018-19-26,2018-19,2019-03-09,Southwestern,grant-manke,Grant Manke,35,,,8,11,0,0,7,8,,,15,1,0,0,,,23,
-2018-19-27,2018-19,2019-03-15,Columbus Catholic,jaymeson-freit,Jaymeson Freit,1,,32,5,12,2,6,0,0,,,3,3,4,0,2,3,12,
-2018-19-27,2018-19,2019-03-15,Columbus Catholic,trevor-jones,Trevor Jones,2,,36,7,22,2,8,3,4,,,7,3,3,0,3,3,19,
-2018-19-27,2018-19,2019-03-15,Columbus Catholic,dylan-sprain,Dylan Sprain,5,,1,0,0,0,0,0,0,,,0,0,0,0,0,0,0,
-2018-19-27,2018-19,2019-03-15,Columbus Catholic,jaden-fargen,Jaden Fargen,11,,12,2,3,0,0,0,0,,,2,0,1,0,1,0,4,
-2018-19-27,2018-19,2019-03-15,Columbus Catholic,zane-langrehr,Zane Langrehr,12,,28,3,10,1,5,0,0,,,1,1,1,0,0,0,7,
-2018-19-27,2018-19,2019-03-15,Columbus Catholic,brayden-horstman,Brayden Horstman,23,,2,0,0,0,0,0,0,,,1,0,1,0,0,0,0,
-2018-19-27,2018-19,2019-03-15,Columbus Catholic,hank-reader,Hank Reader,31,,33,2,10,0,2,0,0,,,6,3,0,0,2,3,4,
-2018-19-27,2018-19,2019-03-15,Columbus Catholic,grant-manke,Grant Manke,35,,33,7,19,0,0,6,8,,,13,3,3,3,0,2,20,
+2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,hank-reader,Hank Reader,31,,,1,7,0,4,0,0,1,3,4,7,0,1,3,1,2,0
+2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,jaden-fargen,Jaden Fargen,11,,,1,2,0,0,0,0,2,3,5,0,1,0,3,0,2,0
+2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,zane-langrehr,Zane Langrehr,12,,,4,11,3,8,0,0,1,3,4,1,0,0,2,4,11,0
+2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,grant-manke,Grant Manke,35,,,14,21,0,0,8,13,6,6,12,0,0,0,0,2,36,0
+2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,0,0,1,1,2,0,0,0,0,0,2,0
+2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,dalton-peters,Dalton Peters,3,,,0,2,0,2,2,2,1,0,1,0,1,0,0,1,2,0
+2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,trevor-jones,Trevor Jones,2,,,1,10,0,7,4,6,1,4,5,4,2,0,3,4,6,0
+2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,jaymeson-freit,Jaymeson Freit,1,,,2,6,1,4,2,4,1,5,6,4,1,0,7,2,7,0
+2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,dylan-sprain,Dylan Sprain,5,,,1,1,0,0,2,3,1,1,2,0,0,0,0,2,4,0
+2018-19-02,2018-19,2018-12-01,West Salem,hank-reader,Hank Reader,31,,,5,10,2,3,4,5,1,6,7,5,0,0,6,2,16,0
+2018-19-02,2018-19,2018-12-01,West Salem,jaden-fargen,Jaden Fargen,11,,,1,3,0,0,0,0,0,1,1,1,0,0,0,0,2,1
+2018-19-02,2018-19,2018-12-01,West Salem,zane-langrehr,Zane Langrehr,12,,,4,8,3,4,4,5,2,2,4,2,0,2,2,0,15,0
+2018-19-02,2018-19,2018-12-01,West Salem,grant-manke,Grant Manke,35,,,5,7,2,2,3,6,2,10,12,1,2,0,2,2,15,0
+2018-19-02,2018-19,2018-12-01,West Salem,jaymeson-freit,Jaymeson Freit,1,,,2,5,1,3,1,4,0,4,4,3,4,0,7,3,6,1
+2018-19-02,2018-19,2018-12-01,West Salem,trevor-jones,Trevor Jones,2,,,3,10,0,5,6,10,1,2,3,2,3,1,6,3,12,0
+2018-19-02,2018-19,2018-12-01,West Salem,brayden-horstman,Brayden Horstman,23,,,2,2,0,0,1,4,1,1,2,2,0,0,2,1,5,0
+2018-19-02,2018-19,2018-12-01,West Salem,dylan-sprain,Dylan Sprain,5,,,0,2,0,1,3,6,0,2,2,0,1,0,0,1,3,0
+2018-19-03,2018-19,2018-12-07,New Lisbon,hank-reader,Hank Reader,31,,,0,3,0,1,13,14,0,4,4,2,5,0,4,1,13,0
+2018-19-03,2018-19,2018-12-07,New Lisbon,jaden-fargen,Jaden Fargen,11,,,1,4,0,0,1,2,0,7,7,0,1,0,4,2,3,0
+2018-19-03,2018-19,2018-12-07,New Lisbon,zane-langrehr,Zane Langrehr,12,,,4,9,2,7,2,2,0,1,1,4,0,0,0,2,12,0
+2018-19-03,2018-19,2018-12-07,New Lisbon,cody-lambert,Cody Lambert,20,,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-03,2018-19,2018-12-07,New Lisbon,grant-manke,Grant Manke,35,,,10,15,0,0,7,11,4,4,8,0,0,0,2,0,27,0
+2018-19-03,2018-19,2018-12-07,New Lisbon,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,0,2,1,1,2,0,1,0,0,1,2,0
+2018-19-03,2018-19,2018-12-07,New Lisbon,dalton-peters,Dalton Peters,3,,,2,3,2,3,2,4,1,0,1,1,2,0,0,2,8,0
+2018-19-03,2018-19,2018-12-07,New Lisbon,trevor-jones,Trevor Jones,2,,,2,7,0,1,4,4,1,3,4,1,2,0,2,2,8,0
+2018-19-03,2018-19,2018-12-07,New Lisbon,jaymeson-freit,Jaymeson Freit,1,,,4,8,4,4,3,6,3,5,8,10,1,0,4,4,15,0
+2018-19-03,2018-19,2018-12-07,New Lisbon,dylan-sprain,Dylan Sprain,5,,,1,3,0,2,1,2,0,0,0,0,0,0,1,3,3,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,will-reader,Will Reader,53,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,hank-reader,Hank Reader,31,,,2,6,0,0,0,1,2,0,2,3,0,0,1,5,4,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,jaden-fargen,Jaden Fargen,11,,,1,4,0,1,2,3,0,1,1,1,0,0,2,4,4,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,zane-langrehr,Zane Langrehr,12,,,5,18,2,9,3,3,1,4,5,2,2,0,3,2,15,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,sam-wittmershaus,Sam Wittmershaus,52,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,grant-manke,Grant Manke,35,,,8,15,0,2,8,9,7,11,18,1,3,2,3,2,24,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,brayden-horstman,Brayden Horstman,23,,,1,1,0,0,0,0,0,2,2,0,0,0,0,4,2,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,dalton-peters,Dalton Peters,3,,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,trevor-jones,Trevor Jones,2,,,5,11,0,3,0,1,5,4,9,1,3,0,2,3,10,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,jaymeson-freit,Jaymeson Freit,1,,,3,9,1,6,0,0,2,2,4,5,3,0,7,3,7,0
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,dylan-sprain,Dylan Sprain,5,,,0,1,0,0,0,0,0,2,2,0,1,0,0,1,0,0
+2018-19-05,2018-19,2018-12-14,Necedah,mathieu-oesterle,Mathieu Oesterle,33,,,0,1,0,0,0,0,0,1,1,1,0,0,0,0,0,0
+2018-19-05,2018-19,2018-12-14,Necedah,will-reader,Will Reader,53,,,0,2,0,0,2,2,0,1,1,0,0,0,1,0,2,0
+2018-19-05,2018-19,2018-12-14,Necedah,hank-reader,Hank Reader,31,,,3,3,1,1,1,1,0,1,1,3,1,0,3,0,8,0
+2018-19-05,2018-19,2018-12-14,Necedah,jaden-fargen,Jaden Fargen,11,,,3,7,0,0,0,0,2,1,3,0,1,0,0,6,6,0
+2018-19-05,2018-19,2018-12-14,Necedah,zane-langrehr,Zane Langrehr,12,,,7,10,0,1,0,0,0,6,6,3,0,0,4,0,14,0
+2018-19-05,2018-19,2018-12-14,Necedah,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,1,0,2,2,0,0,0,0,0,0,0
+2018-19-05,2018-19,2018-12-14,Necedah,sam-wittmershaus,Sam Wittmershaus,52,,,0,3,0,1,0,0,1,0,1,0,0,0,0,0,0,0
+2018-19-05,2018-19,2018-12-14,Necedah,grant-manke,Grant Manke,35,,,10,11,0,0,1,2,2,2,4,2,2,0,1,3,21,0
+2018-19-05,2018-19,2018-12-14,Necedah,brayden-horstman,Brayden Horstman,23,,,2,3,0,0,0,0,1,1,2,0,2,0,0,2,4,0
+2018-19-05,2018-19,2018-12-14,Necedah,dalton-peters,Dalton Peters,3,,,1,3,1,2,1,2,2,0,2,1,0,0,2,4,4,0
+2018-19-05,2018-19,2018-12-14,Necedah,trevor-jones,Trevor Jones,2,,,3,6,2,2,1,2,2,6,8,8,3,0,1,3,9,0
+2018-19-05,2018-19,2018-12-14,Necedah,jaymeson-freit,Jaymeson Freit,1,,,1,2,0,1,0,0,0,2,2,4,1,0,4,2,2,0
+2018-19-05,2018-19,2018-12-14,Necedah,dylan-sprain,Dylan Sprain,5,,,1,2,0,1,0,1,1,0,1,0,0,0,4,1,2,1
+2018-19-06,2018-19,2018-12-20,Wonewoc-Center,hank-reader,Hank Reader,31,,,3,6,0,0,1,1,2,2,4,4,1,0,3,0,7,0
+2018-19-06,2018-19,2018-12-20,Wonewoc-Center,jaden-fargen,Jaden Fargen,11,,,3,9,1,2,0,0,0,2,2,0,0,0,1,0,7,0
+2018-19-06,2018-19,2018-12-20,Wonewoc-Center,zane-langrehr,Zane Langrehr,12,,,8,13,2,5,0,0,0,1,1,5,1,0,0,1,18,0
+2018-19-06,2018-19,2018-12-20,Wonewoc-Center,grant-manke,Grant Manke,35,,,8,14,0,1,4,5,2,5,7,1,3,2,1,2,20,0
+2018-19-06,2018-19,2018-12-20,Wonewoc-Center,trevor-jones,Trevor Jones,2,,,4,10,0,4,1,1,1,2,3,4,2,0,1,0,9,0
+2018-19-06,2018-19,2018-12-20,Wonewoc-Center,jaymeson-freit,Jaymeson Freit,1,,,2,5,0,1,0,0,1,6,7,5,2,0,0,0,4,0
+2018-19-06,2018-19,2018-12-20,Wonewoc-Center,brayden-horstman,Brayden Horstman,23,,,2,2,0,0,0,0,2,1,3,0,1,0,0,1,4,0
+2018-19-06,2018-19,2018-12-20,Wonewoc-Center,dylan-sprain,Dylan Sprain,5,,,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+2018-19-07,2018-19,2018-12-27,De Soto,mathieu-oesterle,Mathieu Oesterle,33,,,0,2,0,1,0,0,0,0,0,0,2,0,0,0,0,0
+2018-19-07,2018-19,2018-12-27,De Soto,will-reader,Will Reader,53,,,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+2018-19-07,2018-19,2018-12-27,De Soto,hank-reader,Hank Reader,31,,,5,11,1,2,0,0,1,4,5,3,3,1,1,1,11,0
+2018-19-07,2018-19,2018-12-27,De Soto,jaden-fargen,Jaden Fargen,11,,,3,7,0,2,0,0,0,2,2,1,0,0,1,2,6,0
+2018-19-07,2018-19,2018-12-27,De Soto,zane-langrehr,Zane Langrehr,12,,,6,13,1,3,0,0,0,3,3,4,2,1,1,4,13,0
+2018-19-07,2018-19,2018-12-27,De Soto,cody-lambert,Cody Lambert,20,,,0,0,0,0,1,2,1,1,2,0,1,0,0,1,1,0
+2018-19-07,2018-19,2018-12-27,De Soto,sam-wittmershaus,Sam Wittmershaus,52,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-07,2018-19,2018-12-27,De Soto,grant-manke,Grant Manke,35,,,8,11,0,0,1,1,6,5,11,1,1,0,3,1,17,0
+2018-19-07,2018-19,2018-12-27,De Soto,michael-reed,Michael Reed,54,,,1,1,0,0,0,0,1,1,2,0,0,0,0,1,2,0
+2018-19-07,2018-19,2018-12-27,De Soto,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,0,0,0,2,2,1,0,0,0,1,2,0
+2018-19-07,2018-19,2018-12-27,De Soto,dalton-peters,Dalton Peters,3,,,0,3,0,3,0,0,0,1,1,0,0,0,2,1,0,0
+2018-19-07,2018-19,2018-12-27,De Soto,trevor-jones,Trevor Jones,2,,,2,6,1,4,0,0,3,3,6,4,0,0,1,0,5,1
+2018-19-07,2018-19,2018-12-27,De Soto,jaymeson-freit,Jaymeson Freit,1,,,6,11,3,5,0,0,1,4,5,5,1,0,2,1,15,0
+2018-19-07,2018-19,2018-12-27,De Soto,dylan-sprain,Dylan Sprain,5,,,0,3,0,0,0,0,1,1,2,1,1,0,1,1,0,0
+2018-19-08,2018-19,2018-12-28,Westby,hank-reader,Hank Reader,31,,,4,6,0,1,1,2,1,5,6,4,0,0,3,2,9,0
+2018-19-08,2018-19,2018-12-28,Westby,jaden-fargen,Jaden Fargen,11,,,2,5,0,1,1,1,1,1,2,0,0,0,0,2,5,0
+2018-19-08,2018-19,2018-12-28,Westby,zane-langrehr,Zane Langrehr,12,,,4,10,3,7,1,3,1,3,4,3,0,0,2,1,12,0
+2018-19-08,2018-19,2018-12-28,Westby,grant-manke,Grant Manke,35,,,2,3,0,0,1,2,2,8,10,1,0,0,0,4,5,0
+2018-19-08,2018-19,2018-12-28,Westby,brayden-horstman,Brayden Horstman,23,,,0,1,0,0,0,0,0,2,2,0,0,0,1,3,0,0
+2018-19-08,2018-19,2018-12-28,Westby,dalton-peters,Dalton Peters,3,,,0,0,0,0,2,2,0,0,0,0,0,0,1,0,2,0
+2018-19-08,2018-19,2018-12-28,Westby,trevor-jones,Trevor Jones,2,,,5,13,2,4,1,3,1,3,4,2,2,1,3,0,13,0
+2018-19-08,2018-19,2018-12-28,Westby,jaymeson-freit,Jaymeson Freit,1,,,3,12,0,4,0,0,3,5,8,6,3,0,2,1,6,0
+2018-19-08,2018-19,2018-12-28,Westby,dylan-sprain,Dylan Sprain,5,,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,2,0
+2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,hank-reader,Hank Reader,31,,,3,8,1,2,1,4,0,6,6,4,0,0,4,2,8,0
+2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,jaden-fargen,Jaden Fargen,11,,,1,1,1,1,0,0,0,1,1,0,0,0,1,3,3,0
+2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,zane-langrehr,Zane Langrehr,12,,,5,14,3,6,0,1,2,2,4,1,1,1,2,1,13,0
+2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,grant-manke,Grant Manke,35,,,7,10,0,1,1,3,1,14,15,1,2,0,1,5,15,0
+2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,trevor-jones,Trevor Jones,2,,,4,10,2,4,0,4,0,2,2,2,0,0,1,2,10,1
+2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,jaymeson-freit,Jaymeson Freit,1,,,5,9,2,2,0,2,0,2,2,6,2,0,2,3,12,0
+2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,dylan-sprain,Dylan Sprain,5,,,1,1,0,0,0,0,1,0,1,0,0,0,0,0,2,0
+2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,brayden-horstman,Brayden Horstman,23,,,1,1,0,0,0,0,0,1,1,0,0,0,0,2,2,0
+2018-19-10,2018-19,2019-01-08,Royall,hank-reader,Hank Reader,31,,,2,4,0,1,0,0,0,0,0,2,2,0,1,0,4,0
+2018-19-10,2018-19,2019-01-08,Royall,jaden-fargen,Jaden Fargen,11,,,1,3,0,0,0,0,0,1,1,0,2,0,1,3,2,0
+2018-19-10,2018-19,2019-01-08,Royall,zane-langrehr,Zane Langrehr,12,,,3,10,2,4,0,0,4,4,8,1,2,0,4,2,8,0
+2018-19-10,2018-19,2019-01-08,Royall,grant-manke,Grant Manke,35,,,10,14,0,0,2,6,8,11,19,5,0,0,8,2,22,0
+2018-19-10,2018-19,2019-01-08,Royall,brayden-horstman,Brayden Horstman,23,,,0,1,0,0,1,2,1,0,1,0,0,0,0,1,1,0
+2018-19-10,2018-19,2019-01-08,Royall,dalton-peters,Dalton Peters,3,,,1,1,1,1,2,2,0,0,0,0,0,0,0,0,5,0
+2018-19-10,2018-19,2019-01-08,Royall,trevor-jones,Trevor Jones,2,,,1,5,1,4,3,4,1,0,1,1,1,0,0,3,6,0
+2018-19-10,2018-19,2019-01-08,Royall,jaymeson-freit,Jaymeson Freit,1,,,0,8,0,3,0,1,1,1,2,3,0,0,2,3,0,0
+2018-19-10,2018-19,2019-01-08,Royall,dylan-sprain,Dylan Sprain,5,,,2,3,0,1,0,0,0,1,1,0,0,0,1,3,4,0
+2018-19-11,2018-19,2019-01-11,Hillsboro,mathieu-oesterle,Mathieu Oesterle,33,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-11,2018-19,2019-01-11,Hillsboro,will-reader,Will Reader,53,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-11,2018-19,2019-01-11,Hillsboro,jaden-fargen,Jaden Fargen,11,,,1,8,0,2,3,4,1,2,3,1,1,0,2,4,5,0
+2018-19-11,2018-19,2019-01-11,Hillsboro,zane-langrehr,Zane Langrehr,12,,,4,10,1,6,3,4,3,4,7,3,1,0,3,0,12,0
+2018-19-11,2018-19,2019-01-11,Hillsboro,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+2018-19-11,2018-19,2019-01-11,Hillsboro,grant-manke,Grant Manke,35,,,10,15,0,1,4,6,5,9,14,0,1,4,2,1,24,0
+2018-19-11,2018-19,2019-01-11,Hillsboro,brayden-horstman,Brayden Horstman,23,,,0,0,0,0,0,0,1,0,1,1,1,0,0,1,0,0
+2018-19-11,2018-19,2019-01-11,Hillsboro,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,1,2,0,1,1,0,0,0,0,0,1,0
+2018-19-11,2018-19,2019-01-11,Hillsboro,dalton-peters,Dalton Peters,3,,,1,3,0,1,1,2,0,0,0,1,0,0,0,2,3,0
+2018-19-11,2018-19,2019-01-11,Hillsboro,trevor-jones,Trevor Jones,2,,,2,6,2,3,2,4,1,5,6,2,1,0,3,1,8,1
+2018-19-11,2018-19,2019-01-11,Hillsboro,jaymeson-freit,Jaymeson Freit,1,,,4,7,0,2,2,2,0,1,1,2,4,0,1,2,10,0
+2018-19-11,2018-19,2019-01-11,Hillsboro,dylan-sprain,Dylan Sprain,5,,,0,3,0,0,0,0,0,4,4,1,0,0,2,2,0,0
+2018-19-12,2018-19,2019-01-17,Cashton,hank-reader,Hank Reader,31,,,3,11,0,2,4,4,1,6,7,4,2,0,1,2,10,0
+2018-19-12,2018-19,2019-01-17,Cashton,jaden-fargen,Jaden Fargen,11,,,2,5,0,0,0,0,1,0,1,2,4,0,0,0,4,0
+2018-19-12,2018-19,2019-01-17,Cashton,zane-langrehr,Zane Langrehr,12,,,4,17,0,6,2,4,4,1,5,4,2,0,1,2,10,0
+2018-19-12,2018-19,2019-01-17,Cashton,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-12,2018-19,2019-01-17,Cashton,grant-manke,Grant Manke,35,,,13,19,0,0,7,9,5,13,18,0,0,1,3,2,33,0
+2018-19-12,2018-19,2019-01-17,Cashton,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,1,2,0,0,0,0,0,0,1,0,3,0
+2018-19-12,2018-19,2019-01-17,Cashton,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-12,2018-19,2019-01-17,Cashton,dalton-peters,Dalton Peters,3,,,0,2,0,2,0,0,0,1,1,0,1,0,1,1,0,1
+2018-19-12,2018-19,2019-01-17,Cashton,trevor-jones,Trevor Jones,2,,,3,8,0,4,2,2,0,8,8,3,1,0,1,2,8,1
+2018-19-12,2018-19,2019-01-17,Cashton,jaymeson-freit,Jaymeson Freit,1,,,7,10,1,1,2,2,3,2,5,4,1,0,4,2,17,0
+2018-19-12,2018-19,2019-01-17,Cashton,dylan-sprain,Dylan Sprain,5,,,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,mathieu-oesterle,Mathieu Oesterle,33,,,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,1
+2018-19-13,2018-19,2019-01-25,New Lisbon,will-reader,Will Reader,53,,,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,hank-reader,Hank Reader,31,,,6,10,2,3,2,2,1,3,4,3,3,0,0,4,16,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,jaden-fargen,Jaden Fargen,11,,,1,3,0,1,1,2,0,5,5,2,1,0,0,1,3,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,zane-langrehr,Zane Langrehr,12,,,3,11,1,4,0,0,1,3,4,3,2,0,3,3,7,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,cody-lambert,Cody Lambert,20,,,2,4,1,1,0,0,0,0,0,0,0,0,1,0,5,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,sam-wittmershaus,Sam Wittmershaus,52,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,grant-manke,Grant Manke,35,,,7,9,0,0,5,7,5,13,18,0,1,1,2,2,19,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,michael-reed,Michael Reed,54,,,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,brayden-horstman,Brayden Horstman,23,,,2,4,0,0,5,6,1,3,4,0,0,0,0,1,9,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,dalton-johnson,Dalton Johnson,24,,,1,1,0,0,0,0,1,0,1,0,0,0,0,1,2,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,trevor-jones,Trevor Jones,2,,,4,9,0,2,3,5,1,1,2,0,0,1,2,3,11,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,jaymeson-freit,Jaymeson Freit,1,,,8,16,2,4,0,0,1,2,3,2,2,0,1,4,18,0
+2018-19-13,2018-19,2019-01-25,New Lisbon,dylan-sprain,Dylan Sprain,5,,,0,2,0,1,0,0,0,2,2,0,0,0,3,1,0,0
+2018-19-14,2018-19,2019-02-04,Brookwood,mathieu-oesterle,Mathieu Oesterle,33,,,1,1,1,1,0,0,0,0,0,1,0,0,0,0,3,0
+2018-19-14,2018-19,2019-02-04,Brookwood,hank-reader,Hank Reader,31,,,5,9,0,3,0,0,1,4,5,5,4,0,3,2,10,0
+2018-19-14,2018-19,2019-02-04,Brookwood,jaden-fargen,Jaden Fargen,11,,,0,4,0,1,1,2,1,1,2,1,0,0,1,3,1,0
+2018-19-14,2018-19,2019-02-04,Brookwood,zane-langrehr,Zane Langrehr,12,,,5,10,3,7,2,2,2,2,4,2,1,0,0,1,15,0
+2018-19-14,2018-19,2019-02-04,Brookwood,cody-lambert,Cody Lambert,20,,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,2,0
+2018-19-14,2018-19,2019-02-04,Brookwood,grant-manke,Grant Manke,35,,,11,14,0,0,3,4,5,11,16,2,1,3,3,4,25,0
+2018-19-14,2018-19,2019-02-04,Brookwood,brayden-horstman,Brayden Horstman,23,,,0,1,0,0,0,0,0,1,1,0,0,0,1,0,0,0
+2018-19-14,2018-19,2019-02-04,Brookwood,dalton-johnson,Dalton Johnson,24,,,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0
+2018-19-14,2018-19,2019-02-04,Brookwood,trevor-jones,Trevor Jones,2,,,2,9,1,3,1,2,1,6,7,8,2,0,5,1,6,0
+2018-19-14,2018-19,2019-02-04,Brookwood,jaymeson-freit,Jaymeson Freit,1,,,2,8,1,6,1,2,1,2,3,2,2,0,6,0,6,0
+2018-19-14,2018-19,2019-02-04,Brookwood,dylan-sprain,Dylan Sprain,5,,,1,2,0,1,0,0,0,3,3,2,0,0,2,1,2,0
+2018-19-15,2018-19,2019-02-05,Wonewoc-Center,hank-reader,Hank Reader,31,,,9,19,3,7,0,0,1,1,2,5,6,0,4,0,21,0
+2018-19-15,2018-19,2019-02-05,Wonewoc-Center,jaden-fargen,Jaden Fargen,11,,,2,2,0,0,0,0,1,2,3,0,2,0,5,1,4,0
+2018-19-15,2018-19,2019-02-05,Wonewoc-Center,zane-langrehr,Zane Langrehr,12,,,4,13,1,5,0,0,4,1,5,4,0,0,2,3,9,0
+2018-19-15,2018-19,2019-02-05,Wonewoc-Center,grant-manke,Grant Manke,35,,,12,16,0,1,0,1,9,9,18,1,0,0,3,0,24,0
+2018-19-15,2018-19,2019-02-05,Wonewoc-Center,trevor-jones,Trevor Jones,2,,,7,14,1,4,0,0,2,3,5,5,0,0,1,2,15,1
+2018-19-15,2018-19,2019-02-05,Wonewoc-Center,jaymeson-freit,Jaymeson Freit,1,,,1,5,0,2,0,0,2,4,6,9,3,0,2,2,2,0
+2018-19-15,2018-19,2019-02-05,Wonewoc-Center,dylan-sprain,Dylan Sprain,5,,,1,1,0,0,0,0,1,0,1,1,0,0,2,0,2,0
+2018-19-15,2018-19,2019-02-05,Wonewoc-Center,brayden-horstman,Brayden Horstman,23,,,0,3,0,0,0,0,0,1,1,0,0,0,0,1,0,0
+2018-19-16,2018-19,2019-02-08,Royall,mathieu-oesterle,Mathieu Oesterle,33,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-16,2018-19,2019-02-08,Royall,hank-reader,Hank Reader,31,,,3,6,1,2,2,2,2,3,5,5,2,0,0,5,9,0
+2018-19-16,2018-19,2019-02-08,Royall,jaden-fargen,Jaden Fargen,11,,,1,3,0,1,0,0,0,1,1,0,0,1,1,0,2,0
+2018-19-16,2018-19,2019-02-08,Royall,zane-langrehr,Zane Langrehr,12,,,7,10,3,3,0,0,3,3,6,1,0,0,2,2,17,0
+2018-19-16,2018-19,2019-02-08,Royall,cody-lambert,Cody Lambert,20,,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+2018-19-16,2018-19,2019-02-08,Royall,grant-manke,Grant Manke,35,,,8,14,0,1,11,12,2,6,8,3,0,0,0,3,27,0
+2018-19-16,2018-19,2019-02-08,Royall,brayden-horstman,Brayden Horstman,23,,,0,0,0,0,0,2,0,0,0,0,0,0,1,0,0,0
+2018-19-16,2018-19,2019-02-08,Royall,dalton-johnson,Dalton Johnson,24,,,1,1,0,0,0,0,1,0,1,0,0,0,0,0,2,0
+2018-19-16,2018-19,2019-02-08,Royall,trevor-jones,Trevor Jones,2,,,2,11,1,4,1,3,1,2,3,1,1,0,1,4,6,0
+2018-19-16,2018-19,2019-02-08,Royall,jaymeson-freit,Jaymeson Freit,1,,,3,8,0,2,3,4,0,5,5,3,4,1,6,3,9,0
+2018-19-16,2018-19,2019-02-08,Royall,dylan-sprain,Dylan Sprain,5,,,0,0,0,0,2,2,1,2,3,0,0,0,0,0,2,0
+2018-19-17,2018-19,2019-02-14,Hillsboro,hank-reader,Hank Reader,31,,,6,17,3,7,4,4,3,1,4,2,3,0,1,2,19,0
+2018-19-17,2018-19,2019-02-14,Hillsboro,jaden-fargen,Jaden Fargen,11,,,2,4,0,0,1,1,1,6,7,0,0,0,1,2,5,0
+2018-19-17,2018-19,2019-02-14,Hillsboro,zane-langrehr,Zane Langrehr,12,,,5,8,3,5,2,2,0,0,0,1,4,0,1,4,15,0
+2018-19-17,2018-19,2019-02-14,Hillsboro,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+2018-19-17,2018-19,2019-02-14,Hillsboro,grant-manke,Grant Manke,35,,,10,14,0,0,5,8,3,6,9,1,1,0,2,2,25,0
+2018-19-17,2018-19,2019-02-14,Hillsboro,brayden-horstman,Brayden Horstman,23,,,0,2,0,0,0,2,3,3,6,0,0,0,1,2,0,0
+2018-19-17,2018-19,2019-02-14,Hillsboro,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-17,2018-19,2019-02-14,Hillsboro,trevor-jones,Trevor Jones,2,,,1,8,0,0,0,0,0,5,5,1,0,0,1,1,2,0
+2018-19-17,2018-19,2019-02-14,Hillsboro,jaymeson-freit,Jaymeson Freit,1,,,5,6,3,3,0,0,0,2,2,5,3,0,2,2,13,0
+2018-19-17,2018-19,2019-02-14,Hillsboro,dylan-sprain,Dylan Sprain,5,,,0,2,0,1,0,1,1,0,1,0,0,0,0,1,0,0
+2018-19-18,2018-19,2019-02-15,Black River Falls,hank-reader,Hank Reader,31,,,6,12,4,5,2,5,1,4,5,2,1,0,4,2,18,0
+2018-19-18,2018-19,2019-02-15,Black River Falls,jaden-fargen,Jaden Fargen,11,,,0,3,0,1,0,0,0,1,1,1,1,0,0,0,0,0
+2018-19-18,2018-19,2019-02-15,Black River Falls,zane-langrehr,Zane Langrehr,12,,,3,13,2,7,2,2,0,2,2,1,1,0,2,2,10,0
+2018-19-18,2018-19,2019-02-15,Black River Falls,grant-manke,Grant Manke,35,,,7,11,0,0,7,9,6,13,19,1,0,0,1,1,21,0
+2018-19-18,2018-19,2019-02-15,Black River Falls,brayden-horstman,Brayden Horstman,23,,,0,0,0,0,0,0,2,1,3,0,0,0,1,1,0,0
+2018-19-18,2018-19,2019-02-15,Black River Falls,dalton-peters,Dalton Peters,3,,,0,2,0,0,0,0,1,0,1,0,1,1,1,1,0,0
+2018-19-18,2018-19,2019-02-15,Black River Falls,trevor-jones,Trevor Jones,2,,,0,4,0,2,2,4,1,5,6,7,4,0,2,0,2,3
+2018-19-18,2018-19,2019-02-15,Black River Falls,jaymeson-freit,Jaymeson Freit,1,,,4,7,2,3,2,2,1,2,3,3,1,0,6,2,12,0
+2018-19-18,2018-19,2019-02-15,Black River Falls,dylan-sprain,Dylan Sprain,5,,,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0
+2018-19-19,2018-19,2019-02-16,Necedah,hank-reader,Hank Reader,31,,,3,7,0,3,2,2,1,2,3,3,1,0,4,3,8,0
+2018-19-19,2018-19,2019-02-16,Necedah,jaden-fargen,Jaden Fargen,11,,,3,6,0,0,1,2,0,1,1,0,2,0,0,2,7,0
+2018-19-19,2018-19,2019-02-16,Necedah,zane-langrehr,Zane Langrehr,12,,,5,7,4,6,0,0,0,0,0,0,0,1,0,1,14,0
+2018-19-19,2018-19,2019-02-16,Necedah,cody-lambert,Cody Lambert,20,,,1,3,0,1,0,0,0,3,3,0,1,0,0,0,2,0
+2018-19-19,2018-19,2019-02-16,Necedah,grant-manke,Grant Manke,35,,,15,19,0,0,1,2,8,9,17,4,0,0,0,2,31,0
+2018-19-19,2018-19,2019-02-16,Necedah,brayden-horstman,Brayden Horstman,23,,,3,3,0,0,1,1,2,4,6,0,3,0,2,0,7,0
+2018-19-19,2018-19,2019-02-16,Necedah,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0
+2018-19-19,2018-19,2019-02-16,Necedah,dalton-peters,Dalton Peters,3,,,0,3,0,1,0,0,0,1,1,0,0,0,1,1,0,0
+2018-19-19,2018-19,2019-02-16,Necedah,trevor-jones,Trevor Jones,2,,,5,12,1,4,0,0,2,1,3,5,0,0,1,2,11,1
+2018-19-19,2018-19,2019-02-16,Necedah,jaymeson-freit,Jaymeson Freit,1,,,2,4,0,1,0,0,0,4,4,4,1,0,4,2,4,0
+2018-19-19,2018-19,2019-02-16,Necedah,dylan-sprain,Dylan Sprain,5,,,0,2,0,0,0,0,2,1,3,0,0,0,5,1,0,0
+2018-19-20,2018-19,2019-02-18,Cashton,mathieu-oesterle,Mathieu Oesterle,33,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-20,2018-19,2019-02-18,Cashton,will-reader,Will Reader,53,,,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+2018-19-20,2018-19,2019-02-18,Cashton,hank-reader,Hank Reader,31,,,3,9,1,5,4,7,4,1,5,1,2,0,1,3,11,0
+2018-19-20,2018-19,2019-02-18,Cashton,jaden-fargen,Jaden Fargen,11,,,0,2,0,0,0,0,0,1,1,0,1,0,2,4,0,0
+2018-19-20,2018-19,2019-02-18,Cashton,zane-langrehr,Zane Langrehr,12,,,2,7,0,2,2,2,0,2,2,0,0,0,1,3,6,0
+2018-19-20,2018-19,2019-02-18,Cashton,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-20,2018-19,2019-02-18,Cashton,sam-wittmershaus,Sam Wittmershaus,52,,,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0
+2018-19-20,2018-19,2019-02-18,Cashton,grant-manke,Grant Manke,35,,,9,16,1,1,11,14,4,11,15,1,0,2,3,4,30,1
+2018-19-20,2018-19,2019-02-18,Cashton,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,0,0,0,2,2,0,1,0,3,1,2,0
+2018-19-20,2018-19,2019-02-18,Cashton,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+2018-19-20,2018-19,2019-02-18,Cashton,dalton-peters,Dalton Peters,3,,,1,4,0,1,1,2,0,1,1,0,1,0,2,2,3,0
+2018-19-20,2018-19,2019-02-18,Cashton,trevor-jones,Trevor Jones,2,,,4,12,0,2,4,6,2,8,10,1,1,0,2,2,12,1
+2018-19-20,2018-19,2019-02-18,Cashton,jaymeson-freit,Jaymeson Freit,1,,,2,9,0,3,4,6,3,5,8,9,5,0,1,1,8,0
+2018-19-20,2018-19,2019-02-18,Cashton,dylan-sprain,Dylan Sprain,5,,,0,1,0,0,1,2,1,0,1,0,0,0,1,0,1,0
+2018-19-21,2018-19,2019-02-21,Brookwood,mathieu-oesterle,Mathieu Oesterle,33,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-21,2018-19,2019-02-21,Brookwood,will-reader,Will Reader,53,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-21,2018-19,2019-02-21,Brookwood,hank-reader,Hank Reader,31,,,1,8,0,2,0,0,1,7,8,4,0,0,3,4,2,0
+2018-19-21,2018-19,2019-02-21,Brookwood,jaden-fargen,Jaden Fargen,11,,,2,4,2,2,0,0,2,0,2,0,0,1,2,2,6,0
+2018-19-21,2018-19,2019-02-21,Brookwood,zane-langrehr,Zane Langrehr,12,,,8,15,7,13,1,2,2,4,6,5,0,0,2,0,24,0
+2018-19-21,2018-19,2019-02-21,Brookwood,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0
+2018-19-21,2018-19,2019-02-21,Brookwood,sam-wittmershaus,Sam Wittmershaus,52,,,1,1,1,1,0,0,0,1,1,0,0,0,0,0,3,0
+2018-19-21,2018-19,2019-02-21,Brookwood,grant-manke,Grant Manke,35,,,11,15,0,0,7,8,7,10,17,1,1,1,3,2,29,0
+2018-19-21,2018-19,2019-02-21,Brookwood,michael-reed,Michael Reed,54,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-21,2018-19,2019-02-21,Brookwood,brayden-horstman,Brayden Horstman,23,,,0,1,0,0,0,0,1,1,2,0,0,0,0,3,0,0
+2018-19-21,2018-19,2019-02-21,Brookwood,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,2,1,1,2,2,0,0,1,0,0,0
+2018-19-21,2018-19,2019-02-21,Brookwood,dalton-peters,Dalton Peters,3,,,0,1,0,1,0,0,1,1,2,1,0,0,3,1,0,0
+2018-19-21,2018-19,2019-02-21,Brookwood,trevor-jones,Trevor Jones,2,,,4,10,0,2,2,3,0,2,2,6,1,0,1,2,10,0
+2018-19-21,2018-19,2019-02-21,Brookwood,jaymeson-freit,Jaymeson Freit,1,,,2,7,1,5,0,0,2,1,3,3,0,1,2,3,5,0
+2018-19-21,2018-19,2019-02-21,Brookwood,dylan-sprain,Dylan Sprain,5,,,2,3,1,1,1,2,1,2,3,1,1,0,0,1,6,0
+2018-19-22,2018-19,2019-02-26,La Farge,mathieu-oesterle,Mathieu Oesterle,33,,,3,4,0,1,0,0,1,1,2,1,1,0,0,0,6,0
+2018-19-22,2018-19,2019-02-26,La Farge,will-reader,Will Reader,53,,,0,0,0,0,0,1,1,2,3,0,0,0,1,1,0,0
+2018-19-22,2018-19,2019-02-26,La Farge,hank-reader,Hank Reader,31,,,6,9,1,1,2,2,2,5,7,6,3,2,2,0,15,0
+2018-19-22,2018-19,2019-02-26,La Farge,jaden-fargen,Jaden Fargen,11,,,3,3,1,1,0,1,1,2,3,1,2,1,4,1,7,0
+2018-19-22,2018-19,2019-02-26,La Farge,zane-langrehr,Zane Langrehr,12,,,1,8,1,4,1,4,1,1,2,3,1,0,0,0,4,0
+2018-19-22,2018-19,2019-02-26,La Farge,cody-lambert,Cody Lambert,20,,,1,5,0,0,0,0,3,0,3,0,0,0,2,0,2,0
+2018-19-22,2018-19,2019-02-26,La Farge,sam-wittmershaus,Sam Wittmershaus,52,,,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+2018-19-22,2018-19,2019-02-26,La Farge,grant-manke,Grant Manke,35,,,9,12,0,0,2,4,4,2,6,1,1,0,1,1,20,0
+2018-19-22,2018-19,2019-02-26,La Farge,michael-reed,Michael Reed,54,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-22,2018-19,2019-02-26,La Farge,brayden-horstman,Brayden Horstman,23,,,1,1,0,0,4,4,4,4,8,1,0,0,1,2,6,0
+2018-19-22,2018-19,2019-02-26,La Farge,dalton-peters,Dalton Peters,3,,,1,3,0,1,0,0,1,1,2,1,3,0,0,1,2,0
+2018-19-22,2018-19,2019-02-26,La Farge,trevor-jones,Trevor Jones,2,,,7,8,0,0,0,0,1,2,3,3,3,0,0,0,14,0
+2018-19-22,2018-19,2019-02-26,La Farge,jaymeson-freit,Jaymeson Freit,1,,,1,4,0,2,0,0,0,1,1,2,2,0,5,2,2,0
+2018-19-22,2018-19,2019-02-26,La Farge,dylan-sprain,Dylan Sprain,5,,,1,3,0,0,0,0,0,4,4,1,0,0,0,1,2,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,mathieu-oesterle,Mathieu Oesterle,33,,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,will-reader,Will Reader,53,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,hank-reader,Hank Reader,31,,,6,10,2,2,0,0,0,0,0,2,3,0,3,1,14,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,jaden-fargen,Jaden Fargen,11,,,2,7,1,2,0,2,0,3,3,2,1,0,0,2,5,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,zane-langrehr,Zane Langrehr,12,,,2,11,1,7,1,2,1,4,5,3,1,0,0,0,6,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,cody-lambert,Cody Lambert,20,,,1,1,1,1,0,0,0,0,0,0,0,0,0,1,3,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,sam-wittmershaus,Sam Wittmershaus,52,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,grant-manke,Grant Manke,35,,,8,16,0,0,5,7,9,8,17,1,1,2,2,1,21,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,michael-reed,Michael Reed,54,,,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,brayden-horstman,Brayden Horstman,23,,,1,1,0,0,2,2,2,0,2,1,0,0,1,0,4,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,dalton-peters,Dalton Peters,3,,,0,1,0,1,0,0,0,2,2,1,0,0,1,2,0,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,trevor-jones,Trevor Jones,2,,,3,6,2,4,2,2,3,3,6,4,2,0,0,1,10,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,jaymeson-freit,Jaymeson Freit,1,,,4,10,1,4,0,0,2,1,3,3,1,0,2,1,9,0
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,dylan-sprain,Dylan Sprain,5,,,0,1,0,1,0,0,0,0,0,1,0,0,2,0,0,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,will-reader,Will Reader,53,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,hank-reader,Hank Reader,31,,,5,10,2,5,6,7,1,4,5,5,2,0,1,1,18,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,jaden-fargen,Jaden Fargen,11,,,2,4,0,0,0,1,1,1,2,1,1,0,0,1,4,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,zane-langrehr,Zane Langrehr,12,,,5,14,2,8,0,2,0,1,1,2,4,0,0,0,12,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,cody-lambert,Cody Lambert,20,,,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,grant-manke,Grant Manke,35,,,15,18,0,0,6,8,5,13,18,3,3,1,1,1,36,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,michael-reed,Michael Reed,54,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,brayden-horstman,Brayden Horstman,23,,,1,2,0,0,0,0,2,0,2,0,1,0,1,0,2,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,dalton-peters,Dalton Peters,3,,,0,0,0,0,0,0,0,1,1,1,1,0,1,0,0,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,trevor-jones,Trevor Jones,2,,,4,8,1,3,0,2,1,2,3,4,1,0,1,2,9,2
+2018-19-24,2018-19,2019-03-02,New Lisbon,jaymeson-freit,Jaymeson Freit,1,,,1,7,0,1,0,0,2,3,5,4,3,0,1,4,2,0
+2018-19-24,2018-19,2019-03-02,New Lisbon,dylan-sprain,Dylan Sprain,5,,,1,3,0,1,0,0,0,0,0,0,0,0,0,1,2,0
+2018-19-25,2018-19,2019-03-07,Blair-Taylor,hank-reader,Hank Reader,31,,,3,9,1,1,2,2,0,1,1,3,1,0,3,3,9,0
+2018-19-25,2018-19,2019-03-07,Blair-Taylor,jaden-fargen,Jaden Fargen,11,,,1,3,0,0,0,0,1,0,1,0,0,0,0,2,2,0
+2018-19-25,2018-19,2019-03-07,Blair-Taylor,zane-langrehr,Zane Langrehr,12,,,7,15,3,6,0,0,3,4,7,3,1,0,0,4,17,0
+2018-19-25,2018-19,2019-03-07,Blair-Taylor,grant-manke,Grant Manke,35,,,9,16,0,0,6,8,8,10,18,1,2,2,3,4,24,0
+2018-19-25,2018-19,2019-03-07,Blair-Taylor,trevor-jones,Trevor Jones,2,,,3,10,0,4,0,5,5,2,7,1,2,0,5,4,6,3
+2018-19-25,2018-19,2019-03-07,Blair-Taylor,jaymeson-freit,Jaymeson Freit,1,,,4,13,2,3,0,0,1,0,1,5,4,0,4,2,10,0
+2018-19-25,2018-19,2019-03-07,Blair-Taylor,brayden-horstman,Brayden Horstman,23,,,0,2,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+2018-19-25,2018-19,2019-03-07,Blair-Taylor,dylan-sprain,Dylan Sprain,5,,,0,1,0,1,0,0,1,1,2,0,1,0,0,0,0,0
+2018-19-26,2018-19,2019-03-09,Southwestern,hank-reader,Hank Reader,31,,,4,8,1,3,2,2,0,9,9,7,3,0,6,1,11,0
+2018-19-26,2018-19,2019-03-09,Southwestern,jaden-fargen,Jaden Fargen,11,,,2,3,1,1,0,0,0,1,1,0,0,1,2,1,5,0
+2018-19-26,2018-19,2019-03-09,Southwestern,zane-langrehr,Zane Langrehr,12,,,6,11,4,5,0,0,0,2,2,4,0,0,2,3,16,0
+2018-19-26,2018-19,2019-03-09,Southwestern,grant-manke,Grant Manke,35,,,8,11,0,0,7,8,6,9,15,1,0,0,2,1,23,0
+2018-19-26,2018-19,2019-03-09,Southwestern,brayden-horstman,Brayden Horstman,23,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-26,2018-19,2019-03-09,Southwestern,dalton-johnson,Dalton Johnson,24,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-26,2018-19,2019-03-09,Southwestern,dalton-peters,Dalton Peters,3,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-19-26,2018-19,2019-03-09,Southwestern,trevor-jones,Trevor Jones,2,,,5,10,0,1,2,5,3,3,6,2,1,0,3,4,12,0
+2018-19-26,2018-19,2019-03-09,Southwestern,jaymeson-freit,Jaymeson Freit,1,,,0,5,0,3,3,4,0,2,2,4,2,0,2,1,3,0
+2018-19-26,2018-19,2019-03-09,Southwestern,dylan-sprain,Dylan Sprain,5,,,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+2018-19-27,2018-19,2019-03-15,Columbus Catholic,hank-reader,Hank Reader,31,,,2,11,0,1,0,0,2,4,6,4,0,1,3,3,4,0
+2018-19-27,2018-19,2019-03-15,Columbus Catholic,jaden-fargen,Jaden Fargen,11,,,2,3,0,0,0,0,1,1,2,0,1,0,1,0,4,0
+2018-19-27,2018-19,2019-03-15,Columbus Catholic,zane-langrehr,Zane Langrehr,12,,,3,11,1,5,0,0,0,2,2,1,0,1,0,1,7,0
+2018-19-27,2018-19,2019-03-15,Columbus Catholic,grant-manke,Grant Manke,35,,,7,18,0,0,6,8,5,10,15,2,1,2,1,2,20,1
+2018-19-27,2018-19,2019-03-15,Columbus Catholic,trevor-jones,Trevor Jones,2,,,7,21,2,8,3,4,4,1,5,4,3,0,1,4,19,1
+2018-19-27,2018-19,2019-03-15,Columbus Catholic,jaymeson-freit,Jaymeson Freit,1,,,5,12,2,6,0,0,2,2,4,2,5,0,2,2,12,0
+2018-19-27,2018-19,2019-03-15,Columbus Catholic,brayden-horstman,Brayden Horstman,23,,,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+2018-19-27,2018-19,2019-03-15,Columbus Catholic,dylan-sprain,Dylan Sprain,5,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 2019-20-02,2019-20,2019-12-05,Gale-Ettrick-Trempealeau,mathieu-oesterle,Mathieu Oesterle,1,,,3,6,1,3,3,3,,,7,2,2,0,,,10,
 2019-20-02,2019-20,2019-12-05,Gale-Ettrick-Trempealeau,carter-horstman,Carter Horstman,2,,,0,1,0,0,0,0,,,6,0,0,0,,,0,
 2019-20-02,2019-20,2019-12-05,Gale-Ettrick-Trempealeau,jayden-nachtigal,Jayden Nachtigal,3,,,0,0,0,0,0,0,,,0,0,0,0,,,0,

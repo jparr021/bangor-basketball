@@ -375,33 +375,33 @@ game_id,season,date,opponent,site,location,event,conference,bangor_score,opp_sco
 2017-18-27,2017-18,2018-03-10,Southwestern,neutral,WIAA Sectional Final - La Crosse Logan,WIAA Sectional Final - La Crosse Logan,,76,36,W,,1|2,37|39,19|17,,,,full,76,Y,,,schedule+tab,playoff
 2017-18-28,2017-18,2018-03-16,Green Bay NEW Lutheran,neutral,"WIAA State Tournament, Kohl Center, Madison","WIAA State Tournament, Kohl Center, Madison",,73,31,W,,1|2,36|37,14|17,,,,full,73,Y,,,schedule+tab,playoff
 2017-18-29,2017-18,2018-03-17,McDonell Central,neutral,"WIAA Division 5 State Championship, Kohl Center, Madison","WIAA Division 5 State Championship, Kohl Center, Madison",,91,67,W,,1|2,44|47,31|36,,,,full,91,Y,,,schedule+tab,playoff
-2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,home,Bangor High School,Bangor High School,,72,70,W,,1|2,35|37,24|46,,,,full,72,Y,,,schedule+tab,regular
-2018-19-02,2018-19,2018-12-01,West Salem,home,Bangor High School,Bangor High School,,74,68,W,,1|2,37|37,33|35,,,,full,74,Y,,,schedule+tab,regular
-2018-19-03,2018-19,2018-12-07,New Lisbon,away,New Lisbon High School,New Lisbon High School,,92,80,W,,1|2,50|42,44|36,,,,full,91,N,,,schedule+tab,regular
-2018-19-04,2018-19,2018-12-11,Blair-Taylor,away,Blair-Taylor High School,Blair-Taylor High School,,66,74,L,,,,,,,,full,62,N,,,schedule+tab,regular
-2018-19-05,2018-19,2018-12-14,Necedah,away,Necedah High school,Necedah High school,,72,60,W,,1|2,39|33,25|35,,,,full,72,Y,,,schedule+tab,regular
-2018-19-06,2018-19,2018-12-20,Wonewoc-Center,away,Wonewoc-Center High School,Wonewoc-Center High School,,69,52,W,,1|2,31|38,26|26,,,,full,68,N,,,schedule+tab,regular
-2018-19-07,2018-19,2018-12-27,De Soto,neutral,Westby Tournament,Westby Tournament,,72,47,W,,1|2,43|29,26|21,,,,full,72,Y,,,schedule+tab,tournament
-2018-19-08,2018-19,2018-12-28,Westby,away,Westby Tournament,Westby Tournament,,54,50,W,,1|2,24|30,21|29,,,,full,54,Y,,,schedule+tab,tournament
-2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,home,Bangor High School,Bangor High School,,65,63,W,,1|2,33|32,33|30,,,,full,65,Y,,,schedule+tab,regular
-2018-19-10,2018-19,2019-01-08,Royall,away,Royall High School,Royall High School,,52,49,W,,1|2,34|18,24|25,,,,full,52,Y,,,schedule+tab,regular
-2018-19-11,2018-19,2019-01-11,Hillsboro,home,Bangor High School,Bangor High School,,63,44,W,,1|2,23|40,25|19,,,,full,63,Y,,,schedule+tab,regular
-2018-19-12,2018-19,2019-01-17,Cashton,home,Bangor High School,Bangor High School,,85,72,W,,1|2,38|47,37|35,,,,full,85,Y,,,schedule+tab,regular
-2018-19-13,2018-19,2019-01-25,New Lisbon,home,Bangor High School,Bangor High School,,90,64,W,,1|2,48|42,28|36,,,,full,90,Y,,,schedule+tab,regular
-2018-19-14,2018-19,2019-02-04,Brookwood,home,Bangor High School,Bangor High School,,72,47,W,,1|2,34|38,21|26,,,,full,72,Y,,,schedule+tab,regular
-2018-19-15,2018-19,2019-02-05,Wonewoc-Center,home,Bangor High School,Bangor High School,,77,68,W,,1|2,45|32,35|33,,,,full,77,Y,,,schedule+tab,regular
-2018-19-16,2018-19,2019-02-08,Royall,home,Bangor High School,Bangor High School,,74,60,W,,1|2,37|37,27|33,,,,full,74,Y,,,schedule+tab,regular
-2018-19-17,2018-19,2019-02-14,Hillsboro,away,Hillsboro High School,Hillsboro High School,,79,64,W,,1|2,32|47,37|27,,,,full,79,Y,,,schedule+tab,regular
-2018-19-18,2018-19,2019-02-15,Black River Falls,away,Black River Falls Field House,Black River Falls Field House,,63,58,W,,1|2,30|33,32|26,,,,full,63,Y,,,schedule+tab,regular
-2018-19-19,2018-19,2019-02-16,Necedah,home,,,,84,68,W,,1|2,36|48,27|41,,,,full,84,Y,,,schedule+tab,regular
-2018-19-20,2018-19,2019-02-18,Cashton,away,Cashton High School,Cashton High School,,73,57,W,,1|2,41|32,24|33,,,,full,73,Y,,,schedule+tab,regular
-2018-19-21,2018-19,2019-02-21,Brookwood,away,Brookwood High School,Brookwood High School,,85,61,W,,1|2,38|47,31|30,,,,full,85,Y,,,schedule+tab,regular
-2018-19-22,2018-19,2019-02-26,La Farge,neutral,WIAA Regional,WIAA Regional,,80,30,W,,1|2,45|35,14|16,,,,full,80,Y,,,schedule+tab,playoff
-2018-19-23,2018-19,2019-03-01,Wonewoc-Center,neutral,WIAA Regional,WIAA Regional,,72,51,W,,1|2,31|41,20|31,,,,full,72,Y,,,schedule+tab,playoff
-2018-19-24,2018-19,2019-03-02,New Lisbon,neutral,WIAA Regional Final,WIAA Regional Final,,85,56,W,,1|2,38|47,21|35,,,,full,85,Y,,,schedule+tab,playoff
-2018-19-25,2018-19,2019-03-07,Blair-Taylor,neutral,WIAA Sectional - Holmen,WIAA Sectional - Holmen,,68,65,W,,1|2,32|36,27|38,,,,full,68,Y,,,schedule+tab,playoff
-2018-19-26,2018-19,2019-03-09,Southwestern,neutral,WIAA Sectional Final - La Crosse Logan,WIAA Sectional Final - La Crosse Logan,,70,60,W,,1|2,37|33,26|34,,,,full,70,Y,,,schedule+tab,playoff
-2018-19-27,2018-19,2019-03-15,Columbus Catholic,neutral,"WIAA State Tournament, Kohl Center, Madison","WIAA State Tournament, Kohl Center, Madison",,66,69,L,,1|2,32|34,33|36,,,,full,66,Y,,,schedule+tab,playoff
+2018-19-01,2018-19,2018-11-29,Gale-Ettrick-Trempealeau,home,Bangor High School,Bangor High School,,72,70,W,,1|2,35|37,24|46,,,,full,72,Y,hudl,,schedule+tab,regular
+2018-19-02,2018-19,2018-12-01,West Salem,home,Bangor High School,Bangor High School,,74,68,W,,1|2,37|37,33|35,,,,full,74,Y,hudl,,schedule+tab,regular
+2018-19-03,2018-19,2018-12-07,New Lisbon,away,New Lisbon High School,New Lisbon High School,,92,80,W,,1|2,50|42,44|36,,,,full,91,N,hudl,,schedule+tab,regular
+2018-19-04,2018-19,2018-12-11,Blair-Taylor,away,Blair-Taylor High School,Blair-Taylor High School,,66,74,L,,,,,,,,full,66,Y,hudl,,schedule+tab,regular
+2018-19-05,2018-19,2018-12-14,Necedah,away,Necedah High school,Necedah High school,,72,60,W,,1|2,39|33,25|35,,,,full,72,Y,hudl,,schedule+tab,regular
+2018-19-06,2018-19,2018-12-20,Wonewoc-Center,away,Wonewoc-Center High School,Wonewoc-Center High School,,69,52,W,,1|2,31|38,26|26,,,,full,69,Y,hudl,,schedule+tab,regular
+2018-19-07,2018-19,2018-12-27,De Soto,neutral,Westby Tournament,Westby Tournament,,72,47,W,,1|2,43|29,26|21,,,,full,72,Y,hudl,,schedule+tab,tournament
+2018-19-08,2018-19,2018-12-28,Westby,away,Westby Tournament,Westby Tournament,,54,50,W,,1|2,24|30,21|29,,,,full,54,Y,hudl,,schedule+tab,tournament
+2018-19-09,2018-19,2019-01-05,Melrose-Mindoro,home,Bangor High School,Bangor High School,,65,63,W,,1|2,33|32,33|30,,,,full,65,Y,hudl,,schedule+tab,regular
+2018-19-10,2018-19,2019-01-08,Royall,away,Royall High School,Royall High School,,52,49,W,,1|2,34|18,24|25,,,,full,52,Y,hudl,,schedule+tab,regular
+2018-19-11,2018-19,2019-01-11,Hillsboro,home,Bangor High School,Bangor High School,,63,44,W,,1|2,23|40,25|19,,,,full,63,Y,hudl,,schedule+tab,regular
+2018-19-12,2018-19,2019-01-17,Cashton,home,Bangor High School,Bangor High School,,85,72,W,,1|2,38|47,37|35,,,,full,85,Y,hudl,,schedule+tab,regular
+2018-19-13,2018-19,2019-01-25,New Lisbon,home,Bangor High School,Bangor High School,,90,64,W,,1|2,48|42,28|36,,,,full,90,Y,hudl,,schedule+tab,regular
+2018-19-14,2018-19,2019-02-04,Brookwood,home,Bangor High School,Bangor High School,,72,47,W,,1|2,34|38,21|26,,,,full,72,Y,hudl,,schedule+tab,regular
+2018-19-15,2018-19,2019-02-05,Wonewoc-Center,home,Bangor High School,Bangor High School,,77,68,W,,1|2,45|32,35|33,,,,full,77,Y,hudl,,schedule+tab,regular
+2018-19-16,2018-19,2019-02-08,Royall,home,Bangor High School,Bangor High School,,74,60,W,,1|2,37|37,27|33,,,,full,74,Y,hudl,,schedule+tab,regular
+2018-19-17,2018-19,2019-02-14,Hillsboro,away,Hillsboro High School,Hillsboro High School,,79,64,W,,1|2,32|47,37|27,,,,full,79,Y,hudl,,schedule+tab,regular
+2018-19-18,2018-19,2019-02-15,Black River Falls,away,Black River Falls Field House,Black River Falls Field House,,63,58,W,,1|2,30|33,32|26,,,,full,63,Y,hudl,,schedule+tab,regular
+2018-19-19,2018-19,2019-02-16,Necedah,home,,,,84,68,W,,1|2,36|48,27|41,,,,full,84,Y,hudl,,schedule+tab,regular
+2018-19-20,2018-19,2019-02-18,Cashton,away,Cashton High School,Cashton High School,,73,57,W,,1|2,41|32,24|33,,,,full,73,Y,hudl,,schedule+tab,regular
+2018-19-21,2018-19,2019-02-21,Brookwood,away,Brookwood High School,Brookwood High School,,85,61,W,,1|2,38|47,31|30,,,,full,85,Y,hudl,,schedule+tab,regular
+2018-19-22,2018-19,2019-02-26,La Farge,neutral,WIAA Regional,WIAA Regional,,80,30,W,,1|2,45|35,14|16,,,,full,80,Y,hudl,,schedule+tab,playoff
+2018-19-23,2018-19,2019-03-01,Wonewoc-Center,neutral,WIAA Regional,WIAA Regional,,72,51,W,,1|2,31|41,20|31,,,,full,72,Y,hudl,,schedule+tab,playoff
+2018-19-24,2018-19,2019-03-02,New Lisbon,neutral,WIAA Regional Final,WIAA Regional Final,,85,56,W,,1|2,38|47,21|35,,,,full,85,Y,hudl,,schedule+tab,playoff
+2018-19-25,2018-19,2019-03-07,Blair-Taylor,neutral,WIAA Sectional - Holmen,WIAA Sectional - Holmen,,68,65,W,,1|2,32|36,27|38,,,,full,68,Y,hudl,,schedule+tab,playoff
+2018-19-26,2018-19,2019-03-09,Southwestern,neutral,WIAA Sectional Final - La Crosse Logan,WIAA Sectional Final - La Crosse Logan,,70,60,W,,1|2,37|33,26|34,,,,full,70,Y,hudl,,schedule+tab,playoff
+2018-19-27,2018-19,2019-03-15,Columbus Catholic,neutral,"WIAA State Tournament, Kohl Center, Madison","WIAA State Tournament, Kohl Center, Madison",,66,69,L,,1|2,32|34,33|36,,,,full,66,Y,hudl,,schedule+tab,playoff
 2019-20-01,2019-20,2019-11-30,West Salem,away,West Salem High School,No result recorded,,,,,,,,,,,,none,,,,,schedule,regular
 2019-20-02,2019-20,2019-12-05,Gale-Ettrick-Trempealeau,away,Gale-Ettrick-Trempealeau High School,Gale-Ettrick-Trempealeau High School,,79,67,W,,1|2,42|37,34|33,,,,full,79,Y,,,schedule+tab,regular
 2019-20-03,2019-20,2019-12-10,Brookwood,home,Bangor High School,Bangor High School,,75,41,W,,1|2,37|38,12|29,,,,full,71,N,,,schedule+tab,regular

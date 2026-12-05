@@ -88,6 +88,13 @@ if os.path.exists(_ovsh):
 # ------------------------------------------------------------- player seasons
 box = defaultdict(lambda: {"gp": 0, **{k: None for k in STATS}})
 printout_seasons = set()  # (season, player) with a printout game
+# Seasons whose every game has a Hudl box score (overrides/hudl_boxscores.csv): the box scores win over the
+# sheet's season tab, which was typed from the same reports (with typos)
+_by_season = defaultdict(list)
+for _g in games.values():
+    if _g.get("result") in ("W", "L", "T"):
+        _by_season[_g["season"]].append(_g.get("box_source"))
+HUDL_SEASONS = {s_ for s_, srcs in _by_season.items() if srcs and all(x == "hudl" for x in srcs)}
 real_box = set()
 for r in pg:
     key = (r["season"], canon(r["name"]))
@@ -117,6 +124,8 @@ for r in src:
                                  **{k: None for k in STATS}})
     if r.get("number") and not s.get("number"):
         s["number"] = r["number"]
+    if key[0] in HUDL_SEASONS and s["gp"]:
+        continue
     used = False
     for k, col in SRC_COL.items():
         v = num(r.get(col))

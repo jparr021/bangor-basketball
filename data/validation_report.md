@@ -46,7 +46,7 @@
 | 2016-17 | 27 | 25-2 | 27 / 0 / 0 | 0 |
 | 2017-18 | 29 | 27-1 (1 no result) | 28 / 0 / 1 | 0 |
 | 2018-19 | 27 | 25-2 | 27 / 0 / 0 | 1 |
-| 2019-20 | 27 | 24-2 (1 no result) | 26 / 0 / 1 | 7 |
+| 2019-20 | 27 | 24-2 (1 no result) | 26 / 0 / 1 | 0 |
 | 2020-21 | 23 | 19-3 (1 no result) | 22 / 0 / 1 | 2 |
 | 2021-22 | 31 | 25-5 (1 no result) | 30 / 0 / 1 | 4 |
 | 2022-23 | 25 | 21-4 | 25 / 0 / 0 | 0 |
@@ -70,7 +70,6 @@ A check compares one player's season total for one stat. A match means the sum o
 | 2015-16 | 156 | 156 | 0 | 0 |
 | 2016-17 | 208 | 208 | 0 | 0 |
 | 2017-18 | 195 | 195 | 0 | 0 |
-| 2019-20 | 176 | 176 | 0 | 0 |
 | 2020-21 | 143 | 143 | 0 | 0 |
 | 2021-22 | 217 | 217 | 0 | 0 |
 | 2022-23 | 182 | 182 | 0 | 0 |
@@ -141,13 +140,6 @@ A check compares one player's season total for one stat. A match means the sum o
 - 2014-12-23 vs West Salem: box score adds to 70, final 68
 - 2015-03-07 vs Gilmanton/Independence: box score adds to 53, final 51
 - 2018-12-07 vs New Lisbon: box score adds to 91, final 92
-- 2019-12-10 vs Brookwood: box score adds to 71, final 75
-- 2019-12-13 vs Hillsboro: box score adds to 68, final 69
-- 2019-12-26 vs Richland Center: box score adds to 79, final 81
-- 2020-01-04 vs Melrose-Mindoro: box score adds to 81, final 83
-- 2020-01-14 vs Wonewoc-Center: box score adds to 84, final 88
-- 2020-01-20 vs New Lisbon: box score adds to 84, final 86
-- 2020-01-23 vs Necedah: box score adds to 82, final 81
 - 2021-01-12 vs New Lisbon: box score adds to 74, final 72
 - 2021-02-08 vs Cashton: box score adds to 66, final 67
 - 2021-12-13 vs Gale-Ettrick-Trempealeau: box score adds to 78, final 80

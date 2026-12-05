@@ -31,13 +31,6 @@
 2014-15: 2014-12-16 vs Royall: Bangor players' points add to 75, final score 73
 2014-15: 2014-12-23 vs West Salem: Bangor players' points add to 70, final score 68
 2014-15: 2015-03-07 vs Gilmanton/Independence: Bangor players' points add to 53, final score 51
-2019-20: 2019-12-10 vs Brookwood: Bangor players' points add to 71, final score 75
-2019-20: 2019-12-13 vs Hillsboro: Bangor players' points add to 68, final score 69
-2019-20: 2019-12-26 vs Richland Center: Bangor players' points add to 79, final score 81
-2019-20: 2020-01-04 vs Melrose-Mindoro: Bangor players' points add to 81, final score 83
-2019-20: 2020-01-14 vs Wonewoc-Center: Bangor players' points add to 84, final score 88
-2019-20: 2020-01-20 vs New Lisbon: Bangor players' points add to 84, final score 86
-2019-20: 2020-01-23 vs Necedah: Bangor players' points add to 82, final score 81
 2020-21: 2021-01-12 vs New Lisbon: Bangor players' points add to 74, final score 72
 2020-21: 2021-02-06: schedule opponent 'West Salem' vs tab opponent 'Melrose-Mindoro'
 2020-21: 2021-02-08 vs Cashton: Bangor players' points add to 66, final score 67

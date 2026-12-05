@@ -1992,16 +1992,6 @@
     },
     {
      "value": 2,
-     "name": "Sam Wittmershaus",
-     "player": "sam-wittmershaus",
-     "date": "2019-12-26",
-     "opponent": "Richland Center",
-     "site": "neutral",
-     "season": "2019-20",
-     "game_id": "2019-20-05"
-    },
-    {
-     "value": 2,
      "name": "Michael Reed",
      "player": "michael-reed",
      "date": "2020-01-04",
@@ -4476,6 +4466,26 @@
     },
     {
      "value": 8,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2020-01-23",
+     "opponent": "Necedah",
+     "site": "home",
+     "season": "2019-20",
+     "game_id": "2019-20-13"
+    },
+    {
+     "value": 8,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2020-03-07",
+     "opponent": "Cashton",
+     "site": "neutral",
+     "season": "2019-20",
+     "game_id": "2019-20-26"
+    },
+    {
+     "value": 8,
      "name": "Hayden Massman",
      "player": "hayden-massman",
      "date": "2026-01-12",
@@ -4513,6 +4523,36 @@
      "site": "away",
      "season": "2018-19",
      "game_id": "2018-19-21"
+    },
+    {
+     "value": 7,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2019-12-05",
+     "opponent": "Gale-Ettrick-Trempealeau",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-02"
+    },
+    {
+     "value": 7,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2019-12-13",
+     "opponent": "Hillsboro",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-04"
+    },
+    {
+     "value": 7,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2020-02-20",
+     "opponent": "New Lisbon",
+     "site": "home",
+     "season": "2019-20",
+     "game_id": "2019-20-21"
     },
     {
      "value": 7,
@@ -4596,6 +4636,26 @@
     },
     {
      "value": 6,
+     "name": "Will Reader",
+     "player": "will-reader",
+     "date": "2019-12-05",
+     "opponent": "Gale-Ettrick-Trempealeau",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-02"
+    },
+    {
+     "value": 6,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2019-12-27",
+     "opponent": "Westby",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-06"
+    },
+    {
+     "value": 6,
      "name": "Easton Cavadini",
      "player": "easton-cavadini",
      "date": "2026-12-03",
@@ -4603,169 +4663,19 @@
      "site": "home",
      "season": "2026-27",
      "game_id": "2026-27-02"
-    },
-    {
-     "value": 5,
-     "name": "Adam Wuensch",
-     "player": "adam-wuensch",
-     "date": "2009-12-01",
-     "opponent": "Luther",
-     "site": "away",
-     "season": "2009-10",
-     "game_id": "2009-10-02"
-    },
-    {
-     "value": 5,
-     "name": "Canon O'Heron",
-     "player": "canon-oheron",
-     "date": "2012-12-04",
-     "opponent": "Blair-Taylor",
-     "site": "away",
-     "season": "2012-13",
-     "game_id": "2012-13-03"
-    },
-    {
-     "value": 5,
-     "name": "Broedy Jepson",
-     "player": "broedy-jepson",
-     "date": "2012-12-27",
-     "opponent": "Iowa-Grant",
-     "site": "neutral",
-     "season": "2012-13",
-     "game_id": "2012-13-08"
-    },
-    {
-     "value": 5,
-     "name": "Caleb Miller",
-     "player": "caleb-miller",
-     "date": "2012-12-27",
-     "opponent": "Iowa-Grant",
-     "site": "neutral",
-     "season": "2012-13",
-     "game_id": "2012-13-08"
-    },
-    {
-     "value": 5,
-     "name": "Canon O'Heron",
-     "player": "canon-oheron",
-     "date": "2013-01-08",
-     "opponent": "Hillsboro",
-     "site": "home",
-     "season": "2012-13",
-     "game_id": "2012-13-11"
-    },
-    {
-     "value": 5,
-     "name": "Trevor Jones",
-     "player": "trevor-jones",
-     "date": "2018-12-11",
-     "opponent": "Blair-Taylor",
-     "site": "away",
-     "season": "2018-19",
-     "game_id": "2018-19-04"
-    },
-    {
-     "value": 5,
-     "name": "Grant Manke",
-     "player": "grant-manke",
-     "date": "2019-01-11",
-     "opponent": "Hillsboro",
-     "site": "home",
-     "season": "2018-19",
-     "game_id": "2018-19-11"
-    },
-    {
-     "value": 5,
-     "name": "Grant Manke",
-     "player": "grant-manke",
-     "date": "2019-01-17",
-     "opponent": "Cashton",
-     "site": "home",
-     "season": "2018-19",
-     "game_id": "2018-19-12"
-    },
-    {
-     "value": 5,
-     "name": "Grant Manke",
-     "player": "grant-manke",
-     "date": "2019-01-25",
-     "opponent": "New Lisbon",
-     "site": "home",
-     "season": "2018-19",
-     "game_id": "2018-19-13"
-    },
-    {
-     "value": 5,
-     "name": "Grant Manke",
-     "player": "grant-manke",
-     "date": "2019-02-04",
-     "opponent": "Brookwood",
-     "site": "home",
-     "season": "2018-19",
-     "game_id": "2018-19-14"
-    },
-    {
-     "value": 5,
-     "name": "Grant Manke",
-     "player": "grant-manke",
-     "date": "2019-03-02",
-     "opponent": "New Lisbon",
-     "site": "neutral",
-     "season": "2018-19",
-     "game_id": "2018-19-24"
-    },
-    {
-     "value": 5,
-     "name": "Trevor Jones",
-     "player": "trevor-jones",
-     "date": "2019-03-07",
-     "opponent": "Blair-Taylor",
-     "site": "neutral",
-     "season": "2018-19",
-     "game_id": "2018-19-25"
-    },
-    {
-     "value": 5,
-     "name": "Grant Manke",
-     "player": "grant-manke",
-     "date": "2019-03-15",
-     "opponent": "Columbus Catholic",
-     "site": "neutral",
-     "season": "2018-19",
-     "game_id": "2018-19-27"
-    },
-    {
-     "value": 5,
-     "name": "Brody Edwards",
-     "player": "brody-edwards",
-     "date": "2025-12-12",
-     "opponent": "New Lisbon",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-02"
-    },
-    {
-     "value": 5,
-     "name": "Brody Edwards",
-     "player": "brody-edwards",
-     "date": "2026-01-13",
-     "opponent": "Wonewoc-Center",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-10"
-    },
-    {
-     "value": 5,
-     "name": "Brock Daines",
-     "player": "brock-daines",
-     "date": "2026-01-30",
-     "opponent": "New Lisbon",
-     "site": "home",
-     "season": "2025-26",
-     "game_id": "2025-26-15"
     }
    ],
    "dreb": [
+    {
+     "value": 15,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2020-01-09",
+     "opponent": "Cashton",
+     "site": "home",
+     "season": "2019-20",
+     "game_id": "2019-20-09"
+    },
     {
      "value": 14,
      "name": "Grant Manke",
@@ -4775,6 +4685,16 @@
      "site": "home",
      "season": "2018-19",
      "game_id": "2018-19-09"
+    },
+    {
+     "value": 14,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2020-01-11",
+     "opponent": "Blair-Taylor",
+     "site": "home",
+     "season": "2019-20",
+     "game_id": "2019-20-10"
     },
     {
      "value": 13,
@@ -4818,6 +4738,16 @@
     },
     {
      "value": 13,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2020-01-23",
+     "opponent": "Necedah",
+     "site": "home",
+     "season": "2019-20",
+     "game_id": "2019-20-13"
+    },
+    {
+     "value": 13,
      "name": "Dayne Langrehr",
      "player": "dayne-langrehr",
      "date": "2026-01-22",
@@ -4825,6 +4755,46 @@
      "site": "away",
      "season": "2025-26",
      "game_id": "2025-26-13"
+    },
+    {
+     "value": 12,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2019-12-26",
+     "opponent": "Richland Center",
+     "site": "neutral",
+     "season": "2019-20",
+     "game_id": "2019-20-05"
+    },
+    {
+     "value": 12,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2020-02-14",
+     "opponent": "Wonewoc-Center",
+     "site": "home",
+     "season": "2019-20",
+     "game_id": "2019-20-19"
+    },
+    {
+     "value": 12,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2020-02-24",
+     "opponent": "Necedah",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-22"
+    },
+    {
+     "value": 12,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2020-02-27",
+     "opponent": "Royall",
+     "site": "home",
+     "season": "2019-20",
+     "game_id": "2019-20-23"
     },
     {
      "value": 11,
@@ -4865,6 +4835,36 @@
      "site": "away",
      "season": "2018-19",
      "game_id": "2018-19-20"
+    },
+    {
+     "value": 11,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2019-12-27",
+     "opponent": "Westby",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-06"
+    },
+    {
+     "value": 11,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2020-01-06",
+     "opponent": "Luther",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-08"
+    },
+    {
+     "value": 11,
+     "name": "Grant Manke",
+     "player": "grant-manke",
+     "date": "2020-03-03",
+     "opponent": "Granton",
+     "site": "neutral",
+     "season": "2019-20",
+     "game_id": "2019-20-24"
     },
     {
      "value": 11,
@@ -4985,66 +4985,6 @@
      "site": "away",
      "season": "2026-27",
      "game_id": "2026-27-01"
-    },
-    {
-     "value": 9,
-     "name": "Grant Manke",
-     "player": "grant-manke",
-     "date": "2019-01-11",
-     "opponent": "Hillsboro",
-     "site": "home",
-     "season": "2018-19",
-     "game_id": "2018-19-11"
-    },
-    {
-     "value": 9,
-     "name": "Grant Manke",
-     "player": "grant-manke",
-     "date": "2019-02-05",
-     "opponent": "Wonewoc-Center",
-     "site": "home",
-     "season": "2018-19",
-     "game_id": "2018-19-15"
-    },
-    {
-     "value": 9,
-     "name": "Grant Manke",
-     "player": "grant-manke",
-     "date": "2019-02-16",
-     "opponent": "Necedah",
-     "site": "home",
-     "season": "2018-19",
-     "game_id": "2018-19-19"
-    },
-    {
-     "value": 9,
-     "name": "Hank Reader",
-     "player": "hank-reader",
-     "date": "2019-03-09",
-     "opponent": "Southwestern",
-     "site": "neutral",
-     "season": "2018-19",
-     "game_id": "2018-19-26"
-    },
-    {
-     "value": 9,
-     "name": "Grant Manke",
-     "player": "grant-manke",
-     "date": "2019-03-09",
-     "opponent": "Southwestern",
-     "site": "neutral",
-     "season": "2018-19",
-     "game_id": "2018-19-26"
-    },
-    {
-     "value": 9,
-     "name": "Dayne Langrehr",
-     "player": "dayne-langrehr",
-     "date": "2026-01-16",
-     "opponent": "Hillsboro",
-     "site": "home",
-     "season": "2025-26",
-     "game_id": "2025-26-11"
     }
    ]
   },
@@ -5412,7 +5352,7 @@
      "gp": 20
     },
     {
-     "value": 139,
+     "value": 138,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2019-20",
@@ -5497,17 +5437,17 @@
     },
     {
      "value": 95,
-     "name": "Hayden Massman",
-     "player": "hayden-massman",
-     "season": "2024-25",
-     "gp": 26
-    },
-    {
-     "value": 93,
      "name": "Hank Reader",
      "player": "hank-reader",
      "season": "2019-20",
      "gp": 25
+    },
+    {
+     "value": 95,
+     "name": "Hayden Massman",
+     "player": "hayden-massman",
+     "season": "2024-25",
+     "gp": 26
     },
     {
      "value": 92,
@@ -5759,7 +5699,7 @@
    ],
    "blk": [
     {
-     "value": 33,
+     "value": 32,
      "name": "Grant Manke",
      "player": "grant-manke",
      "season": "2019-20",
@@ -6339,7 +6279,7 @@
      "gp": 28
     },
     {
-     "value": 53,
+     "value": 55,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2019-20",
@@ -6516,7 +6456,7 @@
      "gp": 25
     },
     {
-     "value": 133,
+     "value": 135,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2019-20",
@@ -7665,20 +7605,20 @@
      "detail": "40-97"
     },
     {
+     "value": 0.407407,
+     "name": "Zane Langrehr",
+     "player": "zane-langrehr",
+     "season": "2019-20",
+     "gp": 26,
+     "detail": "55-135"
+    },
+    {
      "value": 0.406667,
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2021-22",
      "gp": 30,
      "detail": "61-150"
-    },
-    {
-     "value": 0.398496,
-     "name": "Zane Langrehr",
-     "player": "zane-langrehr",
-     "season": "2019-20",
-     "gp": 26,
-     "detail": "53-133"
     },
     {
      "value": 0.392857,
@@ -8031,7 +7971,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85
+     "gp": 86
     },
     {
      "value": 1105,
@@ -8257,7 +8197,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85
+     "gp": 86
     },
     {
      "value": 311,
@@ -8381,14 +8321,14 @@
      "gp": 99
     },
     {
-     "value": 286,
+     "value": 288,
      "name": "Hank Reader",
      "player": "hank-reader",
      "season": "2017-18 to 2020-21",
      "gp": 99
     },
     {
-     "value": 265,
+     "value": 264,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2017-18 to 2020-21",
@@ -8434,7 +8374,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85
+     "gp": 86
     },
     {
      "value": 180,
@@ -8565,7 +8505,7 @@
      "gp": 92
     },
     {
-     "value": 155,
+     "value": 156,
      "name": "Hank Reader",
      "player": "hank-reader",
      "season": "2017-18 to 2020-21",
@@ -8583,7 +8523,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85
+     "gp": 86
     },
     {
      "value": 113,
@@ -8721,7 +8661,7 @@
    ],
    "blk": [
     {
-     "value": 90,
+     "value": 89,
      "name": "Grant Manke",
      "player": "grant-manke",
      "season": "2016-17 to 2019-20",
@@ -8861,13 +8801,6 @@
      "gp": 52
     },
     {
-     "value": 8,
-     "name": "Michael Reed",
-     "player": "michael-reed",
-     "season": "2018-19 to 2019-20",
-     "gp": 29
-    },
-    {
      "value": 7,
      "name": "Mathieu Oesterle",
      "player": "mathieu-oesterle",
@@ -8889,11 +8822,18 @@
      "gp": 50
     },
     {
+     "value": 7,
+     "name": "Michael Reed",
+     "player": "michael-reed",
+     "season": "2018-19 to 2019-20",
+     "gp": 29
+    },
+    {
      "value": 6,
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85
+     "gp": 86
     },
     {
      "value": 6,
@@ -8901,13 +8841,6 @@
      "player": "trygve-anderson",
      "season": "2013-14 to 2014-15",
      "gp": 31
-    },
-    {
-     "value": 6,
-     "name": "Sam Wittmershaus",
-     "player": "sam-wittmershaus",
-     "season": "2018-19 to 2020-21",
-     "gp": 54
     },
     {
      "value": 6,
@@ -8951,7 +8884,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85
+     "gp": 86
     },
     {
      "value": 408,
@@ -9170,7 +9103,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85
+     "gp": 86
     },
     {
      "value": 598,
@@ -9294,7 +9227,7 @@
      "gp": 104
     },
     {
-     "value": 155,
+     "value": 157,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2017-18 to 2020-21",
@@ -9319,7 +9252,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85
+     "gp": 86
     },
     {
      "value": 95,
@@ -9478,7 +9411,7 @@
      "gp": 104
     },
     {
-     "value": 396,
+     "value": 398,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2017-18 to 2020-21",
@@ -9510,7 +9443,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85
+     "gp": 86
     },
     {
      "value": 281,
@@ -9680,7 +9613,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85
+     "gp": 86
     },
     {
      "value": 156,
@@ -9857,7 +9790,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85
+     "gp": 86
     },
     {
      "value": 235,
@@ -10080,17 +10013,17 @@
     },
     {
      "value": 86,
+     "name": "Dustin McDonald",
+     "player": "dustin-mcdonald",
+     "season": "2019-20 to 2022-23",
+     "gp": 86
+    },
+    {
+     "value": 86,
      "name": "Will Reader",
      "player": "will-reader",
      "season": "2018-19 to 2021-22",
      "gp": 86
-    },
-    {
-     "value": 85,
-     "name": "Dustin McDonald",
-     "player": "dustin-mcdonald",
-     "season": "2019-20 to 2022-23",
-     "gp": 85
     },
     {
      "value": 80,
@@ -10262,7 +10195,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85,
+     "gp": 86,
      "detail": "422-817"
     },
     {
@@ -10412,12 +10345,12 @@
      "detail": "36-91"
     },
     {
-     "value": 0.391414,
+     "value": 0.394472,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2017-18 to 2020-21",
      "gp": 96,
-     "detail": "155-396"
+     "detail": "157-398"
     },
     {
      "value": 0.387097,
@@ -10432,7 +10365,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85,
+     "gp": 86,
      "detail": "113-294"
     },
     {
@@ -10706,7 +10639,7 @@
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
-     "gp": 85,
+     "gp": 86,
      "detail": "160-237"
     },
     {
@@ -11805,6 +11738,14 @@
     },
     {
      "value": 38,
+     "date": "2020-01-14",
+     "opponent": "Wonewoc-Center",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-11"
+    },
+    {
+     "value": 38,
      "date": "2021-02-11",
      "opponent": "New Lisbon",
      "site": "away",
@@ -11972,6 +11913,14 @@
      "site": "away",
      "season": "2017-18",
      "game_id": "2017-18-18"
+    },
+    {
+     "value": 78,
+     "date": "2020-01-14",
+     "opponent": "Wonewoc-Center",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-11"
     },
     {
      "value": 78,
@@ -12262,6 +12211,22 @@
      "site": "away",
      "season": "2017-18",
      "game_id": "2017-18-12"
+    },
+    {
+     "value": 10,
+     "date": "2020-01-04",
+     "opponent": "Melrose-Mindoro",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-07"
+    },
+    {
+     "value": 10,
+     "date": "2020-01-20",
+     "opponent": "New Lisbon",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-12"
     },
     {
      "value": 10,
@@ -13072,6 +13037,22 @@
      "game_id": "2016-17-24"
     },
     {
+     "value": 55,
+     "date": "2020-01-23",
+     "opponent": "Necedah",
+     "site": "home",
+     "season": "2019-20",
+     "game_id": "2019-20-13"
+    },
+    {
+     "value": 54,
+     "date": "2020-01-14",
+     "opponent": "Wonewoc-Center",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-11"
+    },
+    {
      "value": 54,
      "date": "2021-02-09",
      "opponent": "Wonewoc-Center",
@@ -13080,7 +13061,7 @@
      "game_id": "2020-21-20"
     },
     {
-     "value": 52,
+     "value": 53,
      "date": "2019-12-05",
      "opponent": "Gale-Ettrick-Trempealeau",
      "site": "away",
@@ -13246,62 +13227,6 @@
      "site": "away",
      "season": "2024-25",
      "game_id": "2024-25-23"
-    },
-    {
-     "value": 45,
-     "date": "2015-01-13",
-     "opponent": "Cashton",
-     "site": "home",
-     "season": "2014-15",
-     "game_id": "2014-15-11"
-    },
-    {
-     "value": 45,
-     "date": "2017-02-13",
-     "opponent": "Luther",
-     "site": "home",
-     "season": "2016-17",
-     "game_id": "2016-17-19"
-    },
-    {
-     "value": 45,
-     "date": "2019-01-17",
-     "opponent": "Cashton",
-     "site": "home",
-     "season": "2018-19",
-     "game_id": "2018-19-12"
-    },
-    {
-     "value": 45,
-     "date": "2019-01-25",
-     "opponent": "New Lisbon",
-     "site": "home",
-     "season": "2018-19",
-     "game_id": "2018-19-13"
-    },
-    {
-     "value": 45,
-     "date": "2022-01-08",
-     "opponent": "Blair-Taylor",
-     "site": "home",
-     "season": "2021-22",
-     "game_id": "2021-22-09"
-    },
-    {
-     "value": 45,
-     "date": "2022-12-29",
-     "opponent": "Wausau East",
-     "site": "neutral",
-     "season": "2022-23",
-     "game_id": "2022-23-05"
-    },
-    {
-     "value": 45,
-     "date": "2026-02-26",
-     "opponent": "Birchwood",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-24"
     }
    ],
    "ast": [
@@ -13378,6 +13303,14 @@
      "game_id": "2025-26-20"
     },
     {
+     "value": 26,
+     "date": "2020-01-14",
+     "opponent": "Wonewoc-Center",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-11"
+    },
+    {
      "value": 25,
      "date": "2018-01-23",
      "opponent": "Brookwood",
@@ -13392,6 +13325,14 @@
      "site": "home",
      "season": "2018-19",
      "game_id": "2018-19-15"
+    },
+    {
+     "value": 25,
+     "date": "2019-12-26",
+     "opponent": "Richland Center",
+     "site": "neutral",
+     "season": "2019-20",
+     "game_id": "2019-20-05"
     },
     {
      "value": 25,
@@ -13424,6 +13365,14 @@
      "site": "away",
      "season": "2018-19",
      "game_id": "2018-19-21"
+    },
+    {
+     "value": 24,
+     "date": "2020-01-20",
+     "opponent": "New Lisbon",
+     "site": "away",
+     "season": "2019-20",
+     "game_id": "2019-20-12"
     },
     {
      "value": 24,
@@ -13488,94 +13437,6 @@
      "site": "home",
      "season": "2023-24",
      "game_id": "2023-24-18"
-    },
-    {
-     "value": 22,
-     "date": "2017-02-23",
-     "opponent": "Wonewoc-Center",
-     "site": "home",
-     "season": "2016-17",
-     "game_id": "2016-17-22"
-    },
-    {
-     "value": 22,
-     "date": "2017-12-08",
-     "opponent": "New Lisbon",
-     "site": "home",
-     "season": "2017-18",
-     "game_id": "2017-18-01"
-    },
-    {
-     "value": 22,
-     "date": "2018-02-06",
-     "opponent": "Wonewoc-Center",
-     "site": "away",
-     "season": "2017-18",
-     "game_id": "2017-18-16"
-    },
-    {
-     "value": 22,
-     "date": "2018-03-17",
-     "opponent": "McDonell Central",
-     "site": "neutral",
-     "season": "2017-18",
-     "game_id": "2017-18-29"
-    },
-    {
-     "value": 22,
-     "date": "2018-12-14",
-     "opponent": "Necedah",
-     "site": "away",
-     "season": "2018-19",
-     "game_id": "2018-19-05"
-    },
-    {
-     "value": 22,
-     "date": "2021-01-09",
-     "opponent": "Blair-Taylor",
-     "site": "away",
-     "season": "2020-21",
-     "game_id": "2020-21-08"
-    },
-    {
-     "value": 22,
-     "date": "2021-01-15",
-     "opponent": "Necedah",
-     "site": "away",
-     "season": "2020-21",
-     "game_id": "2020-21-10"
-    },
-    {
-     "value": 22,
-     "date": "2021-12-21",
-     "opponent": "Hillsboro",
-     "site": "away",
-     "season": "2021-22",
-     "game_id": "2021-22-05"
-    },
-    {
-     "value": 22,
-     "date": "2023-01-14",
-     "opponent": "Tomah",
-     "site": "neutral",
-     "season": "2022-23",
-     "game_id": "2022-23-11"
-    },
-    {
-     "value": 22,
-     "date": "2024-01-16",
-     "opponent": "Wonewoc-Center",
-     "site": "away",
-     "season": "2023-24",
-     "game_id": "2023-24-10"
-    },
-    {
-     "value": 22,
-     "date": "2025-01-14",
-     "opponent": "Wonewoc-Center",
-     "site": "home",
-     "season": "2024-25",
-     "game_id": "2024-25-11"
     }
    ],
    "stl": [
@@ -14055,6 +13916,14 @@
     },
     {
      "value": 5,
+     "date": "2019-12-10",
+     "opponent": "Brookwood",
+     "site": "home",
+     "season": "2019-20",
+     "game_id": "2019-20-03"
+    },
+    {
+     "value": 5,
      "date": "2020-01-09",
      "opponent": "Cashton",
      "site": "home",
@@ -14402,6 +14271,15 @@
     },
     {
      "value": 0.618182,
+     "date": "2019-12-26",
+     "opponent": "Richland Center",
+     "site": "neutral",
+     "season": "2019-20",
+     "game_id": "2019-20-05",
+     "detail": "34-55"
+    },
+    {
+     "value": 0.618182,
      "date": "2020-02-27",
      "opponent": "Royall",
      "site": "home",
@@ -14545,22 +14423,13 @@
      "detail": "33-57"
     },
     {
-     "value": 0.575758,
-     "date": "2021-02-11",
+     "value": 0.578947,
+     "date": "2020-01-20",
      "opponent": "New Lisbon",
      "site": "away",
-     "season": "2020-21",
-     "game_id": "2020-21-21",
-     "detail": "38-66"
-    },
-    {
-     "value": 0.571429,
-     "date": "2016-01-26",
-     "opponent": "Wonewoc-Center",
-     "site": "home",
-     "season": "2015-16",
-     "game_id": "2015-16-14",
-     "detail": "36-63"
+     "season": "2019-20",
+     "game_id": "2019-20-12",
+     "detail": "33-57"
     }
    ]
   },
@@ -14856,7 +14725,7 @@
      "detail": "25-5"
     },
     {
-     "value": 138,
+     "value": 140,
      "season": "2019-20",
      "detail": "24-2"
     },
@@ -14993,7 +14862,7 @@
      "detail": "13-11"
     },
     {
-     "value": 385,
+     "value": 387,
      "season": "2019-20",
      "detail": "24-2"
     },
@@ -15180,7 +15049,7 @@
      "detail": "10-11"
     },
     {
-     "value": 230,
+     "value": 233,
      "season": "2019-20",
      "detail": "24-2"
     },
@@ -15317,14 +15186,14 @@
      "detail": "0-0"
     },
     {
+     "value": 376,
+     "season": "2019-20",
+     "detail": "24-2"
+    },
+    {
      "value": 372,
      "season": "1989-90",
      "detail": "0-0"
-    },
-    {
-     "value": 364,
-     "season": "2019-20",
-     "detail": "24-2"
     }
    ],
    "reb": [
@@ -15344,7 +15213,7 @@
      "detail": "25-2"
     },
     {
-     "value": 994,
+     "value": 1009,
      "season": "2019-20",
      "detail": "24-2"
     },
@@ -15456,7 +15325,7 @@
    ],
    "ast": [
     {
-     "value": 491,
+     "value": 494,
      "season": "2019-20",
      "detail": "24-2"
     },
@@ -15623,7 +15492,7 @@
      "detail": "13-11"
     },
     {
-     "value": 243,
+     "value": 248,
      "season": "2019-20",
      "detail": "24-2"
     },
@@ -15725,7 +15594,7 @@
      "detail": "25-2"
     },
     {
-     "value": 75,
+     "value": 72,
      "season": "2019-20",
      "detail": "24-2"
     },
@@ -15787,9 +15656,9 @@
    ],
    "fg_pct": [
     {
-     "value": 0.509482,
+     "value": 0.506875,
      "season": "2019-20",
-     "detail": "806-1582"
+     "detail": "811-1600"
     },
     {
      "value": 0.498045,
@@ -15919,14 +15788,14 @@
      "detail": "57-130"
     },
     {
+     "value": 0.361757,
+     "season": "2019-20",
+     "detail": "140-387"
+    },
+    {
      "value": 0.358824,
      "season": "2020-21",
      "detail": "122-340"
-    },
-    {
-     "value": 0.358442,
-     "season": "2019-20",
-     "detail": "138-385"
     },
     {
      "value": 0.357143,
@@ -16091,11 +15960,6 @@
      "detail": "243-384"
     },
     {
-     "value": 0.631868,
-     "season": "2019-20",
-     "detail": "230-364"
-    },
-    {
      "value": 0.630923,
      "season": "2002-03",
      "detail": "253-401"
@@ -16104,6 +15968,11 @@
      "value": 0.622718,
      "season": "1993-94",
      "detail": "307-493"
+    },
+    {
+     "value": 0.619681,
+     "season": "2019-20",
+     "detail": "233-376"
     },
     {
      "value": 0.615196,

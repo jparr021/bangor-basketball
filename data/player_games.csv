@@ -3319,129 +3319,130 @@ game_id,season,date,opponent,player_id,name,number,class,min,fgm,fga,tpm,tpa,ftm
 2020-21-23,2020-21,2021-02-20,Luther,hank-reader,Hank Reader,10,,,5,17,3,7,0,0,1,5,6,5,5,0,5,5,13,0
 2020-21-23,2020-21,2021-02-20,Luther,zane-langrehr,Zane Langrehr,12,,,7,17,1,5,0,0,5,3,8,2,2,1,0,1,15,0
 2020-21-23,2020-21,2021-02-20,Luther,sam-wittmershaus,Sam Wittmershaus,33,,,2,6,0,3,0,0,1,4,5,0,0,0,0,4,4,1
-2021-22-01,2021-22,2021-11-30,Black River Falls,mathieu-oesterle,Mathieu Oesterle,1,,,2,5,1,2,1,4,,,4,2,1,0,,,6,
-2021-22-01,2021-22,2021-11-30,Black River Falls,gunner-ellenburg,Gunner Ellenburg,2,,,2,6,0,3,0,3,,,6,3,2,0,,,4,
-2021-22-01,2021-22,2021-11-30,Black River Falls,will-reader,Will Reader,3,,,9,11,3,4,0,1,,,3,3,3,1,,,21,
-2021-22-01,2021-22,2021-11-30,Black River Falls,tanner-jones,Tanner Jones,4,,,4,13,0,4,2,2,,,3,5,0,0,,,10,
-2021-22-01,2021-22,2021-11-30,Black River Falls,chase-horstman,Chase Horstman,5,,,1,1,0,0,0,0,,,2,0,0,0,,,2,
-2021-22-01,2021-22,2021-11-30,Black River Falls,samuel-cropp,Samuel Cropp,12,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-01,2021-22,2021-11-30,Black River Falls,tysen-herken,Tysen Herken,13,,,0,0,0,0,0,0,,,0,1,1,0,,,0,
-2021-22-01,2021-22,2021-11-30,Black River Falls,dustin-mcdonald,Dustin McDonald,23,,,7,9,3,4,0,0,,,5,2,1,0,,,17,
-2021-22-01,2021-22,2021-11-30,Black River Falls,dawson-daines,Dawson Daines,24,,,0,1,0,0,0,0,,,2,3,0,0,,,0,
-2021-22-01,2021-22,2021-11-30,Black River Falls,ashton-michek,Ashton Michek,32,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-02,2021-22,2021-12-02,Luther,gavin-benzing,Gavin Benzing,,,,,,,,,,,,,,,,,,,
-2021-22-02,2021-22,2021-12-02,Luther,mathieu-oesterle,Mathieu Oesterle,1,,,3,3,0,0,0,1,,,3,1,0,0,,,6,
-2021-22-02,2021-22,2021-12-02,Luther,gunner-ellenburg,Gunner Ellenburg,2,,,2,5,0,3,0,2,,,7,0,0,1,,,4,
-2021-22-02,2021-22,2021-12-02,Luther,will-reader,Will Reader,3,,,3,8,1,4,1,2,,,5,1,0,0,,,8,
-2021-22-02,2021-22,2021-12-02,Luther,tanner-jones,Tanner Jones,4,,,6,16,2,8,0,0,,,4,3,3,0,,,14,
-2021-22-02,2021-22,2021-12-02,Luther,chase-horstman,Chase Horstman,5,,,0,1,0,0,0,2,,,1,0,0,0,,,0,
-2021-22-02,2021-22,2021-12-02,Luther,colten-brezany,Colten Brezany,11,,,,,,,,,,,,,,,,,,
-2021-22-02,2021-22,2021-12-02,Luther,samuel-cropp,Samuel Cropp,12,,,,,,,,,,,,,,,,,,
-2021-22-02,2021-22,2021-12-02,Luther,tysen-herken,Tysen Herken,13,,,,,,,,,,,,,,,,,,
-2021-22-02,2021-22,2021-12-02,Luther,dustin-mcdonald,Dustin McDonald,23,,,4,14,3,7,1,2,,,4,6,0,1,,,12,
-2021-22-02,2021-22,2021-12-02,Luther,dawson-daines,Dawson Daines,24,,,1,1,1,1,0,0,,,2,0,1,0,,,3,
-2021-22-02,2021-22,2021-12-02,Luther,ashton-michek,Ashton Michek,32,,,0,3,0,0,0,0,,,10,0,0,2,,,0,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,gavin-benzing,Gavin Benzing,,,,0,3,0,0,0,0,,,1,0,0,0,,,0,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,mathieu-oesterle,Mathieu Oesterle,1,,,1,5,0,2,1,2,,,6,2,1,1,,,3,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,gunner-ellenburg,Gunner Ellenburg,2,,,4,5,1,1,0,0,,,6,3,0,0,,,9,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,will-reader,Will Reader,3,,,6,9,0,0,0,1,,,1,1,1,0,,,12,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,tanner-jones,Tanner Jones,4,,,9,13,3,5,1,2,,,6,2,3,0,,,22,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,chase-horstman,Chase Horstman,5,,,1,2,0,0,0,0,,,4,3,0,0,,,2,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,colten-brezany,Colten Brezany,11,,,0,0,0,0,0,0,,,4,1,0,0,,,0,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,samuel-cropp,Samuel Cropp,12,,,1,2,1,1,0,0,,,1,0,0,0,,,3,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,tysen-herken,Tysen Herken,13,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,dustin-mcdonald,Dustin McDonald,23,,,8,16,0,5,2,3,,,4,2,0,0,,,18,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,dawson-daines,Dawson Daines,24,,,4,5,1,2,0,0,,,2,1,1,0,,,9,
-2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,ashton-michek,Ashton Michek,32,,,0,0,0,0,0,0,,,5,2,1,0,,,0,
-2021-22-04,2021-22,2021-12-16,Brookwood,gavin-benzing,Gavin Benzing,,,,1,1,0,0,0,0,,,0,0,0,0,,,2,
-2021-22-04,2021-22,2021-12-16,Brookwood,mathieu-oesterle,Mathieu Oesterle,1,,,4,8,0,2,0,0,,,0,1,2,0,,,8,
-2021-22-04,2021-22,2021-12-16,Brookwood,gunner-ellenburg,Gunner Ellenburg,2,,,7,11,0,2,5,9,,,9,1,4,0,,,19,
-2021-22-04,2021-22,2021-12-16,Brookwood,will-reader,Will Reader,3,,,6,7,0,0,1,2,,,6,7,1,0,,,13,
-2021-22-04,2021-22,2021-12-16,Brookwood,tanner-jones,Tanner Jones,4,,,2,3,1,1,2,2,,,3,2,2,0,,,7,
-2021-22-04,2021-22,2021-12-16,Brookwood,chase-horstman,Chase Horstman,5,,,1,3,0,0,1,2,,,6,1,0,0,,,3,
-2021-22-04,2021-22,2021-12-16,Brookwood,colten-brezany,Colten Brezany,11,,,0,1,0,0,0,0,,,3,2,0,0,,,0,
-2021-22-04,2021-22,2021-12-16,Brookwood,samuel-cropp,Samuel Cropp,12,,,2,7,0,3,0,0,,,0,1,0,0,,,4,
-2021-22-04,2021-22,2021-12-16,Brookwood,tysen-herken,Tysen Herken,13,,,0,1,0,0,0,0,,,2,0,1,0,,,0,
-2021-22-04,2021-22,2021-12-16,Brookwood,dustin-mcdonald,Dustin McDonald,23,,,8,13,0,3,1,1,,,2,7,7,0,,,17,
-2021-22-04,2021-22,2021-12-16,Brookwood,dawson-daines,Dawson Daines,24,,,2,2,0,0,0,0,,,5,3,0,0,,,4,
-2021-22-04,2021-22,2021-12-16,Brookwood,ashton-michek,Ashton Michek,32,,,3,4,0,0,0,0,,,5,0,0,0,,,6,
-2021-22-05,2021-22,2021-12-21,Hillsboro,mathieu-oesterle,Mathieu Oesterle,1,,,5,8,1,3,0,0,,,1,3,1,0,,,11,
-2021-22-05,2021-22,2021-12-21,Hillsboro,gunner-ellenburg,Gunner Ellenburg,2,,,4,10,0,0,0,0,,,3,3,2,2,,,8,
-2021-22-05,2021-22,2021-12-21,Hillsboro,will-reader,Will Reader,3,,,4,6,0,0,0,0,,,6,1,1,0,,,8,
-2021-22-05,2021-22,2021-12-21,Hillsboro,tanner-jones,Tanner Jones,4,,,7,11,4,5,1,2,,,6,4,3,0,,,19,
-2021-22-05,2021-22,2021-12-21,Hillsboro,chase-horstman,Chase Horstman,5,,,2,5,1,3,2,2,,,6,0,1,0,,,7,
-2021-22-05,2021-22,2021-12-21,Hillsboro,colten-brezany,Colten Brezany,11,,,0,0,0,0,0,0,,,1,0,0,0,,,0,
-2021-22-05,2021-22,2021-12-21,Hillsboro,samuel-cropp,Samuel Cropp,12,,,3,4,0,0,0,0,,,1,0,2,0,,,6,
-2021-22-05,2021-22,2021-12-21,Hillsboro,tysen-herken,Tysen Herken,13,,,0,0,0,0,0,0,,,0,1,0,0,,,0,
-2021-22-05,2021-22,2021-12-21,Hillsboro,dustin-mcdonald,Dustin McDonald,23,,,7,11,1,4,0,0,,,5,5,1,0,,,15,
-2021-22-05,2021-22,2021-12-21,Hillsboro,dawson-daines,Dawson Daines,24,,,2,4,0,1,2,2,,,5,2,0,0,,,6,
-2021-22-05,2021-22,2021-12-21,Hillsboro,ashton-michek,Ashton Michek,32,,,1,3,0,0,0,0,,,3,3,0,0,,,2,
-2021-22-06,2021-22,2021-12-29,Wausau East,mathieu-oesterle,Mathieu Oesterle,1,,,1,4,0,0,1,2,,,2,2,3,0,,,3,
-2021-22-06,2021-22,2021-12-29,Wausau East,gunner-ellenburg,Gunner Ellenburg,2,,,4,8,0,2,2,2,,,3,4,0,1,,,10,
-2021-22-06,2021-22,2021-12-29,Wausau East,will-reader,Will Reader,3,,,3,5,0,0,0,1,,,2,2,0,0,,,6,
-2021-22-06,2021-22,2021-12-29,Wausau East,tanner-jones,Tanner Jones,4,,,7,18,1,7,5,6,,,5,5,1,0,,,20,
-2021-22-06,2021-22,2021-12-29,Wausau East,chase-horstman,Chase Horstman,5,,,0,1,0,1,0,0,,,3,0,0,0,,,0,
-2021-22-06,2021-22,2021-12-29,Wausau East,dustin-mcdonald,Dustin McDonald,23,,,10,15,6,9,8,13,,,9,1,1,0,,,34,
-2021-22-06,2021-22,2021-12-29,Wausau East,dawson-daines,Dawson Daines,24,,,0,3,0,1,1,2,,,5,2,2,0,,,1,
-2021-22-06,2021-22,2021-12-29,Wausau East,ashton-michek,Ashton Michek,32,,,1,3,0,0,0,2,,,8,3,2,0,,,2,
-2021-22-07,2021-22,2021-12-30,Stratford,mathieu-oesterle,Mathieu Oesterle,1,,,0,4,0,2,0,0,,,0,0,0,0,,,0,
-2021-22-07,2021-22,2021-12-30,Stratford,gunner-ellenburg,Gunner Ellenburg,2,,,1,8,0,3,1,3,,,5,1,0,0,,,3,
-2021-22-07,2021-22,2021-12-30,Stratford,will-reader,Will Reader,3,,,3,6,0,1,2,3,,,1,1,0,1,,,8,
-2021-22-07,2021-22,2021-12-30,Stratford,tanner-jones,Tanner Jones,4,,,2,9,0,2,4,5,,,5,4,3,0,,,8,
-2021-22-07,2021-22,2021-12-30,Stratford,chase-horstman,Chase Horstman,5,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-07,2021-22,2021-12-30,Stratford,colten-brezany,Colten Brezany,11,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-07,2021-22,2021-12-30,Stratford,samuel-cropp,Samuel Cropp,12,,,0,0,0,0,2,2,,,0,0,0,0,,,2,
-2021-22-07,2021-22,2021-12-30,Stratford,tysen-herken,Tysen Herken,13,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-07,2021-22,2021-12-30,Stratford,dustin-mcdonald,Dustin McDonald,23,,,8,10,3,5,2,6,,,6,1,2,0,,,21,
-2021-22-07,2021-22,2021-12-30,Stratford,dawson-daines,Dawson Daines,24,,,1,1,0,0,1,1,,,0,1,2,0,,,3,
-2021-22-07,2021-22,2021-12-30,Stratford,ashton-michek,Ashton Michek,32,,,1,1,0,0,0,0,,,0,0,0,0,,,2,
-2021-22-08,2021-22,2022-01-06,New Lisbon,mathieu-oesterle,Mathieu Oesterle,1,,,3,5,0,1,0,0,,,2,3,3,0,,,6,
-2021-22-08,2021-22,2022-01-06,New Lisbon,gunner-ellenburg,Gunner Ellenburg,2,,,5,12,0,0,2,3,,,5,2,0,1,,,12,
-2021-22-08,2021-22,2022-01-06,New Lisbon,will-reader,Will Reader,3,,,10,15,0,0,1,2,,,10,1,0,0,,,21,
-2021-22-08,2021-22,2022-01-06,New Lisbon,tanner-jones,Tanner Jones,4,,,5,11,2,4,0,0,,,8,6,5,0,,,12,
-2021-22-08,2021-22,2022-01-06,New Lisbon,chase-horstman,Chase Horstman,5,,,3,4,0,0,0,0,,,5,1,1,0,,,6,
-2021-22-08,2021-22,2022-01-06,New Lisbon,colten-brezany,Colten Brezany,11,,,1,5,0,1,0,0,,,2,2,1,0,,,2,
-2021-22-08,2021-22,2022-01-06,New Lisbon,samuel-cropp,Samuel Cropp,12,,,4,6,1,1,2,2,,,0,1,1,0,,,11,
-2021-22-08,2021-22,2022-01-06,New Lisbon,tysen-herken,Tysen Herken,13,,,2,3,0,0,0,0,,,2,0,1,0,,,4,
-2021-22-08,2021-22,2022-01-06,New Lisbon,dustin-mcdonald,Dustin McDonald,23,,,9,12,1,2,1,1,,,6,6,6,1,,,20,
-2021-22-08,2021-22,2022-01-06,New Lisbon,dawson-daines,Dawson Daines,24,,,0,4,0,1,0,0,,,4,1,3,0,,,0,
-2021-22-08,2021-22,2022-01-06,New Lisbon,ashton-michek,Ashton Michek,32,,,1,1,0,0,0,0,,,2,2,0,1,,,2,
-2021-22-09,2021-22,2022-01-08,Blair-Taylor,mathieu-oesterle,Mathieu Oesterle,1,,,4,8,1,3,0,0,,,2,4,1,0,,,9,
-2021-22-09,2021-22,2022-01-08,Blair-Taylor,gunner-ellenburg,Gunner Ellenburg,2,,,1,6,0,3,2,2,,,8,2,0,0,,,4,
-2021-22-09,2021-22,2022-01-08,Blair-Taylor,will-reader,Will Reader,3,,,5,10,0,0,3,6,,,7,2,1,1,,,13,
-2021-22-09,2021-22,2022-01-08,Blair-Taylor,tanner-jones,Tanner Jones,4,,,3,10,0,5,2,2,,,6,6,6,0,,,8,
-2021-22-09,2021-22,2022-01-08,Blair-Taylor,chase-horstman,Chase Horstman,5,,,2,5,0,0,0,0,,,3,0,0,1,,,4,
-2021-22-09,2021-22,2022-01-08,Blair-Taylor,colten-brezany,Colten Brezany,11,,,0,1,0,0,1,2,,,0,1,0,0,,,1,
-2021-22-09,2021-22,2022-01-08,Blair-Taylor,samuel-cropp,Samuel Cropp,12,,,1,4,0,0,0,2,,,3,0,0,0,,,2,
-2021-22-09,2021-22,2022-01-08,Blair-Taylor,dustin-mcdonald,Dustin McDonald,23,,,6,12,3,6,3,5,,,5,1,2,0,,,18,
-2021-22-09,2021-22,2022-01-08,Blair-Taylor,dawson-daines,Dawson Daines,24,,,2,5,0,2,0,0,,,6,0,2,0,,,4,
-2021-22-09,2021-22,2022-01-08,Blair-Taylor,ashton-michek,Ashton Michek,32,,,3,5,0,0,0,3,,,5,1,1,3,,,6,
-2021-22-10,2021-22,2022-01-11,Wonewoc-Center,mathieu-oesterle,Mathieu Oesterle,1,,,1,3,0,0,0,0,,,3,0,1,0,,,2,
-2021-22-10,2021-22,2022-01-11,Wonewoc-Center,gunner-ellenburg,Gunner Ellenburg,2,,,7,9,0,1,2,2,,,2,2,3,0,,,16,
-2021-22-10,2021-22,2022-01-11,Wonewoc-Center,will-reader,Will Reader,3,,,10,12,0,0,1,2,,,5,4,4,1,,,21,
-2021-22-10,2021-22,2022-01-11,Wonewoc-Center,tanner-jones,Tanner Jones,4,,,3,7,0,2,3,3,,,3,3,3,0,,,9,
-2021-22-10,2021-22,2022-01-11,Wonewoc-Center,chase-horstman,Chase Horstman,5,,,1,4,0,1,0,0,,,2,1,1,0,,,2,
-2021-22-10,2021-22,2022-01-11,Wonewoc-Center,colten-brezany,Colten Brezany,11,,,0,1,0,0,0,0,,,1,0,0,0,,,0,
-2021-22-10,2021-22,2022-01-11,Wonewoc-Center,samuel-cropp,Samuel Cropp,12,,,1,2,0,0,2,2,,,1,0,1,0,,,4,
-2021-22-10,2021-22,2022-01-11,Wonewoc-Center,tysen-herken,Tysen Herken,13,,,0,1,0,0,0,0,,,2,1,2,0,,,0,
-2021-22-10,2021-22,2022-01-11,Wonewoc-Center,dustin-mcdonald,Dustin McDonald,23,,,7,10,0,2,0,0,,,3,3,5,0,,,14,
-2021-22-10,2021-22,2022-01-11,Wonewoc-Center,dawson-daines,Dawson Daines,24,,,2,5,0,0,0,2,,,5,3,1,0,,,4,
-2021-22-10,2021-22,2022-01-11,Wonewoc-Center,ashton-michek,Ashton Michek,32,,,4,5,1,1,0,0,,,2,2,0,0,,,9,
-2021-22-11,2021-22,2022-01-14,Royall,mathieu-oesterle,Mathieu Oesterle,1,,,1,4,0,0,1,2,,,2,4,0,0,,,3,
-2021-22-11,2021-22,2022-01-14,Royall,gunner-ellenburg,Gunner Ellenburg,2,,,3,10,0,2,3,5,,,4,4,1,1,,,9,
-2021-22-11,2021-22,2022-01-14,Royall,will-reader,Will Reader,3,,,2,8,0,0,1,6,,,8,1,2,2,,,5,
-2021-22-11,2021-22,2022-01-14,Royall,tanner-jones,Tanner Jones,4,,,5,13,2,6,0,0,,,9,3,1,0,,,12,
-2021-22-11,2021-22,2022-01-14,Royall,dustin-mcdonald,Dustin McDonald,23,,,5,15,4,8,2,2,,,4,0,0,0,,,16,
-2021-22-11,2021-22,2022-01-14,Royall,dawson-daines,Dawson Daines,24,,,2,3,0,0,0,0,,,3,2,0,0,,,4,
-2021-22-11,2021-22,2022-01-14,Royall,ashton-michek,Ashton Michek,32,,,1,1,0,0,0,0,,,4,0,0,0,,,2,
-2021-22-12,2021-22,2022-01-15,Aquinas,mathieu-oesterle,Mathieu Oesterle,1,,,1,4,0,1,0,0,,,1,3,0,0,,,2,
-2021-22-12,2021-22,2022-01-15,Aquinas,gunner-ellenburg,Gunner Ellenburg,2,,,2,4,1,1,0,0,,,8,1,0,1,,,5,
-2021-22-12,2021-22,2022-01-15,Aquinas,will-reader,Will Reader,3,,,6,10,0,1,2,3,,,2,1,0,1,,,14,
-2021-22-12,2021-22,2022-01-15,Aquinas,tanner-jones,Tanner Jones,4,,,3,10,2,4,2,2,,,7,3,2,0,,,10,
-2021-22-12,2021-22,2022-01-15,Aquinas,chase-horstman,Chase Horstman,5,,,0,0,0,0,0,0,,,2,0,0,0,,,0,
-2021-22-12,2021-22,2022-01-15,Aquinas,dustin-mcdonald,Dustin McDonald,23,,,8,16,2,5,4,4,,,2,2,0,0,,,22,
-2021-22-12,2021-22,2022-01-15,Aquinas,dawson-daines,Dawson Daines,24,,,0,1,0,1,0,1,,,3,2,0,0,,,0,
-2021-22-12,2021-22,2022-01-15,Aquinas,ashton-michek,Ashton Michek,32,,,1,1,0,0,0,0,,,5,1,0,3,,,2,
+2021-22-01,2021-22,2021-11-30,Black River Falls,mathieu-oesterle,Mathieu Oesterle,1,,,2,5,1,2,1,4,1,3,4,2,1,0,1,1,6,2
+2021-22-01,2021-22,2021-11-30,Black River Falls,gunner-ellenburg,Gunner Ellenburg,2,,,2,6,0,3,0,3,1,5,6,3,2,0,4,3,4,0
+2021-22-01,2021-22,2021-11-30,Black River Falls,will-reader,Will Reader,3,,,9,11,3,4,0,1,0,3,3,3,3,1,3,2,21,0
+2021-22-01,2021-22,2021-11-30,Black River Falls,tanner-jones,Tanner Jones,4,,,4,13,0,4,2,2,1,2,3,5,0,0,2,2,10,0
+2021-22-01,2021-22,2021-11-30,Black River Falls,chase-horstman,Chase Horstman,5,,,1,1,0,0,0,0,1,1,2,1,0,0,1,2,2,0
+2021-22-01,2021-22,2021-11-30,Black River Falls,tysen-herken,Tysen Herken,13,,,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+2021-22-01,2021-22,2021-11-30,Black River Falls,dustin-mcdonald,Dustin McDonald,23,,,7,9,3,4,0,0,3,2,5,2,1,0,2,4,17,1
+2021-22-01,2021-22,2021-11-30,Black River Falls,dawson-daines,Dawson Daines,24,,,0,1,0,0,0,0,1,1,2,3,0,0,2,3,0,0
+2021-22-01,2021-22,2021-11-30,Black River Falls,ashton-michek,Ashton Michek,32,,,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+2021-22-01,2021-22,2021-11-30,Black River Falls,samuel-cropp,Samuel Cropp,12,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-02,2021-22,2021-12-02,Luther,mathieu-oesterle,Mathieu Oesterle,1,,,3,3,0,0,0,1,0,3,3,1,0,0,1,1,6,0
+2021-22-02,2021-22,2021-12-02,Luther,gunner-ellenburg,Gunner Ellenburg,2,,,2,5,0,3,0,2,1,6,7,0,0,1,3,4,4,0
+2021-22-02,2021-22,2021-12-02,Luther,will-reader,Will Reader,3,,,3,8,1,4,1,2,0,5,5,1,0,0,1,1,8,0
+2021-22-02,2021-22,2021-12-02,Luther,tanner-jones,Tanner Jones,4,,,6,16,2,8,0,0,1,3,4,3,3,0,6,2,14,0
+2021-22-02,2021-22,2021-12-02,Luther,chase-horstman,Chase Horstman,5,,,0,1,0,0,0,2,0,1,1,0,0,0,0,0,0,0
+2021-22-02,2021-22,2021-12-02,Luther,dustin-mcdonald,Dustin McDonald,23,,,4,14,3,7,1,2,2,2,4,6,0,1,4,2,12,1
+2021-22-02,2021-22,2021-12-02,Luther,dawson-daines,Dawson Daines,24,,,1,1,1,1,0,0,0,2,2,0,1,0,1,3,3,0
+2021-22-02,2021-22,2021-12-02,Luther,ashton-michek,Ashton Michek,32,,,0,3,0,0,0,0,4,6,10,0,0,2,0,1,0,0
+2021-22-02,2021-22,2021-12-02,Luther,gavin-benzing,Gavin Benzing,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-02,2021-22,2021-12-02,Luther,colten-brezany,Colten Brezany,11,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-02,2021-22,2021-12-02,Luther,samuel-cropp,Samuel Cropp,12,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-02,2021-22,2021-12-02,Luther,tysen-herken,Tysen Herken,13,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,mathieu-oesterle,Mathieu Oesterle,1,,,1,5,0,2,1,2,1,5,6,2,1,1,1,0,3,1
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,gunner-ellenburg,Gunner Ellenburg,2,,,4,5,1,1,0,0,1,5,6,3,0,0,3,3,9,0
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,will-reader,Will Reader,3,,,6,9,0,0,0,1,0,1,1,1,1,0,3,4,12,0
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,tanner-jones,Tanner Jones,4,,,9,13,3,5,1,2,2,4,6,2,3,0,3,2,22,0
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,chase-horstman,Chase Horstman,5,,,1,2,0,0,0,0,0,4,4,3,0,0,0,0,2,0
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,colten-brezany,Colten Brezany,11,,,0,0,0,0,0,0,0,4,4,1,0,0,0,0,0,0
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,tysen-herken,Tysen Herken,13,,,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,samuel-cropp,Samuel Cropp,12,,,1,2,1,1,0,0,0,1,1,0,0,0,0,0,3,0
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,gavin-benzing,Gavin Benzing,,,,0,3,0,0,0,0,0,1,1,0,0,0,2,0,0,0
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,dustin-mcdonald,Dustin McDonald,23,,,8,16,0,5,2,3,3,1,4,2,0,0,1,3,18,0
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,dawson-daines,Dawson Daines,24,,,4,5,1,2,0,0,2,0,2,1,1,0,3,2,9,0
+2021-22-03,2021-22,2021-12-13,Gale-Ettrick-Trempealeau,ashton-michek,Ashton Michek,32,,,1,2,0,0,0,0,2,3,5,2,1,0,0,2,2,0
+2021-22-04,2021-22,2021-12-16,Brookwood,mathieu-oesterle,Mathieu Oesterle,1,,,4,8,0,2,0,0,0,0,0,1,2,0,4,0,8,0
+2021-22-04,2021-22,2021-12-16,Brookwood,gunner-ellenburg,Gunner Ellenburg,2,,,7,11,0,2,5,9,2,7,9,1,4,0,1,0,19,0
+2021-22-04,2021-22,2021-12-16,Brookwood,will-reader,Will Reader,3,,,6,7,0,0,1,2,1,5,6,7,1,0,1,0,13,0
+2021-22-04,2021-22,2021-12-16,Brookwood,tanner-jones,Tanner Jones,4,,,2,3,1,1,2,2,1,2,3,2,2,0,2,1,7,0
+2021-22-04,2021-22,2021-12-16,Brookwood,chase-horstman,Chase Horstman,5,,,1,3,0,0,1,2,3,3,6,1,0,0,0,1,3,0
+2021-22-04,2021-22,2021-12-16,Brookwood,colten-brezany,Colten Brezany,11,,,0,1,0,0,0,0,0,3,3,2,0,0,3,0,0,0
+2021-22-04,2021-22,2021-12-16,Brookwood,tysen-herken,Tysen Herken,13,,,0,1,0,0,0,0,1,1,2,0,1,0,1,1,0,0
+2021-22-04,2021-22,2021-12-16,Brookwood,samuel-cropp,Samuel Cropp,12,,,2,7,0,3,0,0,0,0,0,1,0,0,0,0,4,0
+2021-22-04,2021-22,2021-12-16,Brookwood,gavin-benzing,Gavin Benzing,,,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,2,0
+2021-22-04,2021-22,2021-12-16,Brookwood,dustin-mcdonald,Dustin McDonald,23,,,8,13,0,3,1,1,0,2,2,7,7,0,1,2,17,0
+2021-22-04,2021-22,2021-12-16,Brookwood,dawson-daines,Dawson Daines,24,,,2,2,0,0,0,0,1,4,5,3,0,0,0,2,4,0
+2021-22-04,2021-22,2021-12-16,Brookwood,ashton-michek,Ashton Michek,32,,,3,4,0,0,0,0,2,3,5,0,0,0,0,0,6,0
+2021-22-05,2021-22,2021-12-21,Hillsboro,mathieu-oesterle,Mathieu Oesterle,1,,,5,8,1,3,0,0,0,1,1,3,1,0,2,0,11,0
+2021-22-05,2021-22,2021-12-21,Hillsboro,gunner-ellenburg,Gunner Ellenburg,2,,,4,10,0,0,0,0,0,3,3,3,2,2,0,0,8,0
+2021-22-05,2021-22,2021-12-21,Hillsboro,will-reader,Will Reader,3,,,4,6,0,0,0,0,3,3,6,1,1,0,1,2,8,0
+2021-22-05,2021-22,2021-12-21,Hillsboro,tanner-jones,Tanner Jones,4,,,7,11,4,5,1,2,1,5,6,4,3,0,2,2,19,1
+2021-22-05,2021-22,2021-12-21,Hillsboro,chase-horstman,Chase Horstman,5,,,2,5,1,3,2,2,3,3,6,0,1,0,1,2,7,0
+2021-22-05,2021-22,2021-12-21,Hillsboro,colten-brezany,Colten Brezany,11,,,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0
+2021-22-05,2021-22,2021-12-21,Hillsboro,tysen-herken,Tysen Herken,13,,,0,0,0,0,0,0,0,0,0,1,0,0,1,2,0,0
+2021-22-05,2021-22,2021-12-21,Hillsboro,samuel-cropp,Samuel Cropp,12,,,3,4,0,0,0,0,0,1,1,0,2,0,1,0,6,0
+2021-22-05,2021-22,2021-12-21,Hillsboro,gavin-benzing,Gavin Benzing,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-05,2021-22,2021-12-21,Hillsboro,dustin-mcdonald,Dustin McDonald,23,,,7,11,1,4,0,0,1,4,5,5,1,0,2,2,15,0
+2021-22-05,2021-22,2021-12-21,Hillsboro,dawson-daines,Dawson Daines,24,,,2,4,0,1,2,2,1,4,5,2,0,0,3,0,6,0
+2021-22-05,2021-22,2021-12-21,Hillsboro,ashton-michek,Ashton Michek,32,,,1,3,0,0,0,0,1,2,3,3,0,0,0,0,2,0
+2021-22-06,2021-22,2021-12-29,Wausau East,mathieu-oesterle,Mathieu Oesterle,1,,,1,4,0,0,1,2,0,2,2,2,3,0,0,2,3,0
+2021-22-06,2021-22,2021-12-29,Wausau East,gunner-ellenburg,Gunner Ellenburg,2,,,4,8,0,2,2,2,1,2,3,4,0,1,3,3,10,1
+2021-22-06,2021-22,2021-12-29,Wausau East,will-reader,Will Reader,3,,,3,5,0,1,0,0,1,1,2,2,0,0,2,5,6,0
+2021-22-06,2021-22,2021-12-29,Wausau East,tanner-jones,Tanner Jones,4,,,7,18,1,7,5,6,0,5,5,5,1,0,4,2,20,0
+2021-22-06,2021-22,2021-12-29,Wausau East,chase-horstman,Chase Horstman,5,,,0,1,0,1,0,0,2,1,3,0,0,0,0,0,0,0
+2021-22-06,2021-22,2021-12-29,Wausau East,dustin-mcdonald,Dustin McDonald,23,,,10,15,6,9,8,13,4,5,9,1,1,0,1,3,34,0
+2021-22-06,2021-22,2021-12-29,Wausau East,dawson-daines,Dawson Daines,24,,,0,3,0,1,1,2,3,2,5,2,2,0,1,3,1,0
+2021-22-06,2021-22,2021-12-29,Wausau East,ashton-michek,Ashton Michek,32,,,1,3,0,0,0,2,4,4,8,3,2,0,2,3,2,0
+2021-22-07,2021-22,2021-12-30,Stratford,mathieu-oesterle,Mathieu Oesterle,1,,,0,4,0,2,0,0,0,0,0,0,0,0,2,3,0,1
+2021-22-07,2021-22,2021-12-30,Stratford,gunner-ellenburg,Gunner Ellenburg,2,,,1,8,0,3,1,3,1,4,5,1,0,0,0,3,3,1
+2021-22-07,2021-22,2021-12-30,Stratford,will-reader,Will Reader,3,,,3,6,0,1,2,3,0,1,1,1,0,1,0,3,8,1
+2021-22-07,2021-22,2021-12-30,Stratford,tanner-jones,Tanner Jones,4,,,2,9,0,2,4,5,0,5,5,4,3,0,10,3,8,1
+2021-22-07,2021-22,2021-12-30,Stratford,chase-horstman,Chase Horstman,5,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-07,2021-22,2021-12-30,Stratford,colten-brezany,Colten Brezany,11,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-07,2021-22,2021-12-30,Stratford,tysen-herken,Tysen Herken,13,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-07,2021-22,2021-12-30,Stratford,samuel-cropp,Samuel Cropp,12,,,0,0,0,0,2,2,0,0,0,0,0,0,0,0,2,0
+2021-22-07,2021-22,2021-12-30,Stratford,dustin-mcdonald,Dustin McDonald,23,,,8,10,3,5,2,6,2,4,6,1,2,0,1,4,21,0
+2021-22-07,2021-22,2021-12-30,Stratford,dawson-daines,Dawson Daines,24,,,1,1,0,0,1,1,0,0,0,1,2,0,2,5,3,1
+2021-22-07,2021-22,2021-12-30,Stratford,ashton-michek,Ashton Michek,32,,,1,1,0,0,0,0,0,0,0,0,0,0,1,0,2,0
+2021-22-08,2021-22,2022-01-06,New Lisbon,mathieu-oesterle,Mathieu Oesterle,1,,,3,5,0,1,0,0,0,2,2,3,3,0,4,2,6,0
+2021-22-08,2021-22,2022-01-06,New Lisbon,gunner-ellenburg,Gunner Ellenburg,2,,,5,12,0,0,2,3,3,2,5,2,0,1,2,1,12,0
+2021-22-08,2021-22,2022-01-06,New Lisbon,will-reader,Will Reader,3,,,10,15,0,0,1,2,4,6,10,1,0,0,0,0,21,0
+2021-22-08,2021-22,2022-01-06,New Lisbon,tanner-jones,Tanner Jones,4,,,5,11,2,4,0,0,3,5,8,6,5,0,0,0,12,0
+2021-22-08,2021-22,2022-01-06,New Lisbon,chase-horstman,Chase Horstman,5,,,3,4,0,0,0,0,1,4,5,1,1,0,1,0,6,0
+2021-22-08,2021-22,2022-01-06,New Lisbon,colten-brezany,Colten Brezany,11,,,1,5,0,1,0,0,1,1,2,2,1,0,0,0,2,1
+2021-22-08,2021-22,2022-01-06,New Lisbon,tysen-herken,Tysen Herken,13,,,2,3,0,0,0,0,2,0,2,0,1,0,0,0,4,0
+2021-22-08,2021-22,2022-01-06,New Lisbon,samuel-cropp,Samuel Cropp,12,,,4,6,1,1,2,2,0,0,0,1,1,0,0,0,11,0
+2021-22-08,2021-22,2022-01-06,New Lisbon,dustin-mcdonald,Dustin McDonald,23,,,9,12,1,2,1,1,1,5,6,6,6,1,2,2,20,0
+2021-22-08,2021-22,2022-01-06,New Lisbon,dawson-daines,Dawson Daines,24,,,0,4,0,1,0,0,1,3,4,1,3,0,0,1,0,1
+2021-22-08,2021-22,2022-01-06,New Lisbon,ashton-michek,Ashton Michek,32,,,1,1,0,0,0,0,0,2,2,2,0,1,1,4,2,0
+2021-22-09,2021-22,2022-01-08,Blair-Taylor,mathieu-oesterle,Mathieu Oesterle,1,,,4,8,1,3,0,0,0,2,2,4,1,0,0,0,9,1
+2021-22-09,2021-22,2022-01-08,Blair-Taylor,gunner-ellenburg,Gunner Ellenburg,2,,,1,6,0,3,2,2,2,6,8,2,0,0,1,2,4,1
+2021-22-09,2021-22,2022-01-08,Blair-Taylor,will-reader,Will Reader,3,,,5,10,0,0,3,6,1,6,7,2,1,1,3,1,13,0
+2021-22-09,2021-22,2022-01-08,Blair-Taylor,tanner-jones,Tanner Jones,4,,,3,10,0,5,2,2,1,5,6,6,6,0,3,1,8,0
+2021-22-09,2021-22,2022-01-08,Blair-Taylor,chase-horstman,Chase Horstman,5,,,2,5,0,0,0,0,2,1,3,0,0,1,1,0,4,0
+2021-22-09,2021-22,2022-01-08,Blair-Taylor,colten-brezany,Colten Brezany,11,,,0,1,0,0,1,2,0,0,0,1,0,0,1,0,1,0
+2021-22-09,2021-22,2022-01-08,Blair-Taylor,samuel-cropp,Samuel Cropp,12,,,1,4,0,2,0,0,0,3,3,0,0,0,1,2,2,0
+2021-22-09,2021-22,2022-01-08,Blair-Taylor,dustin-mcdonald,Dustin McDonald,23,,,6,12,3,6,3,5,3,2,5,1,2,0,1,4,18,0
+2021-22-09,2021-22,2022-01-08,Blair-Taylor,dawson-daines,Dawson Daines,24,,,2,5,0,2,0,0,2,4,6,0,2,0,0,2,4,0
+2021-22-09,2021-22,2022-01-08,Blair-Taylor,ashton-michek,Ashton Michek,32,,,3,5,0,0,0,3,2,3,5,1,1,3,2,1,6,0
+2021-22-10,2021-22,2022-01-11,Wonewoc-Center,mathieu-oesterle,Mathieu Oesterle,1,,,1,3,0,0,0,0,1,2,3,0,1,0,0,0,2,1
+2021-22-10,2021-22,2022-01-11,Wonewoc-Center,gunner-ellenburg,Gunner Ellenburg,2,,,7,9,0,1,2,2,0,2,2,2,3,0,0,2,16,0
+2021-22-10,2021-22,2022-01-11,Wonewoc-Center,will-reader,Will Reader,3,,,10,12,0,0,1,2,3,2,5,4,4,1,2,1,21,0
+2021-22-10,2021-22,2022-01-11,Wonewoc-Center,tanner-jones,Tanner Jones,4,,,3,7,0,2,3,3,0,3,3,3,3,0,2,1,9,0
+2021-22-10,2021-22,2022-01-11,Wonewoc-Center,chase-horstman,Chase Horstman,5,,,1,4,0,1,0,0,1,1,2,1,1,0,1,1,2,0
+2021-22-10,2021-22,2022-01-11,Wonewoc-Center,colten-brezany,Colten Brezany,11,,,0,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0
+2021-22-10,2021-22,2022-01-11,Wonewoc-Center,tysen-herken,Tysen Herken,13,,,0,1,0,0,0,0,2,0,2,1,2,0,2,0,0,0
+2021-22-10,2021-22,2022-01-11,Wonewoc-Center,samuel-cropp,Samuel Cropp,12,,,1,2,0,0,2,2,0,1,1,0,1,0,1,2,4,0
+2021-22-10,2021-22,2022-01-11,Wonewoc-Center,dustin-mcdonald,Dustin McDonald,23,,,7,10,0,2,0,0,0,3,3,3,5,0,1,4,14,0
+2021-22-10,2021-22,2022-01-11,Wonewoc-Center,dawson-daines,Dawson Daines,24,,,2,5,0,0,0,2,2,3,5,3,1,0,2,0,4,0
+2021-22-10,2021-22,2022-01-11,Wonewoc-Center,ashton-michek,Ashton Michek,32,,,4,5,1,1,0,0,0,2,2,2,0,0,1,0,9,0
+2021-22-11,2021-22,2022-01-14,Royall,mathieu-oesterle,Mathieu Oesterle,1,,,1,4,0,0,1,2,0,2,2,4,0,0,1,0,3,0
+2021-22-11,2021-22,2022-01-14,Royall,gunner-ellenburg,Gunner Ellenburg,2,,,3,10,0,2,3,5,2,2,4,4,1,1,0,1,9,0
+2021-22-11,2021-22,2022-01-14,Royall,will-reader,Will Reader,3,,,2,8,0,0,1,6,3,5,8,1,2,2,3,2,5,1
+2021-22-11,2021-22,2022-01-14,Royall,tanner-jones,Tanner Jones,4,,,5,13,2,6,0,0,2,7,9,3,1,0,1,4,12,0
+2021-22-11,2021-22,2022-01-14,Royall,dustin-mcdonald,Dustin McDonald,23,,,5,15,4,8,2,2,1,3,4,0,0,0,5,4,16,0
+2021-22-11,2021-22,2022-01-14,Royall,dawson-daines,Dawson Daines,24,,,2,3,0,0,0,0,2,1,3,2,0,0,0,2,4,0
+2021-22-11,2021-22,2022-01-14,Royall,ashton-michek,Ashton Michek,32,,,1,1,0,0,0,0,0,4,4,0,0,0,0,3,2,0
+2021-22-12,2021-22,2022-01-15,Aquinas,mathieu-oesterle,Mathieu Oesterle,1,,,1,4,0,1,0,0,0,1,1,3,0,0,0,0,2,0
+2021-22-12,2021-22,2022-01-15,Aquinas,gunner-ellenburg,Gunner Ellenburg,2,,,2,4,1,1,0,0,2,6,8,1,0,1,4,5,5,1
+2021-22-12,2021-22,2022-01-15,Aquinas,will-reader,Will Reader,3,,,6,10,0,1,2,3,1,1,2,1,0,1,4,2,14,1
+2021-22-12,2021-22,2022-01-15,Aquinas,tanner-jones,Tanner Jones,4,,,3,10,2,4,2,2,1,6,7,3,2,0,3,5,10,0
+2021-22-12,2021-22,2022-01-15,Aquinas,dustin-mcdonald,Dustin McDonald,23,,,8,16,2,5,4,4,2,0,2,2,0,0,8,2,22,0
+2021-22-12,2021-22,2022-01-15,Aquinas,dawson-daines,Dawson Daines,24,,,0,1,0,1,0,1,0,3,3,2,0,0,4,1,0,1
+2021-22-12,2021-22,2022-01-15,Aquinas,ashton-michek,Ashton Michek,32,,,1,1,0,0,0,0,0,5,5,1,0,3,0,3,2,0
+2021-22-12,2021-22,2022-01-15,Aquinas,chase-horstman,Chase Horstman,5,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 2021-22-13,2021-22,2022-01-17,Necedah,mathieu-oesterle,Mathieu Oesterle,1,,,1,3,0,2,0,0,,,3,2,0,1,,,2,
 2021-22-13,2021-22,2022-01-17,Necedah,gunner-ellenburg,Gunner Ellenburg,2,,,2,7,0,3,3,5,,,5,2,2,1,,,7,
 2021-22-13,2021-22,2022-01-17,Necedah,will-reader,Will Reader,3,,,7,9,2,2,1,3,,,1,1,4,0,,,17,
@@ -3461,17 +3462,17 @@ game_id,season,date,opponent,player_id,name,number,class,min,fgm,fga,tpm,tpa,ftm
 2021-22-14,2021-22,2022-01-20,Cashton,dustin-mcdonald,Dustin McDonald,23,,,9,20,4,10,4,5,,,5,0,0,0,,,26,
 2021-22-14,2021-22,2022-01-20,Cashton,dawson-daines,Dawson Daines,24,,,0,1,0,0,0,1,,,3,0,1,0,,,0,
 2021-22-14,2021-22,2022-01-20,Cashton,ashton-michek,Ashton Michek,32,,,2,3,0,0,0,1,,,5,1,1,0,,,4,
-2021-22-15,2021-22,2022-01-25,Necedah,mathieu-oesterle,Mathieu Oesterle,1,,,1,2,0,0,0,0,,,3,2,1,0,,,2,
-2021-22-15,2021-22,2022-01-25,Necedah,gunner-ellenburg,Gunner Ellenburg,2,,,4,9,0,0,2,2,,,9,4,5,0,,,10,
-2021-22-15,2021-22,2022-01-25,Necedah,will-reader,Will Reader,3,,,4,9,0,0,2,2,,,4,3,0,0,,,10,
-2021-22-15,2021-22,2022-01-25,Necedah,tanner-jones,Tanner Jones,4,,,1,10,0,5,0,0,,,2,5,1,0,,,2,
-2021-22-15,2021-22,2022-01-25,Necedah,chase-horstman,Chase Horstman,5,,,1,1,0,0,1,2,,,4,0,0,0,,,3,
-2021-22-15,2021-22,2022-01-25,Necedah,colten-brezany,Colten Brezany,11,,,0,0,0,0,0,0,,,0,1,0,0,,,0,
-2021-22-15,2021-22,2022-01-25,Necedah,samuel-cropp,Samuel Cropp,12,,,0,3,0,1,0,0,,,0,0,0,0,,,0,
-2021-22-15,2021-22,2022-01-25,Necedah,tysen-herken,Tysen Herken,13,,,0,1,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-15,2021-22,2022-01-25,Necedah,dustin-mcdonald,Dustin McDonald,23,,,10,17,5,9,3,6,,,5,1,2,0,,,28,
-2021-22-15,2021-22,2022-01-25,Necedah,dawson-daines,Dawson Daines,24,,,0,3,0,1,0,2,,,4,1,3,0,,,0,
-2021-22-15,2021-22,2022-01-25,Necedah,ashton-michek,Ashton Michek,32,,,2,3,0,0,0,1,,,2,1,2,0,,,4,
+2021-22-15,2021-22,2022-01-25,Necedah,mathieu-oesterle,Mathieu Oesterle,1,,,1,2,0,0,0,0,1,2,3,2,1,0,1,0,2,0
+2021-22-15,2021-22,2022-01-25,Necedah,gunner-ellenburg,Gunner Ellenburg,2,,,4,9,0,0,2,2,4,5,9,4,5,0,1,0,10,0
+2021-22-15,2021-22,2022-01-25,Necedah,will-reader,Will Reader,3,,,4,9,0,0,2,2,4,0,4,3,0,0,2,2,10,0
+2021-22-15,2021-22,2022-01-25,Necedah,tanner-jones,Tanner Jones,4,,,1,10,0,5,0,0,0,2,2,5,1,0,2,1,2,0
+2021-22-15,2021-22,2022-01-25,Necedah,chase-horstman,Chase Horstman,5,,,1,1,0,0,1,2,2,2,4,0,0,0,1,2,3,0
+2021-22-15,2021-22,2022-01-25,Necedah,colten-brezany,Colten Brezany,11,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+2021-22-15,2021-22,2022-01-25,Necedah,tysen-herken,Tysen Herken,13,,,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+2021-22-15,2021-22,2022-01-25,Necedah,samuel-cropp,Samuel Cropp,12,,,0,3,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+2021-22-15,2021-22,2022-01-25,Necedah,dustin-mcdonald,Dustin McDonald,23,,,10,17,5,9,3,6,3,2,5,1,2,0,1,1,28,0
+2021-22-15,2021-22,2022-01-25,Necedah,dawson-daines,Dawson Daines,24,,,0,3,0,1,0,2,2,2,4,1,3,0,3,3,0,0
+2021-22-15,2021-22,2022-01-25,Necedah,ashton-michek,Ashton Michek,32,,,2,3,0,0,0,1,1,1,2,1,2,0,0,1,4,0
 2021-22-16,2021-22,2022-01-28,Brookwood,mathieu-oesterle,Mathieu Oesterle,1,,,1,3,0,0,2,2,,,2,3,0,0,,,4,
 2021-22-16,2021-22,2022-01-28,Brookwood,gunner-ellenburg,Gunner Ellenburg,2,,,6,10,0,0,4,6,,,8,1,2,1,,,16,
 2021-22-16,2021-22,2022-01-28,Brookwood,will-reader,Will Reader,3,,,4,8,1,1,1,1,,,4,1,2,0,,,10,
@@ -3483,35 +3484,35 @@ game_id,season,date,opponent,player_id,name,number,class,min,fgm,fga,tpm,tpa,ftm
 2021-22-16,2021-22,2022-01-28,Brookwood,dustin-mcdonald,Dustin McDonald,23,,,6,9,2,4,0,0,,,2,4,2,0,,,14,
 2021-22-16,2021-22,2022-01-28,Brookwood,dawson-daines,Dawson Daines,24,,,1,5,0,0,2,2,,,2,2,1,0,,,4,
 2021-22-16,2021-22,2022-01-28,Brookwood,ashton-michek,Ashton Michek,32,,,8,12,0,0,0,1,,,4,0,0,0,,,16,
-2021-22-17,2021-22,2022-01-29,West Salem,mathieu-oesterle,Mathieu Oesterle,1,,,2,5,1,2,0,1,,,3,2,1,0,,,5,
-2021-22-17,2021-22,2022-01-29,West Salem,gunner-ellenburg,Gunner Ellenburg,2,,,3,11,3,5,1,5,,,6,0,0,2,,,10,
-2021-22-17,2021-22,2022-01-29,West Salem,tanner-jones,Tanner Jones,4,,,4,11,1,5,2,4,,,5,2,2,0,,,11,
-2021-22-17,2021-22,2022-01-29,West Salem,chase-horstman,Chase Horstman,5,,,0,3,0,1,2,6,,,8,1,1,0,,,2,
-2021-22-17,2021-22,2022-01-29,West Salem,colten-brezany,Colten Brezany,11,,,0,0,0,0,0,0,,,0,0,1,0,,,0,
-2021-22-17,2021-22,2022-01-29,West Salem,samuel-cropp,Samuel Cropp,12,,,3,7,1,3,0,0,,,0,0,0,0,,,7,
-2021-22-17,2021-22,2022-01-29,West Salem,tysen-herken,Tysen Herken,13,,,0,0,0,0,0,0,,,1,0,0,0,,,0,
-2021-22-17,2021-22,2022-01-29,West Salem,dustin-mcdonald,Dustin McDonald,23,,,1,4,0,1,2,2,,,2,2,0,0,,,4,
-2021-22-17,2021-22,2022-01-29,West Salem,dawson-daines,Dawson Daines,24,,,1,6,1,2,1,3,,,6,2,2,1,,,4,
-2021-22-17,2021-22,2022-01-29,West Salem,ashton-michek,Ashton Michek,32,,,1,3,0,0,0,0,,,3,2,1,1,,,2,
-2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,mathieu-oesterle,Mathieu Oesterle,1,,,0,3,0,1,0,0,,,1,2,0,0,,,0,
-2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,gunner-ellenburg,Gunner Ellenburg,2,,,4,8,0,2,2,5,,,5,1,1,1,,,10,
-2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,will-reader,Will Reader,3,,,4,9,0,1,0,0,,,4,2,1,0,,,8,
-2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,tanner-jones,Tanner Jones,4,,,8,11,0,2,3,4,,,6,3,3,0,,,19,
-2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,chase-horstman,Chase Horstman,5,,,0,0,0,0,0,0,,,1,0,0,0,,,0,
-2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,samuel-cropp,Samuel Cropp,12,,,0,1,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,dustin-mcdonald,Dustin McDonald,23,,,2,9,1,4,6,8,,,5,0,1,0,,,11,
-2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,dawson-daines,Dawson Daines,24,,,2,3,0,1,0,0,,,3,1,1,0,,,4,
-2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,ashton-michek,Ashton Michek,32,,,1,4,0,0,1,2,,,2,0,0,1,,,3,
-2021-22-19,2021-22,2022-02-03,Hillsboro,mathieu-oesterle,Mathieu Oesterle,1,,,2,4,1,1,0,0,,,4,3,1,0,,,5,
-2021-22-19,2021-22,2022-02-03,Hillsboro,gunner-ellenburg,Gunner Ellenburg,2,,,7,12,0,1,1,3,,,8,2,1,0,,,15,
-2021-22-19,2021-22,2022-02-03,Hillsboro,will-reader,Will Reader,3,,,6,9,0,0,2,3,,,6,2,0,0,,,13,
-2021-22-19,2021-22,2022-02-03,Hillsboro,tanner-jones,Tanner Jones,4,,,5,14,3,4,0,0,,,7,9,1,0,,,13,
-2021-22-19,2021-22,2022-02-03,Hillsboro,chase-horstman,Chase Horstman,5,,,4,4,1,1,0,1,,,3,3,0,0,,,9,
-2021-22-19,2021-22,2022-02-03,Hillsboro,colten-brezany,Colten Brezany,11,,,0,2,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-19,2021-22,2022-02-03,Hillsboro,samuel-cropp,Samuel Cropp,12,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-19,2021-22,2022-02-03,Hillsboro,dustin-mcdonald,Dustin McDonald,23,,,6,13,3,9,0,0,,,0,3,1,0,,,15,
-2021-22-19,2021-22,2022-02-03,Hillsboro,dawson-daines,Dawson Daines,24,,,2,3,0,0,0,0,,,1,2,2,0,,,4,
-2021-22-19,2021-22,2022-02-03,Hillsboro,ashton-michek,Ashton Michek,32,,,1,3,0,1,0,0,,,6,3,0,0,,,2,
+2021-22-17,2021-22,2022-01-29,West Salem,mathieu-oesterle,Mathieu Oesterle,1,,,2,5,1,2,0,1,0,3,3,2,1,0,1,2,5,0
+2021-22-17,2021-22,2022-01-29,West Salem,gunner-ellenburg,Gunner Ellenburg,2,,,3,11,3,5,1,5,4,2,6,0,0,2,1,3,10,0
+2021-22-17,2021-22,2022-01-29,West Salem,tanner-jones,Tanner Jones,4,,,4,11,1,5,2,4,3,2,5,2,2,0,5,5,11,0
+2021-22-17,2021-22,2022-01-29,West Salem,chase-horstman,Chase Horstman,5,,,0,3,0,1,2,6,4,4,8,1,1,0,4,1,2,1
+2021-22-17,2021-22,2022-01-29,West Salem,tysen-herken,Tysen Herken,13,,,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+2021-22-17,2021-22,2022-01-29,West Salem,samuel-cropp,Samuel Cropp,12,,,3,7,1,3,0,0,0,0,0,0,1,0,4,0,7,0
+2021-22-17,2021-22,2022-01-29,West Salem,dustin-mcdonald,Dustin McDonald,23,,,1,4,0,1,2,2,0,2,2,2,0,0,6,5,4,0
+2021-22-17,2021-22,2022-01-29,West Salem,dawson-daines,Dawson Daines,24,,,1,6,1,2,1,3,1,5,6,2,2,1,4,1,4,0
+2021-22-17,2021-22,2022-01-29,West Salem,ashton-michek,Ashton Michek,32,,,1,3,0,0,0,0,2,1,3,2,1,1,3,0,2,0
+2021-22-17,2021-22,2022-01-29,West Salem,colten-brezany,Colten Brezany,11,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,mathieu-oesterle,Mathieu Oesterle,1,,,0,3,0,1,0,0,0,1,1,2,0,0,2,0,0,1
+2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,gunner-ellenburg,Gunner Ellenburg,2,,,4,8,0,2,2,5,2,3,5,1,1,1,1,1,10,0
+2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,will-reader,Will Reader,3,,,4,9,0,1,0,0,3,1,4,2,1,0,4,4,8,0
+2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,tanner-jones,Tanner Jones,4,,,8,11,0,2,3,4,1,5,6,3,3,0,4,4,19,0
+2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,chase-horstman,Chase Horstman,5,,,0,0,0,0,0,0,0,1,1,0,0,0,2,0,0,0
+2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,samuel-cropp,Samuel Cropp,12,,,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,dustin-mcdonald,Dustin McDonald,23,,,2,9,1,4,6,8,2,3,5,0,1,0,2,2,11,0
+2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,dawson-daines,Dawson Daines,24,,,2,3,0,1,0,0,1,2,3,1,1,0,0,3,4,0
+2021-22-18,2021-22,2022-01-31,Melrose-Mindoro,ashton-michek,Ashton Michek,32,,,1,4,0,0,1,2,1,1,2,0,0,1,1,0,3,0
+2021-22-19,2021-22,2022-02-03,Hillsboro,mathieu-oesterle,Mathieu Oesterle,1,,,2,4,1,1,0,0,2,2,4,3,1,0,0,1,5,1
+2021-22-19,2021-22,2022-02-03,Hillsboro,gunner-ellenburg,Gunner Ellenburg,2,,,7,12,0,1,1,3,0,8,8,2,1,0,1,5,15,0
+2021-22-19,2021-22,2022-02-03,Hillsboro,will-reader,Will Reader,3,,,6,9,0,0,2,3,2,4,6,2,0,0,1,1,14,0
+2021-22-19,2021-22,2022-02-03,Hillsboro,tanner-jones,Tanner Jones,4,,,5,14,3,4,0,0,4,3,7,9,1,0,0,1,13,0
+2021-22-19,2021-22,2022-02-03,Hillsboro,chase-horstman,Chase Horstman,5,,,4,4,1,1,0,1,1,2,3,3,0,0,0,0,9,0
+2021-22-19,2021-22,2022-02-03,Hillsboro,colten-brezany,Colten Brezany,11,,,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-19,2021-22,2022-02-03,Hillsboro,samuel-cropp,Samuel Cropp,12,,,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+2021-22-19,2021-22,2022-02-03,Hillsboro,dustin-mcdonald,Dustin McDonald,23,,,6,13,3,9,0,0,0,0,0,3,1,0,3,2,15,1
+2021-22-19,2021-22,2022-02-03,Hillsboro,dawson-daines,Dawson Daines,24,,,2,3,0,0,0,0,0,1,1,2,2,0,0,0,4,0
+2021-22-19,2021-22,2022-02-03,Hillsboro,ashton-michek,Ashton Michek,32,,,1,3,0,1,0,0,1,5,6,3,0,0,0,2,2,0
 2021-22-20,2021-22,2022-02-08,New Lisbon,mathieu-oesterle,Mathieu Oesterle,1,,,1,3,1,1,0,0,,,2,1,2,1,,,3,
 2021-22-20,2021-22,2022-02-08,New Lisbon,gunner-ellenburg,Gunner Ellenburg,2,,,3,6,0,1,4,5,,,3,0,0,1,,,10,
 2021-22-20,2021-22,2022-02-08,New Lisbon,will-reader,Will Reader,3,,,4,7,0,0,1,2,,,4,4,0,0,,,9,
@@ -3523,58 +3524,58 @@ game_id,season,date,opponent,player_id,name,number,class,min,fgm,fga,tpm,tpa,ftm
 2021-22-20,2021-22,2022-02-08,New Lisbon,dustin-mcdonald,Dustin McDonald,23,,,11,16,3,6,5,5,,,7,2,1,0,,,30,
 2021-22-20,2021-22,2022-02-08,New Lisbon,dawson-daines,Dawson Daines,24,,,0,1,0,0,0,0,,,4,3,1,0,,,0,
 2021-22-20,2021-22,2022-02-08,New Lisbon,ashton-michek,Ashton Michek,32,,,6,10,0,0,0,0,,,2,1,2,2,,,12,
-2021-22-22,2021-22,2022-02-17,Royall,mathieu-oesterle,Mathieu Oesterle,1,,,1,2,1,2,0,0,,,4,1,1,0,,,3,
-2021-22-22,2021-22,2022-02-17,Royall,gunner-ellenburg,Gunner Ellenburg,2,,,4,8,1,2,1,2,,,8,0,2,0,,,10,
-2021-22-22,2021-22,2022-02-17,Royall,will-reader,Will Reader,3,,,5,10,1,3,5,7,,,8,0,2,0,,,14,
-2021-22-22,2021-22,2022-02-17,Royall,tanner-jones,Tanner Jones,4,,,2,14,0,2,5,8,,,6,2,2,0,,,9,
-2021-22-22,2021-22,2022-02-17,Royall,chase-horstman,Chase Horstman,5,,,0,0,0,0,0,2,,,3,0,0,0,,,0,
-2021-22-22,2021-22,2022-02-17,Royall,dustin-mcdonald,Dustin McDonald,23,,,1,11,1,7,2,2,,,0,0,1,0,,,7,
-2021-22-22,2021-22,2022-02-17,Royall,dawson-daines,Dawson Daines,24,,,0,2,0,0,0,0,,,2,0,1,0,,,0,
-2021-22-22,2021-22,2022-02-17,Royall,ashton-michek,Ashton Michek,32,,,1,2,0,0,0,0,,,0,0,0,0,,,2,
-2021-22-23,2021-22,2022-02-18,Wonewoc-Center,mathieu-oesterle,Mathieu Oesterle,1,,,1,3,0,1,0,0,,,2,2,0,0,,,2,
-2021-22-23,2021-22,2022-02-18,Wonewoc-Center,gunner-ellenburg,Gunner Ellenburg,2,,,6,11,0,2,3,3,,,9,2,1,1,,,15,
-2021-22-23,2021-22,2022-02-18,Wonewoc-Center,will-reader,Will Reader,3,,,8,12,0,0,1,2,,,6,1,4,0,,,17,
-2021-22-23,2021-22,2022-02-18,Wonewoc-Center,tanner-jones,Tanner Jones,4,,,6,10,3,5,1,1,,,5,2,2,0,,,16,
-2021-22-23,2021-22,2022-02-18,Wonewoc-Center,chase-horstman,Chase Horstman,5,,,1,2,0,0,0,0,,,4,1,0,0,,,2,
-2021-22-23,2021-22,2022-02-18,Wonewoc-Center,colten-brezany,Colten Brezany,11,,,1,4,0,2,4,4,,,0,1,3,0,,,6,
-2021-22-23,2021-22,2022-02-18,Wonewoc-Center,samuel-cropp,Samuel Cropp,12,,,2,3,1,2,0,0,,,0,0,0,0,,,5,
-2021-22-23,2021-22,2022-02-18,Wonewoc-Center,dustin-mcdonald,Dustin McDonald,23,,,6,11,2,5,4,4,,,3,5,1,1,,,18,
-2021-22-23,2021-22,2022-02-18,Wonewoc-Center,dawson-daines,Dawson Daines,24,,,1,1,1,1,0,0,,,2,5,1,0,,,3,
-2021-22-23,2021-22,2022-02-18,Wonewoc-Center,ashton-michek,Ashton Michek,32,,,1,4,0,2,0,0,,,3,1,1,1,,,2,
-2021-22-24,2021-22,2022-02-21,Cashton,mathieu-oesterle,Mathieu Oesterle,1,,,1,2,0,0,4,4,,,3,0,0,0,,,6,
-2021-22-24,2021-22,2022-02-21,Cashton,gunner-ellenburg,Gunner Ellenburg,2,,,4,10,0,1,2,3,,,7,0,3,2,,,10,
-2021-22-24,2021-22,2022-02-21,Cashton,will-reader,Will Reader,3,,,2,4,0,1,0,0,,,3,2,1,0,,,4,
-2021-22-24,2021-22,2022-02-21,Cashton,tanner-jones,Tanner Jones,4,,,5,11,1,3,3,4,,,3,5,4,0,,,14,
-2021-22-24,2021-22,2022-02-21,Cashton,chase-horstman,Chase Horstman,5,,,2,3,0,0,2,2,,,3,1,1,0,,,6,
-2021-22-24,2021-22,2022-02-21,Cashton,dustin-mcdonald,Dustin McDonald,23,,,5,11,2,2,1,2,,,2,2,3,0,,,13,
-2021-22-24,2021-22,2022-02-21,Cashton,dawson-daines,Dawson Daines,24,,,0,1,0,1,0,1,,,1,1,2,1,,,0,
-2021-22-24,2021-22,2022-02-21,Cashton,ashton-michek,Ashton Michek,32,,,3,3,0,0,0,0,,,5,0,0,0,,,6,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,mathieu-oesterle,Mathieu Oesterle,1,,,3,4,0,1,0,0,,,0,3,1,0,,,6,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,gunner-ellenburg,Gunner Ellenburg,2,,,4,8,1,3,3,5,,,6,2,1,2,,,12,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,will-reader,Will Reader,3,,,4,7,0,1,2,2,,,6,2,2,0,,,10,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,tanner-jones,Tanner Jones,4,,,3,9,1,5,1,2,,,5,2,5,1,,,8,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,chase-horstman,Chase Horstman,5,,,1,2,0,0,2,5,,,3,0,0,0,,,4,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,ben-lockman,Ben Lockman,10,,,0,0,0,0,0,0,,,0,1,0,0,,,0,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,samuel-cropp,Samuel Cropp,12,,,2,3,1,2,0,0,,,3,0,1,0,,,5,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,tysen-herken,Tysen Herken,13,,,3,3,1,1,0,0,,,1,0,0,0,,,7,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,nolan-michek,Nolan Michek,20,,,1,3,1,2,0,1,,,1,1,0,0,,,3,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,dustin-mcdonald,Dustin McDonald,23,,,6,10,0,3,2,2,,,8,5,2,0,,,14,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,dawson-daines,Dawson Daines,24,,,1,2,0,0,0,0,,,2,2,1,0,,,2,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,ashton-michek,Ashton Michek,32,,,2,4,0,0,0,0,,,1,2,1,1,,,4,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,lucas-horman,Lucas Horman,33,,,0,2,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-25,2021-22,2022-03-01,Wonewoc-Center,willis-pollock,Willis Pollock,35,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-26,2021-22,2022-03-04,Loyal,mathieu-oesterle,Mathieu Oesterle,1,,,2,4,0,1,0,0,,,1,0,2,0,,,4,
-2021-22-26,2021-22,2022-03-04,Loyal,gunner-ellenburg,Gunner Ellenburg,2,,,2,4,0,1,0,0,,,5,2,2,0,,,4,
-2021-22-26,2021-22,2022-03-04,Loyal,will-reader,Will Reader,3,,,7,11,0,1,3,4,,,2,2,2,2,,,17,
-2021-22-26,2021-22,2022-03-04,Loyal,tanner-jones,Tanner Jones,4,,,3,9,1,3,2,2,,,3,5,3,0,,,9,
-2021-22-26,2021-22,2022-03-04,Loyal,chase-horstman,Chase Horstman,5,,,0,0,0,0,2,4,,,2,0,2,0,,,2,
-2021-22-26,2021-22,2022-03-04,Loyal,ben-lockman,Ben Lockman,10,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-26,2021-22,2022-03-04,Loyal,samuel-cropp,Samuel Cropp,12,,,1,1,0,0,0,0,,,0,0,0,0,,,2,
-2021-22-26,2021-22,2022-03-04,Loyal,tysen-herken,Tysen Herken,13,,,0,1,0,0,1,2,,,0,0,0,0,,,1,
-2021-22-26,2021-22,2022-03-04,Loyal,nolan-michek,Nolan Michek,20,,,0,0,0,0,0,0,,,0,0,0,0,,,0,
-2021-22-26,2021-22,2022-03-04,Loyal,dustin-mcdonald,Dustin McDonald,23,,,9,12,2,2,2,4,,,3,1,2,0,,,22,
-2021-22-26,2021-22,2022-03-04,Loyal,dawson-daines,Dawson Daines,24,,,1,3,0,1,3,3,,,3,1,0,0,,,5,
-2021-22-26,2021-22,2022-03-04,Loyal,ashton-michek,Ashton Michek,32,,,2,4,0,0,0,2,,,9,0,0,0,,,4,
+2021-22-22,2021-22,2022-02-17,Royall,mathieu-oesterle,Mathieu Oesterle,1,,,1,2,1,2,0,0,0,4,4,1,1,0,0,1,3,0
+2021-22-22,2021-22,2022-02-17,Royall,gunner-ellenburg,Gunner Ellenburg,2,,,4,8,1,2,1,2,1,7,8,0,2,0,1,1,10,0
+2021-22-22,2021-22,2022-02-17,Royall,will-reader,Will Reader,3,,,4,9,1,3,5,7,5,3,8,0,2,0,1,2,14,0
+2021-22-22,2021-22,2022-02-17,Royall,tanner-jones,Tanner Jones,4,,,2,14,0,2,5,8,1,5,6,2,2,0,5,5,9,0
+2021-22-22,2021-22,2022-02-17,Royall,chase-horstman,Chase Horstman,5,,,0,0,0,0,0,2,2,1,3,0,0,0,0,0,0,0
+2021-22-22,2021-22,2022-02-17,Royall,dustin-mcdonald,Dustin McDonald,23,,,2,11,1,7,2,2,0,0,0,0,1,0,2,3,7,0
+2021-22-22,2021-22,2022-02-17,Royall,dawson-daines,Dawson Daines,24,,,0,2,0,0,0,0,2,0,2,0,1,0,1,1,0,0
+2021-22-22,2021-22,2022-02-17,Royall,ashton-michek,Ashton Michek,32,,,1,2,0,0,0,0,0,0,0,0,0,0,0,1,2,0
+2021-22-23,2021-22,2022-02-18,Wonewoc-Center,mathieu-oesterle,Mathieu Oesterle,1,,,1,3,0,1,0,0,2,0,2,2,0,0,2,0,2,0
+2021-22-23,2021-22,2022-02-18,Wonewoc-Center,gunner-ellenburg,Gunner Ellenburg,2,,,6,11,0,2,3,3,3,6,9,2,1,1,2,1,15,0
+2021-22-23,2021-22,2022-02-18,Wonewoc-Center,will-reader,Will Reader,3,,,8,12,0,0,1,2,3,3,6,1,4,0,3,2,17,0
+2021-22-23,2021-22,2022-02-18,Wonewoc-Center,tanner-jones,Tanner Jones,4,,,6,10,3,5,1,1,3,2,5,2,2,0,2,0,16,0
+2021-22-23,2021-22,2022-02-18,Wonewoc-Center,chase-horstman,Chase Horstman,5,,,1,2,0,0,0,0,3,1,4,1,0,0,0,1,2,0
+2021-22-23,2021-22,2022-02-18,Wonewoc-Center,colten-brezany,Colten Brezany,11,,,1,4,0,2,4,4,0,0,0,1,3,0,2,2,6,0
+2021-22-23,2021-22,2022-02-18,Wonewoc-Center,samuel-cropp,Samuel Cropp,12,,,2,3,1,2,0,0,0,0,0,0,0,0,2,1,5,0
+2021-22-23,2021-22,2022-02-18,Wonewoc-Center,dustin-mcdonald,Dustin McDonald,23,,,6,11,2,5,4,4,2,1,3,5,1,1,0,0,18,0
+2021-22-23,2021-22,2022-02-18,Wonewoc-Center,dawson-daines,Dawson Daines,24,,,1,1,1,1,0,0,0,2,2,5,1,0,1,1,3,0
+2021-22-23,2021-22,2022-02-18,Wonewoc-Center,ashton-michek,Ashton Michek,32,,,1,4,0,2,0,0,1,2,3,1,1,1,1,3,2,0
+2021-22-24,2021-22,2022-02-21,Cashton,mathieu-oesterle,Mathieu Oesterle,1,,,1,2,0,0,4,4,0,3,3,0,0,0,1,1,6,0
+2021-22-24,2021-22,2022-02-21,Cashton,gunner-ellenburg,Gunner Ellenburg,2,,,4,10,0,1,2,3,1,6,7,0,3,1,1,3,10,0
+2021-22-24,2021-22,2022-02-21,Cashton,will-reader,Will Reader,3,,,2,4,0,1,0,0,1,2,3,2,1,0,2,3,4,0
+2021-22-24,2021-22,2022-02-21,Cashton,tanner-jones,Tanner Jones,4,,,5,11,1,3,3,4,0,3,3,5,4,0,5,2,14,0
+2021-22-24,2021-22,2022-02-21,Cashton,chase-horstman,Chase Horstman,5,,,2,3,0,0,2,2,0,3,3,1,1,0,1,1,6,0
+2021-22-24,2021-22,2022-02-21,Cashton,dustin-mcdonald,Dustin McDonald,23,,,5,11,2,5,1,2,1,1,2,2,3,0,5,3,13,0
+2021-22-24,2021-22,2022-02-21,Cashton,dawson-daines,Dawson Daines,24,,,0,1,0,1,0,1,0,1,1,1,2,1,3,1,0,0
+2021-22-24,2021-22,2022-02-21,Cashton,ashton-michek,Ashton Michek,32,,,3,3,0,0,0,0,2,3,5,0,0,0,0,0,6,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,mathieu-oesterle,Mathieu Oesterle,1,,,3,4,0,1,0,0,0,0,0,3,1,0,0,2,6,2
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,gunner-ellenburg,Gunner Ellenburg,2,,,4,8,1,3,3,5,2,4,6,2,1,2,1,0,12,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,nolan-michek,Nolan Michek,20,,,1,3,1,2,0,1,0,1,1,1,0,0,0,0,3,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,will-reader,Will Reader,3,,,4,7,0,1,2,2,4,2,6,2,2,0,2,4,10,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,tanner-jones,Tanner Jones,4,,,3,9,1,5,1,2,0,5,5,2,5,1,7,0,8,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,chase-horstman,Chase Horstman,5,,,1,2,0,0,2,5,2,1,3,0,0,0,1,1,4,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,ben-lockman,Ben Lockman,10,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,tysen-herken,Tysen Herken,13,,,3,3,1,1,0,0,1,0,1,0,0,0,1,2,7,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,lucas-horman,Lucas Horman,33,,,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,samuel-cropp,Samuel Cropp,12,,,2,3,1,2,0,0,2,1,3,0,1,0,0,0,5,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,dustin-mcdonald,Dustin McDonald,23,,,6,10,0,3,2,2,4,4,8,5,2,0,1,0,14,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,dawson-daines,Dawson Daines,24,,,1,2,0,0,0,0,0,2,2,2,1,0,3,1,2,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,ashton-michek,Ashton Michek,32,,,2,4,0,0,0,0,1,0,1,2,1,1,4,1,4,0
+2021-22-25,2021-22,2022-03-01,Wonewoc-Center,willis-pollock,Willis Pollock,35,,,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+2021-22-26,2021-22,2022-03-04,Loyal,mathieu-oesterle,Mathieu Oesterle,1,,,2,4,0,1,0,0,0,1,1,0,2,0,3,1,4,1
+2021-22-26,2021-22,2022-03-04,Loyal,gunner-ellenburg,Gunner Ellenburg,2,,,2,4,0,1,0,0,0,5,5,2,2,0,5,3,4,0
+2021-22-26,2021-22,2022-03-04,Loyal,nolan-michek,Nolan Michek,20,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-26,2021-22,2022-03-04,Loyal,will-reader,Will Reader,3,,,7,11,0,1,3,4,2,0,2,2,2,2,3,3,17,0
+2021-22-26,2021-22,2022-03-04,Loyal,tanner-jones,Tanner Jones,4,,,3,9,1,3,2,2,1,2,3,5,3,0,1,2,9,0
+2021-22-26,2021-22,2022-03-04,Loyal,chase-horstman,Chase Horstman,5,,,0,0,0,0,2,4,1,1,2,0,2,0,0,1,2,0
+2021-22-26,2021-22,2022-03-04,Loyal,ben-lockman,Ben Lockman,10,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021-22-26,2021-22,2022-03-04,Loyal,tysen-herken,Tysen Herken,13,,,0,1,0,0,1,2,0,0,0,0,0,0,0,0,1,0
+2021-22-26,2021-22,2022-03-04,Loyal,samuel-cropp,Samuel Cropp,12,,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,2,0
+2021-22-26,2021-22,2022-03-04,Loyal,dustin-mcdonald,Dustin McDonald,23,,,9,12,2,2,2,4,1,2,3,1,2,0,2,2,22,1
+2021-22-26,2021-22,2022-03-04,Loyal,dawson-daines,Dawson Daines,24,,,1,3,0,1,3,3,1,2,3,1,0,0,1,1,5,0
+2021-22-26,2021-22,2022-03-04,Loyal,ashton-michek,Ashton Michek,32,,,2,4,0,0,0,2,1,9,10,0,0,0,2,3,4,0
 2021-22-27,2021-22,2022-03-05,Hillsboro,mathieu-oesterle,Mathieu Oesterle,1,,,3,5,2,2,2,2,,,2,4,1,0,,,10,
 2021-22-27,2021-22,2022-03-05,Hillsboro,gunner-ellenburg,Gunner Ellenburg,2,,,2,6,1,1,0,0,,,6,2,1,1,,,5,
 2021-22-27,2021-22,2022-03-05,Hillsboro,will-reader,Will Reader,3,,,7,10,0,0,1,1,,,4,2,2,0,,,15,

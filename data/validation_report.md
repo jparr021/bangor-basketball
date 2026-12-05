@@ -48,7 +48,7 @@
 | 2018-19 | 27 | 25-2 | 27 / 0 / 0 | 1 |
 | 2019-20 | 27 | 24-2 (1 no result) | 26 / 0 / 1 | 0 |
 | 2020-21 | 23 | 19-3 (1 no result) | 22 / 0 / 1 | 0 |
-| 2021-22 | 31 | 25-5 (1 no result) | 30 / 0 / 1 | 4 |
+| 2021-22 | 31 | 25-5 (1 no result) | 30 / 0 / 1 | 2 |
 | 2022-23 | 25 | 21-4 | 25 / 0 / 0 | 0 |
 | 2023-24 | 24 | 13-11 | 24 / 0 / 0 | 0 |
 | 2024-25 | 26 | 11-15 | 26 / 0 / 0 | 0 |
@@ -70,7 +70,6 @@ A check compares one player's season total for one stat. A match means the sum o
 | 2015-16 | 156 | 156 | 0 | 0 |
 | 2016-17 | 208 | 208 | 0 | 0 |
 | 2017-18 | 195 | 195 | 0 | 0 |
-| 2021-22 | 217 | 217 | 0 | 0 |
 | 2022-23 | 182 | 182 | 0 | 0 |
 | 2023-24 | 195 | 195 | 0 | 0 |
 | 2024-25 | 182 | 182 | 0 | 0 |
@@ -82,10 +81,6 @@ A check compares one player's season total for one stat. A match means the sum o
 - 2015-16 **Kyle Wingert** GP: sheet 26, converted 27
 - 2017-18 **Zane Langrehr** GP: sheet 20, converted 21
 - 2017-18 **Jaymeson Freit** GP: sheet 20, converted 21
-- 2021-22 **Samuel Cropp** GP: sheet 23, converted 24
-- 2021-22 **Colten Brezany** GP: sheet 16, converted 17
-- 2021-22 **Tysen Herken** GP: sheet 16, converted 17
-- 2021-22 **Gavin Benzing** GP: sheet 2, converted 3
 
 ## Games whose box score doesn't account for every point
 
@@ -139,9 +134,7 @@ A check compares one player's season total for one stat. A match means the sum o
 - 2014-12-23 vs West Salem: box score adds to 70, final 68
 - 2015-03-07 vs Gilmanton/Independence: box score adds to 53, final 51
 - 2018-12-07 vs New Lisbon: box score adds to 91, final 92
-- 2021-12-13 vs Gale-Ettrick-Trempealeau: box score adds to 78, final 80
 - 2022-01-28 vs Brookwood: box score adds to 85, final 86
-- 2022-02-03 vs Hillsboro: box score adds to 76, final 77
 - 2022-03-10 vs Blair-Taylor: box score adds to 73, final 72
 - 1997-11-29 vs West Salem: box score adds to 28, final 43
 - 1997-12-09 vs Necedah: box score adds to 11, final 47

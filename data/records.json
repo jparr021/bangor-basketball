@@ -2124,16 +2124,6 @@
      "value": 2,
      "name": "Gunner Ellenburg",
      "player": "gunner-ellenburg",
-     "date": "2022-02-21",
-     "opponent": "Cashton",
-     "site": "away",
-     "season": "2021-22",
-     "game_id": "2021-22-24"
-    },
-    {
-     "value": 2,
-     "name": "Gunner Ellenburg",
-     "player": "gunner-ellenburg",
      "date": "2022-03-01",
      "opponent": "Wonewoc-Center",
      "site": "neutral",
@@ -5756,13 +5746,6 @@
     },
     {
      "value": 21,
-     "name": "Gunner Ellenburg",
-     "player": "gunner-ellenburg",
-     "season": "2021-22",
-     "gp": 30
-    },
-    {
-     "value": 21,
      "name": "Brody Edwards",
      "player": "brody-edwards",
      "season": "2024-25",
@@ -5774,6 +5757,13 @@
      "player": "caleb-miedema",
      "season": "2016-17",
      "gp": 25
+    },
+    {
+     "value": 20,
+     "name": "Gunner Ellenburg",
+     "player": "gunner-ellenburg",
+     "season": "2021-22",
+     "gp": 30
     },
     {
      "value": 17,
@@ -5904,7 +5894,7 @@
      "gp": 26
     },
     {
-     "value": 197,
+     "value": 198,
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2021-22",
@@ -6016,7 +6006,7 @@
      "gp": 25
     },
     {
-     "value": 148,
+     "value": 147,
      "name": "Will Reader",
      "player": "will-reader",
      "season": "2021-22",
@@ -6428,18 +6418,18 @@
      "gp": 27
     },
     {
+     "value": 153,
+     "name": "Dustin McDonald",
+     "player": "dustin-mcdonald",
+     "season": "2021-22",
+     "gp": 30
+    },
+    {
      "value": 150,
      "name": "Brad Skaer",
      "player": "brad-skaer",
      "season": "2001-02",
      "gp": 24
-    },
-    {
-     "value": 150,
-     "name": "Dustin McDonald",
-     "player": "dustin-mcdonald",
-     "season": "2021-22",
-     "gp": 30
     },
     {
      "value": 146,
@@ -7411,12 +7401,12 @@
      "detail": "60-98"
     },
     {
-     "value": 0.606557,
+     "value": 0.604938,
      "name": "Will Reader",
      "player": "will-reader",
      "season": "2021-22",
      "gp": 28,
-     "detail": "148-244"
+     "detail": "147-243"
     },
     {
      "value": 0.599119,
@@ -7427,12 +7417,12 @@
      "detail": "136-227"
     },
     {
-     "value": 0.587719,
+     "value": 0.586207,
      "name": "Ashton Michek",
      "player": "ashton-michek",
      "season": "2021-22",
      "gp": 30,
-     "detail": "67-114"
+     "detail": "68-116"
     },
     {
      "value": 0.585714,
@@ -7605,20 +7595,20 @@
      "detail": "55-135"
     },
     {
-     "value": 0.406667,
-     "name": "Dustin McDonald",
-     "player": "dustin-mcdonald",
-     "season": "2021-22",
-     "gp": 30,
-     "detail": "61-150"
-    },
-    {
      "value": 0.402174,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2020-21",
      "gp": 22,
      "detail": "37-92"
+    },
+    {
+     "value": 0.398693,
+     "name": "Dustin McDonald",
+     "player": "dustin-mcdonald",
+     "season": "2021-22",
+     "gp": 30,
+     "detail": "61-153"
     },
     {
      "value": 0.392857,
@@ -8030,7 +8020,7 @@
      "gp": 44
     },
     {
-     "value": 704,
+     "value": 705,
      "name": "Will Reader",
      "player": "will-reader",
      "season": "2018-19 to 2021-22",
@@ -8130,7 +8120,7 @@
      "gp": 87
     },
     {
-     "value": 562,
+     "value": 560,
      "name": "Chase Horstman",
      "player": "chase-horstman",
      "season": "2021-22 to 2023-24",
@@ -8426,7 +8416,7 @@
      "gp": 64
     },
     {
-     "value": 127,
+     "value": 128,
      "name": "Chase Horstman",
      "player": "chase-horstman",
      "season": "2021-22 to 2023-24",
@@ -8710,13 +8700,6 @@
      "gp": 87
     },
     {
-     "value": 22,
-     "name": "Gunner Ellenburg",
-     "player": "gunner-ellenburg",
-     "season": "2019-20 to 2021-22",
-     "gp": 52
-    },
-    {
      "value": 21,
      "name": "Hayden Massman",
      "player": "hayden-massman",
@@ -8729,6 +8712,13 @@
      "player": "cade-amborn",
      "season": "2016-17 to 2017-18",
      "gp": 50
+    },
+    {
+     "value": 21,
+     "name": "Gunner Ellenburg",
+     "player": "gunner-ellenburg",
+     "season": "2019-20 to 2021-22",
+     "gp": 52
     },
     {
      "value": 20,
@@ -8887,7 +8877,7 @@
      "gp": 96
     },
     {
-     "value": 422,
+     "value": 423,
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
@@ -8936,7 +8926,7 @@
      "gp": 67
     },
     {
-     "value": 305,
+     "value": 304,
      "name": "Will Reader",
      "player": "will-reader",
      "season": "2018-19 to 2021-22",
@@ -9169,7 +9159,7 @@
      "gp": 64
     },
     {
-     "value": 506,
+     "value": 505,
      "name": "Will Reader",
      "player": "will-reader",
      "season": "2018-19 to 2021-22",
@@ -9446,7 +9436,7 @@
      "gp": 92
     },
     {
-     "value": 294,
+     "value": 297,
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
@@ -9530,7 +9520,7 @@
      "gp": 54
     },
     {
-     "value": 106,
+     "value": 108,
      "name": "Samuel Cropp",
      "player": "samuel-cropp",
      "season": "2021-22 to 2023-24",
@@ -9899,17 +9889,17 @@
     },
     {
      "value": 134,
-     "name": "Will Reader",
-     "player": "will-reader",
-     "season": "2018-19 to 2021-22",
-     "gp": 86
-    },
-    {
-     "value": 134,
      "name": "Ryan Lockington",
      "player": "ryan-lockington",
      "season": "1990-91 to 1991-92",
      "gp": 44
+    },
+    {
+     "value": 133,
+     "name": "Will Reader",
+     "player": "will-reader",
+     "season": "2018-19 to 2021-22",
+     "gp": 86
     },
     {
      "value": 131,
@@ -10134,12 +10124,12 @@
      "detail": "695-1012"
     },
     {
-     "value": 0.602767,
+     "value": 0.60198,
      "name": "Will Reader",
      "player": "will-reader",
      "season": "2018-19 to 2021-22",
      "gp": 86,
-     "detail": "305-506"
+     "detail": "304-505"
     },
     {
      "value": 0.576271,
@@ -10158,12 +10148,12 @@
      "detail": "67-118"
     },
     {
-     "value": 0.558442,
+     "value": 0.557692,
      "name": "Ashton Michek",
      "player": "ashton-michek",
      "season": "2019-20 to 2021-22",
      "gp": 47,
-     "detail": "86-154"
+     "detail": "87-156"
     },
     {
      "value": 0.557143,
@@ -10198,12 +10188,12 @@
      "detail": "164-314"
     },
     {
-     "value": 0.516524,
+     "value": 0.517748,
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
      "gp": 86,
-     "detail": "422-817"
+     "detail": "423-817"
     },
     {
      "value": 0.516245,
@@ -10368,12 +10358,12 @@
      "detail": "36-93"
     },
     {
-     "value": 0.384354,
+     "value": 0.380471,
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
      "gp": 86,
-     "detail": "113-294"
+     "detail": "113-297"
     },
     {
      "value": 0.377682,
@@ -10480,12 +10470,12 @@
      "detail": "92-303"
     },
     {
-     "value": 0.301887,
+     "value": 0.296296,
      "name": "Samuel Cropp",
      "player": "samuel-cropp",
      "season": "2021-22 to 2023-24",
      "gp": 64,
-     "detail": "32-106"
+     "detail": "32-108"
     },
     {
      "value": 0.288608,
@@ -13003,14 +12993,6 @@
     },
     {
      "value": 28,
-     "date": "2021-12-29",
-     "opponent": "Wausau East",
-     "site": "neutral",
-     "season": "2021-22",
-     "game_id": "2021-22-06"
-    },
-    {
-     "value": 28,
      "date": "2023-12-08",
      "opponent": "Necedah",
      "site": "away",
@@ -13300,6 +13282,14 @@
      "site": "away",
      "season": "2020-21",
      "game_id": "2020-21-01"
+    },
+    {
+     "value": 27,
+     "date": "2022-02-03",
+     "opponent": "Hillsboro",
+     "site": "home",
+     "season": "2021-22",
+     "game_id": "2021-22-19"
     },
     {
      "value": 27,
@@ -14867,7 +14857,7 @@
      "detail": "25-2"
     },
     {
-     "value": 442,
+     "value": 448,
      "season": "2021-22",
      "detail": "25-5"
     },
@@ -15106,7 +15096,7 @@
      "detail": "0-0"
     },
     {
-     "value": 470,
+     "value": 467,
      "season": "2021-22",
      "detail": "25-5"
     },
@@ -15233,7 +15223,7 @@
      "detail": "24-2"
     },
     {
-     "value": 974,
+     "value": 973,
      "season": "2021-22",
      "detail": "25-5"
     },
@@ -15350,7 +15340,7 @@
      "detail": "27-1"
     },
     {
-     "value": 470,
+     "value": 471,
      "season": "2021-22",
      "detail": "25-5"
     },
@@ -15614,7 +15604,7 @@
      "detail": "24-2"
     },
     {
-     "value": 57,
+     "value": 56,
      "season": "2021-22",
      "detail": "25-5"
     },
@@ -15686,9 +15676,9 @@
      "detail": "642-1319"
     },
     {
-     "value": 0.485837,
+     "value": 0.486154,
      "season": "2021-22",
-     "detail": "789-1624"
+     "detail": "790-1625"
     },
     {
      "value": 0.484315,
@@ -15833,14 +15823,14 @@
      "detail": "119-342"
     },
     {
-     "value": 0.330317,
-     "season": "2021-22",
-     "detail": "146-442"
-    },
-    {
      "value": 0.327354,
      "season": "1993-94",
      "detail": "73-223"
+    },
+    {
+     "value": 0.325893,
+     "season": "2021-22",
+     "detail": "146-448"
     },
     {
      "value": 0.323913,
@@ -16010,14 +16000,14 @@
      "detail": "244-402"
     },
     {
+     "value": 0.601713,
+     "season": "2021-22",
+     "detail": "281-467"
+    },
+    {
      "value": 0.597964,
      "season": "1995-96",
      "detail": "235-393"
-    },
-    {
-     "value": 0.597872,
-     "season": "2021-22",
-     "detail": "281-470"
     },
     {
      "value": 0.592841,

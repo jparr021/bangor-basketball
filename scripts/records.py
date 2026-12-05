@@ -93,8 +93,11 @@ printout_seasons = set()  # (season, player) with a printout game
 _by_season = defaultdict(list)
 for _g in games.values():
     if _g.get("result") in ("W", "L", "T"):
-        _by_season[_g["season"]].append(_g.get("box_source"))
-HUDL_SEASONS = {s_ for s_, srcs in _by_season.items() if srcs and all(x == "hudl" for x in srcs)}
+        _by_season[_g["season"]].append((_g.get("box_source"), bool(_g.get("box_points"))))
+# Also seasons where some games come from Hudl and every other game has the sheet's own box score (2021-22):
+# summing the box scores keeps the Hudl fixes in the season totals
+HUDL_SEASONS = {s_ for s_, srcs in _by_season.items()
+                if any(x == "hudl" for x, _ in srcs) and all(x == "hudl" or (x == "" and has) for x, has in srcs)}
 real_box = set()
 for r in pg:
     key = (r["season"], canon(r["name"]))

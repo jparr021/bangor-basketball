@@ -4466,6 +4466,16 @@
     },
     {
      "value": 6,
+     "name": "Tyler Koenecke",
+     "player": "tyler-koenecke",
+     "date": "2009-12-01",
+     "opponent": "Luther",
+     "site": "away",
+     "season": "2009-10",
+     "game_id": "2009-10-02"
+    },
+    {
+     "value": 6,
      "name": "Robert Martin",
      "player": "robert-martin",
      "date": "2012-11-27",
@@ -4483,6 +4493,16 @@
      "site": "home",
      "season": "2026-27",
      "game_id": "2026-27-02"
+    },
+    {
+     "value": 5,
+     "name": "Adam Wuensch",
+     "player": "adam-wuensch",
+     "date": "2009-12-01",
+     "opponent": "Luther",
+     "site": "away",
+     "season": "2009-10",
+     "game_id": "2009-10-02"
     },
     {
      "value": 5,
@@ -4553,6 +4573,16 @@
      "site": "home",
      "season": "2025-26",
      "game_id": "2025-26-15"
+    },
+    {
+     "value": 4,
+     "name": "John Piske",
+     "player": "john-piske",
+     "date": "2009-12-01",
+     "opponent": "Luther",
+     "site": "away",
+     "season": "2009-10",
+     "game_id": "2009-10-02"
     },
     {
      "value": 4,
@@ -4648,306 +4678,6 @@
      "value": 4,
      "name": "Grant Anderson",
      "player": "grant-anderson",
-     "date": "2026-12-03",
-     "opponent": "Arcadia",
-     "site": "home",
-     "season": "2026-27",
-     "game_id": "2026-27-02"
-    },
-    {
-     "value": 3,
-     "name": "Andrew Parr",
-     "player": "andrew-parr",
-     "date": "2009-11-24",
-     "opponent": "Alma Center Lincoln",
-     "site": "home",
-     "season": "2009-10",
-     "game_id": "2009-10-01"
-    },
-    {
-     "value": 3,
-     "name": "Ben Puent",
-     "player": "ben-puent",
-     "date": "2012-11-27",
-     "opponent": "Alma Center Lincoln",
-     "site": "away",
-     "season": "2012-13",
-     "game_id": "2012-13-01"
-    },
-    {
-     "value": 3,
-     "name": "Broedy Jepson",
-     "player": "broedy-jepson",
-     "date": "2012-12-04",
-     "opponent": "Blair-Taylor",
-     "site": "away",
-     "season": "2012-13",
-     "game_id": "2012-13-03"
-    },
-    {
-     "value": 3,
-     "name": "JJ Hundt",
-     "player": "jj-hundt",
-     "date": "2012-12-11",
-     "opponent": "Brookwood",
-     "site": "home",
-     "season": "2012-13",
-     "game_id": "2012-13-05"
-    },
-    {
-     "value": 3,
-     "name": "Robert Martin",
-     "player": "robert-martin",
-     "date": "2012-12-27",
-     "opponent": "Iowa-Grant",
-     "site": "neutral",
-     "season": "2012-13",
-     "game_id": "2012-13-08"
-    },
-    {
-     "value": 3,
-     "name": "Broedy Jepson",
-     "player": "broedy-jepson",
-     "date": "2013-01-08",
-     "opponent": "Hillsboro",
-     "site": "home",
-     "season": "2012-13",
-     "game_id": "2012-13-11"
-    },
-    {
-     "value": 3,
-     "name": "Caleb Miller",
-     "player": "caleb-miller",
-     "date": "2013-02-01",
-     "opponent": "Hillsboro",
-     "site": "away",
-     "season": "2012-13",
-     "game_id": "2012-13-17"
-    },
-    {
-     "value": 3,
-     "name": "Canon O'Heron",
-     "player": "canon-oheron",
-     "date": "2013-02-01",
-     "opponent": "Hillsboro",
-     "site": "away",
-     "season": "2012-13",
-     "game_id": "2012-13-17"
-    },
-    {
-     "value": 3,
-     "name": "Hayden Massman",
-     "player": "hayden-massman",
-     "date": "2025-12-02",
-     "opponent": "Arcadia",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-01"
-    },
-    {
-     "value": 3,
-     "name": "Sawyer Jacobson",
-     "player": "sawyer-jacobson",
-     "date": "2025-12-12",
-     "opponent": "New Lisbon",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-02"
-    },
-    {
-     "value": 3,
-     "name": "Brock Daines",
-     "player": "brock-daines",
-     "date": "2025-12-23",
-     "opponent": "Westby",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-04"
-    },
-    {
-     "value": 3,
-     "name": "Brock Daines",
-     "player": "brock-daines",
-     "date": "2025-12-26",
-     "opponent": "Glenwood City",
-     "site": "neutral",
-     "season": "2025-26",
-     "game_id": "2025-26-05"
-    },
-    {
-     "value": 3,
-     "name": "Hayden Massman",
-     "player": "hayden-massman",
-     "date": "2025-12-26",
-     "opponent": "Glenwood City",
-     "site": "neutral",
-     "season": "2025-26",
-     "game_id": "2025-26-05"
-    },
-    {
-     "value": 3,
-     "name": "Dayne Langrehr",
-     "player": "dayne-langrehr",
-     "date": "2025-12-26",
-     "opponent": "Glenwood City",
-     "site": "neutral",
-     "season": "2025-26",
-     "game_id": "2025-26-05"
-    },
-    {
-     "value": 3,
-     "name": "Hayden Massman",
-     "player": "hayden-massman",
-     "date": "2025-12-27",
-     "opponent": "Reedsburg",
-     "site": "neutral",
-     "season": "2025-26",
-     "game_id": "2025-26-06"
-    },
-    {
-     "value": 3,
-     "name": "Hayden Massman",
-     "player": "hayden-massman",
-     "date": "2026-01-08",
-     "opponent": "Necedah",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-07"
-    },
-    {
-     "value": 3,
-     "name": "Dayne Langrehr",
-     "player": "dayne-langrehr",
-     "date": "2026-01-12",
-     "opponent": "Luther",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-09"
-    },
-    {
-     "value": 3,
-     "name": "Hayden Massman",
-     "player": "hayden-massman",
-     "date": "2026-01-19",
-     "opponent": "Cashton",
-     "site": "home",
-     "season": "2025-26",
-     "game_id": "2025-26-12"
-    },
-    {
-     "value": 3,
-     "name": "Dayne Langrehr",
-     "player": "dayne-langrehr",
-     "date": "2026-01-27",
-     "opponent": "Cashton",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-14"
-    },
-    {
-     "value": 3,
-     "name": "Sawyer Jacobson",
-     "player": "sawyer-jacobson",
-     "date": "2026-01-30",
-     "opponent": "New Lisbon",
-     "site": "home",
-     "season": "2025-26",
-     "game_id": "2025-26-15"
-    },
-    {
-     "value": 3,
-     "name": "Hayden Massman",
-     "player": "hayden-massman",
-     "date": "2026-02-05",
-     "opponent": "Brookwood",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-17"
-    },
-    {
-     "value": 3,
-     "name": "Dayne Langrehr",
-     "player": "dayne-langrehr",
-     "date": "2026-02-05",
-     "opponent": "Brookwood",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-17"
-    },
-    {
-     "value": 3,
-     "name": "Hayden Massman",
-     "player": "hayden-massman",
-     "date": "2026-02-09",
-     "opponent": "Black River Falls",
-     "site": "home",
-     "season": "2025-26",
-     "game_id": "2025-26-18"
-    },
-    {
-     "value": 3,
-     "name": "Bryce Anderson",
-     "player": "bryce-anderson",
-     "date": "2026-02-09",
-     "opponent": "Black River Falls",
-     "site": "home",
-     "season": "2025-26",
-     "game_id": "2025-26-18"
-    },
-    {
-     "value": 3,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "date": "2026-02-13",
-     "opponent": "Wonewoc-Center",
-     "site": "home",
-     "season": "2025-26",
-     "game_id": "2025-26-20"
-    },
-    {
-     "value": 3,
-     "name": "Hayden Massman",
-     "player": "hayden-massman",
-     "date": "2026-02-16",
-     "opponent": "De Soto",
-     "site": "home",
-     "season": "2025-26",
-     "game_id": "2025-26-21"
-    },
-    {
-     "value": 3,
-     "name": "Hayden Massman",
-     "player": "hayden-massman",
-     "date": "2026-02-19",
-     "opponent": "Hillsboro",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-22"
-    },
-    {
-     "value": 3,
-     "name": "Dayne Langrehr",
-     "player": "dayne-langrehr",
-     "date": "2026-02-19",
-     "opponent": "Hillsboro",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-22"
-    },
-    {
-     "value": 3,
-     "name": "Hayden Massman",
-     "player": "hayden-massman",
-     "date": "2026-03-03",
-     "opponent": "Eleva-Strum",
-     "site": "home",
-     "season": "2025-26",
-     "game_id": "2025-26-25"
-    },
-    {
-     "value": 3,
-     "name": "Alex Felch",
-     "player": "alex-felch",
      "date": "2026-12-03",
      "opponent": "Arcadia",
      "site": "home",

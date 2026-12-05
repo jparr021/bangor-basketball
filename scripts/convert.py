@@ -108,6 +108,18 @@ def canon_opp(name):
     return OPP_ALIASES.get(n.lower(), n)
 
 
+# Bangor player names a season sheet gets wrong -> the right name (season, sheet name) -> name.
+# Unlike PLAYER_ALIASES in records.py (two spellings of one player, merged on the site), these
+# are fixed in every data file.
+BANGOR_NAME_FIXES = {
+    ("2009-10", "X Milward"): "Zach Milward",  # C-team freshman (2009-10 game program)
+}
+
+
+def fix_name(season, name):
+    return BANGOR_NAME_FIXES.get((season, name), name)
+
+
 def slug(name):
     s = name.lower().replace("'", "").replace(".", "")
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
@@ -826,6 +838,7 @@ def main():
                     warn(season, f"{date} vs {g['opponent']}: Bangor players' points add to {pts_known}, "
                                  f"final score {g['bangor_score']}")
                 for p in players:
+                    p = dict(p, name=fix_name(season, p["name"]))
                     row = {"game_id": gid, "season": season, "date": g["date"], "opponent": g["opponent"],
                            "player_id": slug(p["name"]), "name": p["name"], "number": p["number"],
                            "class": p.get("class", "")}
@@ -841,6 +854,8 @@ def main():
             games_out.append(g)
 
     # ---- players
+    for r in totals_out:
+        r["name"] = fix_name(r["season"], r["name"])
     seasons_by_player = defaultdict(set)
     names_by_player = defaultdict(set)
     for r in pg_out:

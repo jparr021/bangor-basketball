@@ -108,16 +108,27 @@ def canon_opp(name):
     return OPP_ALIASES.get(n.lower(), n)
 
 
-# Bangor player names a season sheet gets wrong -> the right name (season, sheet name) -> name.
+# Bangor player names a season sheet gets wrong: (season, sheet name) -> name, or (name, jersey number)
+# when the sheet's number is wrong too.
 # Unlike PLAYER_ALIASES in records.py (two spellings of one player, merged on the site), these
 # are fixed in every data file.
 BANGOR_NAME_FIXES = {
     ("2009-10", "X Milward"): "Zach Milward",  # C-team freshman (2009-10 game program)
+    ("2009-10", "X Roeneke"): ("Tyler Koenecke", "45"),  # Feb. 9, 2010 Wonewoc-Center game, listed as #0
 }
 
 
 def fix_name(season, name):
-    return BANGOR_NAME_FIXES.get((season, name), name)
+    f = BANGOR_NAME_FIXES.get((season, name), name)
+    return f[0] if isinstance(f, tuple) else f
+
+
+def fix_player(season, p):
+    """p (a player dict with name and number) with the season's name fix applied."""
+    f = BANGOR_NAME_FIXES.get((season, p["name"]))
+    if isinstance(f, tuple):
+        return dict(p, name=f[0], number=f[1])
+    return dict(p, name=f) if f else p
 
 
 def slug(name):
@@ -838,7 +849,7 @@ def main():
                     warn(season, f"{date} vs {g['opponent']}: Bangor players' points add to {pts_known}, "
                                  f"final score {g['bangor_score']}")
                 for p in players:
-                    p = dict(p, name=fix_name(season, p["name"]))
+                    p = fix_player(season, p)
                     row = {"game_id": gid, "season": season, "date": g["date"], "opponent": g["opponent"],
                            "player_id": slug(p["name"]), "name": p["name"], "number": p["number"],
                            "class": p.get("class", "")}
@@ -855,7 +866,7 @@ def main():
 
     # ---- players
     for r in totals_out:
-        r["name"] = fix_name(r["season"], r["name"])
+        r.update(fix_player(r["season"], r))
     seasons_by_player = defaultdict(set)
     names_by_player = defaultdict(set)
     for r in pg_out:

@@ -830,8 +830,8 @@
     },
     {
      "value": 7,
-     "name": "Hank Reader",
-     "player": "hank-reader",
+     "name": "Zane Langrehr",
+     "player": "zane-langrehr",
      "date": "2021-02-09",
      "opponent": "Wonewoc-Center",
      "site": "home",
@@ -840,8 +840,8 @@
     },
     {
      "value": 7,
-     "name": "Zane Langrehr",
-     "player": "zane-langrehr",
+     "name": "Hank Reader",
+     "player": "hank-reader",
      "date": "2021-02-09",
      "opponent": "Wonewoc-Center",
      "site": "home",
@@ -6328,18 +6328,18 @@
      "gp": 21
     },
     {
-     "value": 40,
-     "name": "Zane Langrehr",
-     "player": "zane-langrehr",
-     "season": "2020-21",
-     "gp": 22
-    },
-    {
      "value": 37,
      "name": "Canon O'Heron",
      "player": "canon-oheron",
      "season": "2014-15",
      "gp": 24
+    },
+    {
+     "value": 37,
+     "name": "Zane Langrehr",
+     "player": "zane-langrehr",
+     "season": "2020-21",
+     "gp": 22
     },
     {
      "value": 37,
@@ -6349,7 +6349,7 @@
      "gp": 26
     },
     {
-     "value": 35,
+     "value": 36,
      "name": "Hank Reader",
      "player": "hank-reader",
      "season": "2020-21",
@@ -6554,13 +6554,6 @@
      "gp": 28
     },
     {
-     "value": 97,
-     "name": "Zane Langrehr",
-     "player": "zane-langrehr",
-     "season": "2020-21",
-     "gp": 22
-    },
-    {
      "value": 95,
      "name": "Andy Kick",
      "player": "andy-kick",
@@ -6580,6 +6573,13 @@
      "player": "drew-johnson",
      "season": "2016-17",
      "gp": 27
+    },
+    {
+     "value": 93,
+     "name": "Caleb Miedema",
+     "player": "caleb-miedema",
+     "season": "2016-17",
+     "gp": 25
     }
    ],
    "ftm": [
@@ -7541,20 +7541,20 @@
      "detail": "48-95"
     },
     {
+     "value": 0.467532,
+     "name": "Hank Reader",
+     "player": "hank-reader",
+     "season": "2020-21",
+     "gp": 21,
+     "detail": "36-77"
+    },
+    {
      "value": 0.465649,
      "name": "Luke Reader",
      "player": "luke-reader",
      "season": "2015-16",
      "gp": 27,
      "detail": "61-131"
-    },
-    {
-     "value": 0.460526,
-     "name": "Hank Reader",
-     "player": "hank-reader",
-     "season": "2020-21",
-     "gp": 21,
-     "detail": "35-76"
     },
     {
      "value": 0.448,
@@ -7597,14 +7597,6 @@
      "detail": "32-77"
     },
     {
-     "value": 0.412371,
-     "name": "Zane Langrehr",
-     "player": "zane-langrehr",
-     "season": "2020-21",
-     "gp": 22,
-     "detail": "40-97"
-    },
-    {
      "value": 0.407407,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
@@ -7619,6 +7611,14 @@
      "season": "2021-22",
      "gp": 30,
      "detail": "61-150"
+    },
+    {
+     "value": 0.402174,
+     "name": "Zane Langrehr",
+     "player": "zane-langrehr",
+     "season": "2020-21",
+     "gp": 22,
+     "detail": "37-92"
     },
     {
      "value": 0.392857,
@@ -7743,20 +7743,20 @@
      "detail": "23-25"
     },
     {
+     "value": 0.878788,
+     "name": "Tanner Jones",
+     "player": "tanner-jones",
+     "season": "2020-21",
+     "gp": 22,
+     "detail": "29-33"
+    },
+    {
      "value": 0.870588,
      "name": "Luke Reader",
      "player": "luke-reader",
      "season": "2016-17",
      "gp": 25,
      "detail": "74-85"
-    },
-    {
-     "value": 0.852941,
-     "name": "Tanner Jones",
-     "player": "tanner-jones",
-     "season": "2020-21",
-     "gp": 22,
-     "detail": "29-34"
     },
     {
      "value": 0.833333,
@@ -7799,14 +7799,6 @@
      "detail": "62-77"
     },
     {
-     "value": 0.794872,
-     "name": "Zane Langrehr",
-     "player": "zane-langrehr",
-     "season": "2020-21",
-     "gp": 22,
-     "detail": "31-39"
-    },
-    {
      "value": 0.794521,
      "name": "Justin Peterson",
      "player": "justin-peterson",
@@ -7821,6 +7813,14 @@
      "season": "2018-19",
      "gp": 26,
      "detail": "53-67"
+    },
+    {
+     "value": 0.772727,
+     "name": "Zane Langrehr",
+     "player": "zane-langrehr",
+     "season": "2020-21",
+     "gp": 22,
+     "detail": "34-44"
     },
     {
      "value": 0.764228,
@@ -7981,7 +7981,7 @@
      "gp": 96
     },
     {
-     "value": 1081,
+     "value": 1082,
      "name": "Tanner Jones",
      "player": "tanner-jones",
      "season": "2019-20 to 2022-23",
@@ -8321,14 +8321,14 @@
      "gp": 99
     },
     {
-     "value": 288,
+     "value": 289,
      "name": "Hank Reader",
      "player": "hank-reader",
      "season": "2017-18 to 2020-21",
      "gp": 99
     },
     {
-     "value": 264,
+     "value": 267,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2017-18 to 2020-21",
@@ -8370,7 +8370,7 @@
      "gp": 62
     },
     {
-     "value": 203,
+     "value": 202,
      "name": "Dustin McDonald",
      "player": "dustin-mcdonald",
      "season": "2019-20 to 2022-23",
@@ -8484,7 +8484,7 @@
      "gp": 104
     },
     {
-     "value": 194,
+     "value": 193,
      "name": "Tanner Jones",
      "player": "tanner-jones",
      "season": "2019-20 to 2022-23",
@@ -8725,17 +8725,17 @@
     },
     {
      "value": 21,
-     "name": "Will Reader",
-     "player": "will-reader",
-     "season": "2018-19 to 2021-22",
-     "gp": 86
-    },
-    {
-     "value": 21,
      "name": "Cade Amborn",
      "player": "cade-amborn",
      "season": "2016-17 to 2017-18",
      "gp": 50
+    },
+    {
+     "value": 20,
+     "name": "Will Reader",
+     "player": "will-reader",
+     "season": "2018-19 to 2021-22",
+     "gp": 86
     },
     {
      "value": 18,
@@ -8841,6 +8841,13 @@
      "player": "trygve-anderson",
      "season": "2013-14 to 2014-15",
      "gp": 31
+    },
+    {
+     "value": 6,
+     "name": "Sam Wittmershaus",
+     "player": "sam-wittmershaus",
+     "season": "2018-19 to 2020-21",
+     "gp": 54
     },
     {
      "value": 6,
@@ -9227,7 +9234,7 @@
      "gp": 104
     },
     {
-     "value": 157,
+     "value": 154,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2017-18 to 2020-21",
@@ -9269,7 +9276,7 @@
      "gp": 92
     },
     {
-     "value": 87,
+     "value": 88,
      "name": "Hank Reader",
      "player": "hank-reader",
      "season": "2017-18 to 2020-21",
@@ -9411,13 +9418,6 @@
      "gp": 104
     },
     {
-     "value": 398,
-     "name": "Zane Langrehr",
-     "player": "zane-langrehr",
-     "season": "2017-18 to 2020-21",
-     "gp": 96
-    },
-    {
      "value": 395,
      "name": "Hayden Massman",
      "player": "hayden-massman",
@@ -9425,7 +9425,14 @@
      "gp": 88
     },
     {
-     "value": 386,
+     "value": 393,
+     "name": "Zane Langrehr",
+     "player": "zane-langrehr",
+     "season": "2017-18 to 2020-21",
+     "gp": 96
+    },
+    {
+     "value": 387,
      "name": "Tanner Jones",
      "player": "tanner-jones",
      "season": "2019-20 to 2022-23",
@@ -9460,7 +9467,7 @@
      "gp": 51
     },
     {
-     "value": 232,
+     "value": 233,
      "name": "Hank Reader",
      "player": "hank-reader",
      "season": "2017-18 to 2020-21",
@@ -9700,6 +9707,13 @@
      "gp": 87
     },
     {
+     "value": 87,
+     "name": "Zane Langrehr",
+     "player": "zane-langrehr",
+     "season": "2017-18 to 2020-21",
+     "gp": 96
+    },
+    {
      "value": 86,
      "name": "Ryan Johnson",
      "player": "ryan-johnson",
@@ -9712,13 +9726,6 @@
      "player": "chad-anderson",
      "season": "1992-93 to 1993-94",
      "gp": 36
-    },
-    {
-     "value": 84,
-     "name": "Zane Langrehr",
-     "player": "zane-langrehr",
-     "season": "2017-18 to 2020-21",
-     "gp": 96
     },
     {
      "value": 84,
@@ -9849,7 +9856,7 @@
      "gp": 43
     },
     {
-     "value": 171,
+     "value": 170,
      "name": "Tanner Jones",
      "player": "tanner-jones",
      "season": "2019-20 to 2022-23",
@@ -10345,12 +10352,12 @@
      "detail": "36-91"
     },
     {
-     "value": 0.394472,
+     "value": 0.391858,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2017-18 to 2020-21",
      "gp": 96,
-     "detail": "157-398"
+     "detail": "154-393"
     },
     {
      "value": 0.387097,
@@ -10369,12 +10376,12 @@
      "detail": "113-294"
     },
     {
-     "value": 0.375,
+     "value": 0.377682,
      "name": "Hank Reader",
      "player": "hank-reader",
      "season": "2017-18 to 2020-21",
      "gp": 99,
-     "detail": "87-232"
+     "detail": "88-233"
     },
     {
      "value": 0.366795,
@@ -10385,12 +10392,12 @@
      "detail": "95-259"
     },
     {
-     "value": 0.360104,
+     "value": 0.359173,
      "name": "Tanner Jones",
      "player": "tanner-jones",
      "season": "2019-20 to 2022-23",
      "gp": 99,
-     "detail": "139-386"
+     "detail": "139-387"
     },
     {
      "value": 0.35,
@@ -10539,12 +10546,20 @@
      "detail": "146-185"
     },
     {
-     "value": 0.756757,
+     "value": 0.75,
      "name": "Zane Langrehr",
      "player": "zane-langrehr",
      "season": "2017-18 to 2020-21",
      "gp": 96,
-     "detail": "84-111"
+     "detail": "87-116"
+    },
+    {
+     "value": 0.747059,
+     "name": "Tanner Jones",
+     "player": "tanner-jones",
+     "season": "2019-20 to 2022-23",
+     "gp": 99,
+     "detail": "127-170"
     },
     {
      "value": 0.743455,
@@ -10553,14 +10568,6 @@
      "season": "1985-86 to 1987-88",
      "gp": 57,
      "detail": "142-191"
-    },
-    {
-     "value": 0.74269,
-     "name": "Tanner Jones",
-     "player": "tanner-jones",
-     "season": "2019-20 to 2022-23",
-     "gp": 99,
-     "detail": "127-171"
     },
     {
      "value": 0.739796,
@@ -12134,6 +12141,14 @@
     },
     {
      "value": 11,
+     "date": "2020-12-15",
+     "opponent": "Wonewoc-Center",
+     "site": "away",
+     "season": "2020-21",
+     "game_id": "2020-21-01"
+    },
+    {
+     "value": 11,
      "date": "2020-12-21",
      "opponent": "Cochrane-Fountain City",
      "site": "home",
@@ -12227,14 +12242,6 @@
      "site": "away",
      "season": "2019-20",
      "game_id": "2019-20-12"
-    },
-    {
-     "value": 10,
-     "date": "2020-12-15",
-     "opponent": "Wonewoc-Center",
-     "site": "away",
-     "season": "2020-21",
-     "game_id": "2020-21-01"
     },
     {
      "value": 10,
@@ -13373,6 +13380,14 @@
      "site": "away",
      "season": "2019-20",
      "game_id": "2019-20-12"
+    },
+    {
+     "value": 24,
+     "date": "2021-01-26",
+     "opponent": "Brookwood",
+     "site": "home",
+     "season": "2020-21",
+     "game_id": "2020-21-15"
     },
     {
      "value": 24,
@@ -14735,7 +14750,7 @@
      "detail": "11-15"
     },
     {
-     "value": 122,
+     "value": 120,
      "season": "2020-21",
      "detail": "19-3"
     },
@@ -14872,7 +14887,7 @@
      "detail": "17-7"
     },
     {
-     "value": 340,
+     "value": 337,
      "season": "2020-21",
      "detail": "19-3"
     },
@@ -15064,7 +15079,7 @@
      "detail": "11-15"
     },
     {
-     "value": 203,
+     "value": 206,
      "season": "2020-21",
      "detail": "19-3"
     }
@@ -15273,7 +15288,7 @@
      "detail": "0-0"
     },
     {
-     "value": 719,
+     "value": 721,
      "season": "2020-21",
      "detail": "19-3"
     },
@@ -15375,7 +15390,7 @@
      "detail": "21-4"
     },
     {
-     "value": 364,
+     "value": 368,
      "season": "2020-21",
      "detail": "19-3"
     },
@@ -15477,7 +15492,7 @@
      "detail": "21-4"
     },
     {
-     "value": 268,
+     "value": 267,
      "season": "2020-21",
      "detail": "19-3"
     },
@@ -15793,14 +15808,14 @@
      "detail": "140-387"
     },
     {
-     "value": 0.358824,
-     "season": "2020-21",
-     "detail": "122-340"
-    },
-    {
      "value": 0.357143,
      "season": "2002-03",
      "detail": "115-322"
+    },
+    {
+     "value": 0.356083,
+     "season": "2020-21",
+     "detail": "120-337"
     },
     {
      "value": 0.351464,
@@ -15915,14 +15930,14 @@
      "detail": "273-406"
     },
     {
+     "value": 0.662379,
+     "season": "2020-21",
+     "detail": "206-311"
+    },
+    {
      "value": 0.661638,
      "season": "2016-17",
      "detail": "307-464"
-    },
-    {
-     "value": 0.661238,
-     "season": "2020-21",
-     "detail": "203-307"
     },
     {
      "value": 0.657588,

@@ -114,7 +114,9 @@ def canon_opp(name):
 # are fixed in every data file.
 BANGOR_NAME_FIXES = {
     ("2009-10", "X Milward"): "Zach Milward",  # C-team freshman (2009-10 game program)
-    ("2009-10", "X Roeneke"): ("Tyler Koenecke", "45"),  # Feb. 9, 2010 Wonewoc-Center game, listed as #0
+    ("2009-10", "X Roeneke"): ("Tyler Koeneke", "45"),  # Feb. 9, 2010 Wonewoc-Center game, listed as #0
+    ("2008-09", "Tyler Koenecke"): "Tyler Koeneke",  # spelling confirmed by the family; the sheets and
+    ("2009-10", "Tyler Koenecke"): "Tyler Koeneke",  # the 2009-10 program have "Koenecke"
 }
 
 

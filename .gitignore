@@ -3,6 +3,7 @@ site/
 __pycache__/
 .DS_Store
 .vercel/
-.claude/
+.claude/*
+!.claude/skills/
 .gstack/
 node_modules/

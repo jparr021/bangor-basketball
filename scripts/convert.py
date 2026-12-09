@@ -422,6 +422,10 @@ def parse_athlete(who):
     Up to Nov 2026: "1, Holton Reetz, SR". From Dec 2026 (Bound's new copy-paste): "Holton ReetzG #1",
     the name with the position stuck to it and no class (filled in later from earlier games or the roster)."""
     who = str(who).strip()
+    # From Dec 8, 2026 Bound also adds the class: "Holton ReetzG Sr #1"
+    mc = re.match(r"^(.+?)(?:PG/G|PG|SG|SF|PF|G|F|C)\s+(Fr|So|Jr|Sr)\s*#\s*(\d+)$", who)
+    if mc and "," not in who:
+        return mc.group(3), mc.group(1).strip(), mc.group(2).upper()
     m = ATHLETE_NEW.match(who)
     if m and "," not in who:
         return m.group(3), m.group(1).strip(), ""

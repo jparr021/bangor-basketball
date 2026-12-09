@@ -7,7 +7,8 @@ instructions used for 2025-26. The Nov 30, 2026 Black River Falls story
 ## What goes in
 - **The Hudl box-score report (PDF)** for the game: team stats (transition points, points off
   turnovers, paint points, deflections), half scores, minutes and plus/minus, and both teams' box scores.
-- **The season sheet** (already on the site): Bangor's box score, names and class years.
+- **The season sheet**: Bangor's box score, names and class years. From 2026-27 the sheet is filled
+  from the same Hudl report first (the `after-game` skill in `.claude/skills/`), so the two agree.
 - **The site's data**: the season record and streak, head-to-head history with the opponent,
   record-book marks set in the game, and career milestones.
 - **From the user, when there is one**: a real quote, and notes the stats don't show

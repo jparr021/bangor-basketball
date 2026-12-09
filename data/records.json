@@ -4223,6 +4223,16 @@
      "game_id": "2019-20-08"
     },
     {
+     "value": 12,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "date": "2026-12-08",
+     "opponent": "Cashton",
+     "site": "away",
+     "season": "2026-27",
+     "game_id": "2026-27-03"
+    },
+    {
      "value": 11,
      "name": "Canon O'Heron",
      "player": "canon-oheron",
@@ -8437,18 +8447,18 @@
      "gp": 48
     },
     {
+     "value": 116,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 55
+    },
+    {
      "value": 114,
      "name": "Trevor Jones",
      "player": "trevor-jones",
      "season": "2017-18 to 2018-19",
      "gp": 55
-    },
-    {
-     "value": 113,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 54
     },
     {
      "value": 110,
@@ -8593,11 +8603,11 @@
      "gp": 57
     },
     {
-     "value": 66,
+     "value": 71,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 54
+     "gp": 55
     },
     {
      "value": 65,
@@ -9010,18 +9020,18 @@
      "gp": 36
     },
     {
+     "value": 171,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 55
+    },
+    {
      "value": 170,
      "name": "Kyle Klos",
      "player": "kyle-klos",
      "season": "1993-94 to 1995-96",
      "gp": 58
-    },
-    {
-     "value": 168,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 54
     },
     {
      "value": 164,
@@ -9322,6 +9332,13 @@
      "gp": 52
     },
     {
+     "value": 39,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 55
+    },
+    {
      "value": 38,
      "name": "Mathieu Oesterle",
      "player": "mathieu-oesterle",
@@ -9334,13 +9351,6 @@
      "player": "canon-oheron",
      "season": "2011-12 to 2014-15",
      "gp": 87
-    },
-    {
-     "value": 37,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 54
     },
     {
      "value": 36,
@@ -9378,6 +9388,13 @@
      "gp": 48
     },
     {
+     "value": 30,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "season": "2024-25 to 2026-27",
+     "gp": 30
+    },
+    {
      "value": 28,
      "name": "Will Reader",
      "player": "will-reader",
@@ -9390,13 +9407,6 @@
      "player": "trevor-jones",
      "season": "2017-18 to 2018-19",
      "gp": 55
-    },
-    {
-     "value": 28,
-     "name": "Sawyer Jacobson",
-     "player": "sawyer-jacobson",
-     "season": "2024-25 to 2026-27",
-     "gp": 29
     }
    ],
    "tpa": [
@@ -9506,18 +9516,18 @@
      "gp": 88
     },
     {
+     "value": 112,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 55
+    },
+    {
      "value": 110,
      "name": "Trevor Jones",
      "player": "trevor-jones",
      "season": "2017-18 to 2018-19",
      "gp": 55
-    },
-    {
-     "value": 109,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 54
     },
     {
      "value": 108,
@@ -9574,6 +9584,13 @@
      "player": "ryan-tenner",
      "season": "1992-93 to 1993-94",
      "gp": 40
+    },
+    {
+     "value": 91,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "season": "2024-25 to 2026-27",
+     "gp": 30
     }
    ],
    "ftm": [
@@ -10284,12 +10301,12 @@
      "detail": "255-547"
     },
     {
-     "value": 0.465374,
+     "value": 0.464674,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 54,
-     "detail": "168-361"
+     "gp": 55,
+     "detail": "171-368"
     },
     {
      "value": 0.463785,
@@ -10398,20 +10415,20 @@
      "detail": "70-200"
     },
     {
+     "value": 0.348214,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 55,
+     "detail": "39-112"
+    },
+    {
      "value": 0.343137,
      "name": "Dayne Langrehr",
      "player": "dayne-langrehr",
      "season": "2023-24 to 2025-26",
      "gp": 61,
      "detail": "35-102"
-    },
-    {
-     "value": 0.33945,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 54,
-     "detail": "37-109"
     },
     {
      "value": 0.336957,
@@ -10422,12 +10439,12 @@
      "detail": "31-92"
     },
     {
-     "value": 0.333333,
+     "value": 0.32967,
      "name": "Sawyer Jacobson",
      "player": "sawyer-jacobson",
      "season": "2024-25 to 2026-27",
-     "gp": 29,
-     "detail": "28-84"
+     "gp": 30,
+     "detail": "30-91"
     },
     {
      "value": 0.32,
@@ -12122,6 +12139,14 @@
      "game_id": "2018-19-21"
     },
     {
+     "value": 12,
+     "date": "2026-12-08",
+     "opponent": "Cashton",
+     "site": "away",
+     "season": "2026-27",
+     "game_id": "2026-27-03"
+    },
+    {
      "value": 11,
      "date": "2015-12-04",
      "opponent": "Blair-Taylor",
@@ -12410,6 +12435,14 @@
      "site": "home",
      "season": "2026-27",
      "game_id": "2026-27-02"
+    },
+    {
+     "value": 28,
+     "date": "2026-12-08",
+     "opponent": "Cashton",
+     "site": "away",
+     "season": "2026-27",
+     "game_id": "2026-27-03"
     },
     {
      "value": 27,
@@ -12854,6 +12887,14 @@
      "site": "neutral",
      "season": "2022-23",
      "game_id": "2022-23-05"
+    },
+    {
+     "value": 34,
+     "date": "2026-12-08",
+     "opponent": "Cashton",
+     "site": "away",
+     "season": "2026-27",
+     "game_id": "2026-27-03"
     },
     {
      "value": 34,
@@ -14816,6 +14857,11 @@
     },
     {
      "value": 30,
+     "season": "2026-27",
+     "detail": "1-2"
+    },
+    {
+     "value": 30,
      "season": "1992-93",
      "detail": "9-12"
     }
@@ -15656,7 +15702,7 @@
     {
      "value": 4,
      "season": "2026-27",
-     "detail": "0-2"
+     "detail": "1-2"
     }
    ],
    "fg_pct": [

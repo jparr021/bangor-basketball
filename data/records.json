@@ -909,6 +909,16 @@
      "game_id": "2025-26-15"
     },
     {
+     "value": 7,
+     "name": "Holton Reetz",
+     "player": "holton-reetz",
+     "date": "2026-12-11",
+     "opponent": "New Lisbon",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-04"
+    },
+    {
      "value": 6,
      "name": "Connor Kaiser",
      "player": "connor-kaiser",
@@ -2976,6 +2986,16 @@
     },
     {
      "value": 21,
+     "name": "Holton Reetz",
+     "player": "holton-reetz",
+     "date": "2026-12-11",
+     "opponent": "New Lisbon",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-04"
+    },
+    {
+     "value": 21,
      "name": "Brad Skaer",
      "player": "brad-skaer",
      "date": "2002-02-07",
@@ -3447,6 +3467,16 @@
      "site": "away",
      "season": "2025-26",
      "game_id": "2025-26-10"
+    },
+    {
+     "value": 11,
+     "name": "Holton Reetz",
+     "player": "holton-reetz",
+     "date": "2026-12-11",
+     "opponent": "New Lisbon",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-04"
     },
     {
      "value": 11,
@@ -4985,6 +5015,16 @@
      "site": "away",
      "season": "2026-27",
      "game_id": "2026-27-01"
+    },
+    {
+     "value": 10,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "date": "2026-12-11",
+     "opponent": "New Lisbon",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-04"
     }
    ]
   },
@@ -8447,11 +8487,11 @@
      "gp": 48
     },
     {
-     "value": 116,
+     "value": 118,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 55
+     "gp": 56
     },
     {
      "value": 114,
@@ -8603,11 +8643,11 @@
      "gp": 57
     },
     {
-     "value": 71,
+     "value": 72,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 55
+     "gp": 56
     },
     {
      "value": 65,
@@ -9013,18 +9053,18 @@
      "gp": 64
     },
     {
+     "value": 179,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 56
+    },
+    {
      "value": 174,
      "name": "Chad Anderson",
      "player": "chad-anderson",
      "season": "1992-93 to 1993-94",
      "gp": 36
-    },
-    {
-     "value": 171,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 55
     },
     {
      "value": 170,
@@ -9332,11 +9372,11 @@
      "gp": 52
     },
     {
-     "value": 39,
+     "value": 40,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 55
+     "gp": 56
     },
     {
      "value": 38,
@@ -9392,7 +9432,7 @@
      "name": "Sawyer Jacobson",
      "player": "sawyer-jacobson",
      "season": "2024-25 to 2026-27",
-     "gp": 30
+     "gp": 31
     },
     {
      "value": 28,
@@ -9516,11 +9556,11 @@
      "gp": 88
     },
     {
-     "value": 112,
+     "value": 115,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 55
+     "gp": 56
     },
     {
      "value": 110,
@@ -9579,18 +9619,11 @@
      "gp": 48
     },
     {
-     "value": 91,
-     "name": "Ryan Tenner",
-     "player": "ryan-tenner",
-     "season": "1992-93 to 1993-94",
-     "gp": 40
-    },
-    {
-     "value": 91,
+     "value": 92,
      "name": "Sawyer Jacobson",
      "player": "sawyer-jacobson",
      "season": "2024-25 to 2026-27",
-     "gp": 30
+     "gp": 31
     }
    ],
    "ftm": [
@@ -10301,12 +10334,12 @@
      "detail": "255-547"
     },
     {
-     "value": 0.464674,
+     "value": 0.466146,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 55,
-     "detail": "171-368"
+     "gp": 56,
+     "detail": "179-384"
     },
     {
      "value": 0.463785,
@@ -10415,12 +10448,12 @@
      "detail": "70-200"
     },
     {
-     "value": 0.348214,
+     "value": 0.347826,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 55,
-     "detail": "39-112"
+     "gp": 56,
+     "detail": "40-115"
     },
     {
      "value": 0.343137,
@@ -10439,12 +10472,12 @@
      "detail": "31-92"
     },
     {
-     "value": 0.32967,
+     "value": 0.326087,
      "name": "Sawyer Jacobson",
      "player": "sawyer-jacobson",
      "season": "2024-25 to 2026-27",
-     "gp": 30,
-     "detail": "30-91"
+     "gp": 31,
+     "detail": "30-92"
     },
     {
      "value": 0.32,
@@ -11905,6 +11938,14 @@
      "game_id": "2017-18-12"
     },
     {
+     "value": 83,
+     "date": "2026-12-11",
+     "opponent": "New Lisbon",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-04"
+    },
+    {
      "value": 81,
      "date": "2015-12-01",
      "opponent": "Alma Center Lincoln",
@@ -12333,6 +12374,14 @@
      "game_id": "2025-26-03"
     },
     {
+     "value": 37,
+     "date": "2026-12-11",
+     "opponent": "New Lisbon",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-04"
+    },
+    {
      "value": 34,
      "date": "2026-01-09",
      "opponent": "Brookwood",
@@ -12507,102 +12556,6 @@
      "site": "away",
      "season": "2025-26",
      "game_id": "2025-26-09"
-    },
-    {
-     "value": 25,
-     "date": "2015-12-04",
-     "opponent": "Blair-Taylor",
-     "site": "home",
-     "season": "2015-16",
-     "game_id": "2015-16-02"
-    },
-    {
-     "value": 25,
-     "date": "2016-01-12",
-     "opponent": "Brookwood",
-     "site": "home",
-     "season": "2015-16",
-     "game_id": "2015-16-10"
-    },
-    {
-     "value": 25,
-     "date": "2018-02-06",
-     "opponent": "Wonewoc-Center",
-     "site": "away",
-     "season": "2017-18",
-     "game_id": "2017-18-16"
-    },
-    {
-     "value": 25,
-     "date": "2018-11-29",
-     "opponent": "Gale-Ettrick-Trempealeau",
-     "site": "home",
-     "season": "2018-19",
-     "game_id": "2018-19-01"
-    },
-    {
-     "value": 25,
-     "date": "2023-02-11",
-     "opponent": "Cashton",
-     "site": "home",
-     "season": "2022-23",
-     "game_id": "2022-23-20"
-    },
-    {
-     "value": 25,
-     "date": "2023-03-03",
-     "opponent": "Aquinas",
-     "site": "neutral",
-     "season": "2022-23",
-     "game_id": "2022-23-24"
-    },
-    {
-     "value": 25,
-     "date": "2023-03-04",
-     "opponent": "Mineral Point",
-     "site": "neutral",
-     "season": "2022-23",
-     "game_id": "2022-23-25"
-    },
-    {
-     "value": 25,
-     "date": "2025-01-31",
-     "opponent": "Brookwood",
-     "site": "home",
-     "season": "2024-25",
-     "game_id": "2024-25-16"
-    },
-    {
-     "value": 25,
-     "date": "2025-12-26",
-     "opponent": "Glenwood City",
-     "site": "neutral",
-     "season": "2025-26",
-     "game_id": "2025-26-05"
-    },
-    {
-     "value": 25,
-     "date": "2026-01-16",
-     "opponent": "Hillsboro",
-     "site": "home",
-     "season": "2025-26",
-     "game_id": "2025-26-11"
-    },
-    {
-     "value": 25,
-     "date": "2026-02-05",
-     "opponent": "Brookwood",
-     "site": "away",
-     "season": "2025-26",
-     "game_id": "2025-26-17"
-    },
-    {
-     "value": 25,
-     "date": "2002-03-08",
-     "opponent": "Greenwood",
-     "site": "neutral",
-     "season": "2001-02",
-     "game_id": "2001-02-24"
     }
    ],
    "ftm": [
@@ -13733,6 +13686,14 @@
      "site": "away",
      "season": "2025-26",
      "game_id": "2025-26-02"
+    },
+    {
+     "value": 18,
+     "date": "2026-12-11",
+     "opponent": "New Lisbon",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-04"
     }
    ],
    "blk": [
@@ -14846,6 +14807,11 @@
      "detail": "0-0"
     },
     {
+     "value": 37,
+     "season": "2026-27",
+     "detail": "1-3"
+    },
+    {
      "value": 32,
      "season": "1990-91",
      "detail": "0-0"
@@ -14854,16 +14820,6 @@
      "value": 31,
      "season": "1988-89",
      "detail": "0-0"
-    },
-    {
-     "value": 30,
-     "season": "2026-27",
-     "detail": "1-2"
-    },
-    {
-     "value": 30,
-     "season": "1992-93",
-     "detail": "9-12"
     }
    ],
    "tpa": [
@@ -14983,13 +14939,13 @@
      "detail": "0-0"
     },
     {
-     "value": 115,
-     "season": "1988-89",
-     "detail": "0-0"
+     "value": 122,
+     "season": "2026-27",
+     "detail": "1-3"
     },
     {
-     "value": 114,
-     "season": "1990-91",
+     "value": 115,
+     "season": "1988-89",
      "detail": "0-0"
     }
    ],
@@ -15702,7 +15658,7 @@
     {
      "value": 4,
      "season": "2026-27",
-     "detail": "1-2"
+     "detail": "1-3"
     }
    ],
    "fg_pct": [

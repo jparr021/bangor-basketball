@@ -15,13 +15,15 @@ The build lives in scripts/sitegen/, one module per part, each building on the o
   jsonld         structured data for search engines
   render         templates, page writing, share images
   views          season summaries, head-to-head, previews, charts, coaches, classes
-and the pages themselves in pages_seasons, pages_players and pages_other.
+and the pages themselves in pages_seasons, pages_players and pages_other, and the season's media guide in
+media_guide.
 """
 from sitegen.views import *  # noqa: F401,F403
 from sitegen.pages_seasons import home, seasons_index, season_pages, game_pages
 from sitegen.pages_players import player_pages
 from sitegen.pages_other import (history_pages, opponent_pages, film_index, search_index, sheet_check_page,
                                  admin_page, not_found_page, feeds_and_sitemap)
+from sitegen.media_guide import media_guide
 
 
 def build():
@@ -55,6 +57,7 @@ def build():
     plist, classes = player_pages(B)
     history_pages()
     olist = opponent_pages(opps)
+    media_guide(sections, opps)
     film_index()
     search_index(plist, olist, classes)
     sheet_check_page()

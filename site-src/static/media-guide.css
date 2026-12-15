@@ -1,0 +1,171 @@
+/* The media guide book (media-guide/<season>.html): Letter-size pages, printed to PDF by scripts/media_guide_pdf.py.
+   On screen the pages stack like a book; in print each .page is one sheet. */
+@font-face { font-family: "Inter"; src: url("fonts/inter.woff2") format("woff2"); font-weight: 400 700; font-style: normal; }
+@font-face { font-family: "Oswald"; src: url("fonts/oswald.woff2") format("woff2"); font-weight: 500 700; font-style: normal; }
+:root {
+  --red: #c8102e; --red-dark: #9b0c23; --red-tint: #fbeaec; --black: #111214; --ink: #1d1f23; --muted: #5f646c;
+  --line: #d9dce1; --zebra: #f4f5f7;
+  --head: "Oswald", "Arial Narrow", Impact, sans-serif;
+  --body: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@page { size: 8.5in 11in; margin: 0; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body.mg { margin: 0; background: #8b8e94; font-family: var(--body); color: var(--ink); font-size: 9pt; line-height: 1.38; }
+.page { position: relative; width: 8.5in; height: 11in; margin: .3in auto; background: #fff; overflow: hidden;
+        box-shadow: 0 4px 18px rgba(0, 0, 0, .35); break-after: page; page-break-after: always; }
+.page:last-child { break-after: auto; page-break-after: auto; }
+.page .body { position: absolute; inset: 0 0 .55in 0; padding: .45in .6in 0; overflow: hidden; }
+.page.overflow { outline: 6px solid #f00; }
+@media print {
+  body.mg { background: #fff; }
+  .page { margin: 0; box-shadow: none; }
+  .page.overflow { outline: none; }
+}
+@media screen and (max-width: 880px) { .page { zoom: .75; } }
+@media screen and (max-width: 680px) { .page { zoom: .55; } }
+@media screen and (max-width: 500px) { .page { zoom: .42; } }
+
+/* ---- running header, section title, footer */
+.run { display: flex; justify-content: space-between; font-family: var(--head); text-transform: uppercase; letter-spacing: .14em;
+       font-size: 7.5pt; color: var(--muted); padding-bottom: 5px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+.run-l { color: var(--red); font-weight: 600; }
+h1.sec { font-family: var(--head); font-weight: 700; text-transform: uppercase; font-size: 30pt; line-height: 1; margin: 0 0 14px;
+         letter-spacing: .01em; color: var(--black); padding-bottom: 8px; border-bottom: 5px solid var(--red); }
+h1.sec .cont { font-size: 12pt; color: var(--muted); font-weight: 500; letter-spacing: .08em; }
+.pfoot { position: absolute; left: 0; right: 0; bottom: 0; height: .55in; display: flex; align-items: center; gap: 12px;
+         padding: 0 .6in; border-top: 3px solid var(--black); }
+.pno { background: var(--red); color: #fff; font-family: var(--head); font-weight: 600; font-size: 11pt; min-width: 28px; height: 28px;
+       display: inline-flex; align-items: center; justify-content: center; padding: 0 6px; }
+.pfoot-t { font-family: var(--head); text-transform: uppercase; letter-spacing: .14em; font-size: 7.5pt; color: var(--muted); }
+.page:nth-child(odd) .pfoot { flex-direction: row-reverse; }
+
+h2.sub { font-family: var(--head); font-weight: 600; text-transform: uppercase; font-size: 12.5pt; letter-spacing: .04em;
+         margin: 16px 0 7px; color: var(--black); }
+h2.sub::before { content: ""; display: inline-block; width: 10px; height: 10px; background: var(--red); margin-right: 7px; vertical-align: 1px; }
+h2.sub.big-sub { font-size: 15pt; margin-top: 4px; }
+h2.sub .det { font-family: var(--body); text-transform: none; letter-spacing: 0; font-weight: 400; font-size: 8.5pt; }
+.det { color: var(--muted); font-size: .92em; }
+.key { color: var(--muted); font-size: 7.5pt; margin: 6px 0 0; }
+.lede { font-size: 10pt; margin: 0 0 10px; }
+.nowrap { white-space: nowrap; }
+.conf { color: var(--red); font-weight: 700; margin-left: 1px; }
+.tag { font-size: 6.5pt; text-transform: uppercase; letter-spacing: .08em; background: var(--black); color: #fff; padding: 1px 4px; vertical-align: 1px; }
+
+/* ---- placeholders for what's still to be supplied */
+.ph { border: 1.5px dashed #c59aa2; background: #fdf6f7; color: var(--red-dark); padding: 7px 10px; font-size: 8.5pt; margin: 6px 0; border-radius: 4px; }
+.ph-inline { border: 1.2px dashed #c59aa2; background: #fdf6f7; color: var(--red-dark); padding: 0 6px; border-radius: 3px; font-size: 8pt; }
+
+/* ---- tables */
+.tbl { width: 100%; border-collapse: collapse; font-size: 8.5pt; font-variant-numeric: tabular-nums; }
+.tbl th { background: var(--black); color: #fff; font-family: var(--head); font-weight: 500; text-transform: uppercase; letter-spacing: .06em;
+          font-size: 7.5pt; text-align: left; padding: 4px 6px; white-space: nowrap; }
+.tbl td { padding: 3.5px 6px; border-bottom: 1px solid var(--line); vertical-align: top; white-space: nowrap; }
+.tbl td.det, .tbl td.wrap { white-space: normal; }
+.tbl tbody tr:nth-child(even) td { background: var(--zebra); }
+.tbl .num { text-align: right; }
+.tbl tr.tot td { font-weight: 700; border-top: 2px solid var(--black); background: #fff; }
+.tbl tr.cur td { background: var(--red-tint) !important; }
+.tbl td.big { font-family: var(--head); font-size: 12pt; font-weight: 600; color: var(--red); }
+.res { display: inline-block; width: 15px; font-weight: 700; }
+.res.w { color: #157a3b; } .res.l { color: #b3261e; }
+.sched td { padding-top: 5px; padding-bottom: 5px; }
+.sched tr.home td { background: var(--red-tint) !important; }
+.sched tbody tr:nth-child(even) td { background: #fff; }
+.roster td { font-size: 10pt; padding: 5px 8px; }
+.stats { font-size: 8pt; }
+.stats td, .stats th { padding-left: 4px; padding-right: 4px; }
+.mini { font-size: 7.5pt; margin: 6px 0 4px; }
+.mini th { font-size: 6.8pt; padding: 2px 4px; }
+.mini td { padding: 1.5px 4px; }
+.results td { padding: 1.5px 6px; }
+.yby td { padding: 2px 6px; font-size: 8pt; }
+.yby tr.champ td:first-child { color: var(--red); font-weight: 700; }
+
+/* ---- contents and facts */
+.toc { list-style: none; padding: 0; margin: 10px 0 24px; font-family: var(--head); font-size: 15pt; text-transform: uppercase; letter-spacing: .03em; }
+.toc li { display: flex; align-items: baseline; gap: 8px; padding: 5px 0; }
+.toc-dots { flex: 1; border-bottom: 2px dotted #b5b8be; transform: translateY(-4px); }
+.toc-n { color: var(--red); font-weight: 600; min-width: 28px; text-align: right; }
+.note-box { border-left: 5px solid var(--red); background: var(--zebra); padding: 10px 14px; font-size: 9pt; }
+.note-box p { margin: 0; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.facts { display: grid; grid-template-columns: auto 1fr; margin: 0; font-size: 9.5pt; }
+.facts dt { font-family: var(--head); text-transform: uppercase; letter-spacing: .06em; font-size: 8pt; color: var(--muted); padding: 5px 14px 5px 0; border-bottom: 1px solid var(--line); }
+.facts dd { margin: 0; padding: 4px 0; border-bottom: 1px solid var(--line); font-weight: 600; }
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.tiles.row { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); margin: 6px 0 10px; }
+.tile { background: var(--black); color: #fff; padding: 8px 10px; border-top: 4px solid var(--red); }
+.tile-v { display: block; font-family: var(--head); font-weight: 600; font-size: 19pt; line-height: 1.1; }
+.tile-k { display: block; font-size: 7pt; text-transform: uppercase; letter-spacing: .08em; color: #c9cbd0; line-height: 1.3; }
+.tile-k strong { color: #fff; text-transform: none; letter-spacing: 0; font-size: 8pt; }
+
+/* ---- player and coach profiles */
+.prof { display: grid; grid-template-columns: 1.15in 1fr; gap: 14px; padding: 10px 0 12px; border-bottom: 2px solid var(--black); }
+.prof:last-of-type { border-bottom: 0; }
+.prof-pic img, .pic-ph { width: 1.15in; height: 1.45in; object-fit: cover; display: block; border-top: 4px solid var(--red); }
+.pic-ph { background: var(--black); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.pic-ph span { font-family: var(--head); font-size: 40pt; font-weight: 700; line-height: 1; color: var(--red); }
+.pic-ph .coach-ini { font-size: 30pt; }
+.pic-ph small { font-size: 6.5pt; text-transform: uppercase; letter-spacing: .14em; color: #9a9da3; margin-top: 6px; }
+.prof-name { font-family: var(--head); font-weight: 700; text-transform: uppercase; font-size: 17pt; line-height: 1.05; margin: 0; }
+.prof-no { color: var(--red); margin-right: 4px; }
+.prof-meta { margin: 2px 0 5px; font-family: var(--head); text-transform: uppercase; letter-spacing: .08em; font-size: 8.5pt; color: var(--muted); }
+.prof-bio { margin: 4px 0; font-size: 9pt; }
+.highs { margin: 3px 0 0; font-size: 7.8pt; color: var(--ink); }
+.coach .tiles.row { margin: 8px 0; }
+.coach .tile-v { font-size: 16pt; }
+
+/* ---- season review */
+.review-photo { margin: 4px 0 6px; }
+.review-photo img { width: 100%; height: 1.9in; object-fit: cover; display: block; }
+.review-photo figcaption { font-size: 7pt; color: var(--muted); text-align: right; margin-top: 2px; }
+.honors { columns: 2; margin: 0; padding: 0 0 0 16px; font-size: 8.5pt; }
+.honors li { margin-bottom: 3px; break-inside: avoid; }
+
+/* ---- record book */
+.rec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 22px; }
+.rec h3 { font-family: var(--head); text-transform: uppercase; font-size: 10.5pt; letter-spacing: .04em; margin: 0 0 3px; padding-bottom: 2px; border-bottom: 2px solid var(--red); }
+.rec h3 .det { font-family: var(--body); text-transform: none; letter-spacing: 0; font-size: 7pt; font-weight: 400; }
+.rec-t { font-size: 8pt; }
+.rec-t td { padding: 2.5px 4px; }
+.rec-t .rk { width: 22px; color: var(--muted); white-space: nowrap; }
+.rec-t .rk .t { font-size: 6pt; margin-left: 1px; }
+.rec-t .val { width: 44px; font-family: var(--head); font-size: 11pt; font-weight: 600; color: var(--red); text-align: right; padding-right: 8px; }
+.rec-t td { white-space: normal; }
+.rec-t .det { font-size: 7pt; }
+.rec-t .det::before { content: " · "; }
+
+/* ---- championships and honors */
+.titles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 8px; }
+.title-col { background: var(--zebra); border-top: 5px solid var(--red); padding: 8px 10px; }
+.title-col h3 { font-family: var(--head); text-transform: uppercase; font-size: 10pt; margin: 0 0 5px; display: flex; justify-content: space-between; }
+.title-col .count { color: var(--red); font-size: 15pt; line-height: 1; }
+.title-col ul { list-style: none; margin: 0; padding: 0; columns: 2; font-size: 8pt; font-variant-numeric: tabular-nums; }
+.title-col:first-child ul, .title-col:nth-child(2) ul { columns: 1; }
+.hon-cols { columns: 3; column-gap: 18px; }
+.hon { break-inside: avoid; margin-bottom: 9px; }
+.hon h3 { font-family: var(--head); font-size: 10.5pt; margin: 0 0 2px; color: var(--red); border-bottom: 1px solid var(--line); }
+.hon ul { list-style: none; margin: 0; padding: 0; font-size: 8pt; }
+.hon li { line-height: 1.35; }
+
+/* ---- cover and back cover */
+.cover { display: flex; flex-direction: column; }
+.cover-top { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: .6in .7in .3in; text-align: center;
+             background: linear-gradient(180deg, #fff 0%, #fff 70%, #f1f1f3 100%); }
+.cover-logo { width: 6.2in; height: auto; margin-bottom: .3in; }
+.cover-school { font-family: var(--head); font-weight: 700; text-transform: uppercase; font-size: 54pt; line-height: .95; margin: 0; letter-spacing: .01em; color: var(--black); }
+.cover-sport { font-family: var(--head); font-weight: 500; text-transform: uppercase; font-size: 20pt; letter-spacing: .32em; margin: 8px 0 0; color: var(--red); }
+.cover-photo img { display: block; width: 100%; height: 3.4in; object-fit: cover; }
+.cover-band { position: relative; background: var(--black); color: #fff; padding: .45in .7in .55in; border-top: 14px solid var(--red); }
+.cover-band::before { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 2.6in; background: var(--red);
+                      clip-path: polygon(45% 0, 100% 0, 100% 100%, 0 100%); opacity: .95; }
+.cover-year { position: relative; font-family: var(--head); font-weight: 700; font-size: 84pt; line-height: .9; margin: 0; letter-spacing: -.01em; }
+.cover-title { position: relative; font-family: var(--head); font-weight: 600; text-transform: uppercase; font-size: 34pt; letter-spacing: .2em; margin: 6px 0 0; color: #fff; }
+.cover-sub { position: relative; font-size: 10pt; text-transform: uppercase; letter-spacing: .2em; color: #c9cbd0; margin: 14px 0 0; }
+.cover-band.with-photo .cover-year { font-size: 64pt; }
+.back { background: var(--black); color: #fff; display: flex; align-items: center; justify-content: center; text-align: center; border-top: 14px solid var(--red); border-bottom: 14px solid var(--red); }
+.back-logo { width: 5in; background: #fff; padding: .25in .35in; border-radius: 8px; margin-bottom: .35in; }
+.back .cover-school { color: #fff; font-size: 40pt; }
+.back-url { font-family: var(--head); font-size: 18pt; letter-spacing: .06em; margin: .5in 0 4px; color: #fff; }
+.back-note { color: #c9cbd0; margin: 0; font-size: 10pt; }

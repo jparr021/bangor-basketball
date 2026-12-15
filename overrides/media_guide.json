@@ -1,0 +1,17 @@
+{
+  "_help": "The parts of the media guide (/media-guide) that aren't in the stat sheets. Anything left empty shows in the guide as a dashed 'To add' box, and the build log lists what's still missing. facts: the Quick facts page. head_coach: leave empty to use this season's coach from season_history.csv. staff: one entry per coach, like {\"name\": \"Jane Doe\", \"role\": \"Assistant coach\"}. contacts: like {\"role\": \"Athletic director\", \"name\": \"...\", \"detail\": \"phone or email\"}. players: keyed by the player's name exactly as on the roster, each {\"bio\": \"A sentence or two.\"}. Headshots and the team photo go in overrides/photos.csv like the rest of the site. After changing this, rebuild (./build.sh), which also reprints the PDF.",
+  "facts": {
+    "school": "Bangor High School",
+    "location": "Bangor, Wisconsin",
+    "enrollment": "",
+    "conference": "Scenic Bluffs",
+    "division": "",
+    "gym": "",
+    "capacity": ""
+  },
+  "head_coach": "",
+  "coach_bio": "",
+  "staff": [],
+  "contacts": [],
+  "players": {}
+}

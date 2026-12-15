@@ -142,6 +142,22 @@ class BuiltSite(unittest.TestCase):
             self.assertIn(k, data)
         self.assertGreater(len(data["players"]), 100)
 
+    def test_media_guide(self):
+        """The media guide book is numbered pages, the contents points at pages that exist, and every player who
+        has played this season has a profile."""
+        with open(os.path.join(ROOT, "overrides", "current_season.json")) as f:
+            season = json.load(f)["season"]
+        book = read(f"media-guide/{season}.html")
+        ids = re.findall(r'<section id="p(\d+)" class="page', book)
+        self.assertEqual(ids, [str(i) for i in range(1, len(ids) + 1)])
+        landing = read("media-guide/index.html")
+        for n in re.findall(r'#p(\d+)"', landing):
+            self.assertIn(n, ids)
+        with open(os.path.join(ROOT, "data", "player_seasons.csv")) as f:
+            names = {r["name"] for r in csv.DictReader(f) if r["season"] == season}
+        for name in names:
+            self.assertIn(f"</span> {name}</h2>", book, name)
+
 
 if __name__ == "__main__":
     unittest.main()

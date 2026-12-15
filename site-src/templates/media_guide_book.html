@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ label }} Bangor Cardinals Boys Basketball Media Guide</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{{ site_url }}/media-guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ label }} Bangor Cardinals Boys Basketball Media Guide">
+<meta property="og:url" content="{{ site_url }}/media-guide">
+<meta property="og:image" content="{{ share_image }}">
+<meta property="og:image:alt" content="{{ share_alt }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="{{ root }}static/media-guide.css">
+<link rel="icon" href="{{ root }}static/img/favicon.ico" sizes="16x16 32x32 48x48">
+</head>
+<body class="mg" data-through="{{ through }}">
+{%- macro ph(what) %}<div class="ph"><strong>To add:</strong> {{ what }}</div>{% endmacro %}
+{%- macro rec(r) %}{% if r.result %}<span class="res {{ r.result | lower }}">{{ r.result }}</span> {{ r.bangor_score }}–{{ r.opp_score }}{% if r.ot %} ({{ (r.ot ~ 'OT') if r.ot | int > 1 else 'OT' }}){% endif %}{% endif %}{% endmacro %}
+{%- macro vs(g) %}{{ 'at' if g.site == 'away' else 'vs.' }} {{ g.opponent }}{% endmacro %}
+{%- macro head(p, title=None) %}
+<header class="run"><span class="run-l">Bangor Cardinals Boys Basketball</span><span class="run-r">{{ label }} Media Guide</span></header>
+<h1 class="sec">{{ title or p.section }}{% if p.cont %} <span class="cont">continued</span>{% endif %}</h1>
+{%- endmacro %}
+{%- macro foot(p) %}<footer class="pfoot"><span class="pno">{{ p.n }}</span><span class="pfoot-t">{{ p.section or '' }}</span></footer>{% endmacro %}
+{%- macro rec_entry(c, e) -%}
+<tr><td class="rk">{{ e.rank }}{% if e.tied %}<span class="t">T</span>{% endif %}</td><td class="val">{{ e.display }}</td>
+<td>{% if e.name %}<strong>{{ e.name }}</strong>{% endif %}
+<span class="det">{% if c.scope == 'team' and c.period == 'season' %}{{ e.season | replace('-', '–') }}{% if e.detail %} ({{ e.detail }}){% endif %}
+{%- elif c.period == 'game' %}{% if e.opponent %}{{ 'at' if e.site == 'away' else 'vs.' }} {{ e.opponent }}{% endif %}{% if e.date %}, {{ e.date | d }}{% elif e.season %}, {{ e.season | replace('-', '–') }}{% endif %}
+{%- else %}{{ (e.season or '') | replace('-', '–') }}{% if e.gp and c.stat in ('ppg',) %} ({{ e.gp }} G){% endif %}{% endif %}</span></td></tr>
+{%- endmacro %}
+
+{% for p in pages %}
+{% if p.kind == 'cover' %}
+<section id="p{{ p.n }}" class="page cover">
+  <div class="cover-top">
+    <img class="cover-logo" src="{{ root }}{{ logo }}" alt="Bangor Cardinals logo">
+    <p class="cover-school">Bangor Cardinals</p>
+    <p class="cover-sport">Boys Basketball</p>
+  </div>
+  {% if team_photo %}<div class="cover-photo"><img src="{{ root }}{{ team_photo.url }}" alt="The {{ label }} Bangor Cardinals"></div>{% endif %}
+  <div class="cover-band{% if team_photo %} with-photo{% endif %}">
+    <p class="cover-year">{{ label }}</p>
+    <p class="cover-title">Media Guide</p>
+    <p class="cover-sub">Bangor High School · Bangor, Wisconsin</p>
+  </div>
+</section>
+
+{% elif p.kind == 'contents' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p, 'Contents') }}
+  <ol class="toc">
+    {% for title, n in p.toc %}<li><span class="toc-t">{{ title }}</span><span class="toc-dots"></span><span class="toc-n">{{ n }}</span></li>{% endfor %}
+  </ol>
+  <div class="note-box">
+    <p><strong>About this guide.</strong> Statistics are through {% if through %}games of {{ through | d }}{% else %}the start of the season{% endif %}. Records, results and history come from the program's season stat sheets, the Bangor boys basketball record book and <em>Cardinals on the Court: A History of Bangor High School Boys Basketball</em>, compiled and edited by Joe Stekel. Season-by-season stats, box scores and every player's page are at <strong>{{ site_url | replace('https://', '') }}</strong>.</p>
+  </div>
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'facts' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  <div class="two">
+    <div>
+      <h2 class="sub">The school</h2>
+      <dl class="facts">
+        {% for k, v in p.quick %}<dt>{{ k }}</dt><dd>{% if v %}{{ v }}{% else %}<span class="ph-inline">To add</span>{% endif %}</dd>{% endfor %}
+      </dl>
+    </div>
+    <div>
+      <h2 class="sub">The program</h2>
+      <div class="tiles">
+        {% for v, k in p.program %}<div class="tile"><span class="tile-v">{{ v }}</span><span class="tile-k">{{ k }}</span></div>{% endfor %}
+      </div>
+      <h2 class="sub">Contacts</h2>
+      {% if p.contacts %}
+      <dl class="facts">{% for c in p.contacts %}<dt>{{ c.role }}</dt><dd><strong>{{ c.name }}</strong>{% if c.detail %}<br>{{ c.detail }}{% endif %}</dd>{% endfor %}</dl>
+      {% else %}{{ ph("athletic director, head coach and media contacts (name, phone or email)") }}{% endif %}
+    </div>
+  </div>
+  {% if p.returning %}
+  <h2 class="sub">Returning from {{ p.prev_label }}</h2>
+  <table class="tbl">
+    <thead><tr><th class="num">No.</th><th>Player</th><th>Class of</th><th class="num">G</th><th class="num">PPG</th><th class="num">RPG</th><th class="num">APG</th></tr></thead>
+    <tbody>{% for r in p.returning %}<tr><td class="num">{{ r.number }}</td><td><strong>{{ r.name }}</strong></td><td>{{ r.grad }}</td><td class="num">{{ r.gp }}</td><td class="num">{{ r.ppg }}</td><td class="num">{{ r.rpg }}</td><td class="num">{{ r.apg }}</td></tr>{% endfor %}</tbody>
+  </table>
+  <p class="key">{{ p.prev_label }} per-game averages.</p>
+  {% endif %}
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'schedule' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  <table class="tbl sched">
+    <thead><tr><th>Date</th><th>Opponent</th><th>Location</th><th>Result / time</th><th class="num">Series before</th></tr></thead>
+    <tbody>
+    {% for r in p.rows %}{% set g = r.g %}
+    <tr class="{{ 'home' if g.site == 'home' else '' }}">
+      <td class="nowrap">{{ g.date | d('long') | replace(', ' ~ g.date[:4], '') }}</td>
+      <td><strong>{{ vs(g) }}</strong>{% if g.conference == 'Y' %}<span class="conf">*</span>{% endif %}{% if g.event %}<br><span class="det">{{ g.event }}</span>{% endif %}</td>
+      <td class="det">{{ g.location }}</td>
+      <td class="nowrap">{% if g.result %}{{ rec(g) }}{% elif g.status == 'upcoming' %}{{ g.time or 'TBA' }}{% else %}<span class="det">—</span>{% endif %}</td>
+      <td class="num det">{{ r.series }}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="key"><span class="conf">*</span> Scenic Bluffs Conference game · home games shaded · Series before: Bangor's record against the opponent before that game{% if p.through %} · Results through {{ p.through | d }}{% endif %}</p>
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'roster' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  <table class="tbl roster">
+    <thead><tr><th class="num">No.</th><th>Name</th><th>Pos.</th><th>Ht.</th><th>Class</th></tr></thead>
+    <tbody>
+    {% for r in p.roster %}<tr><td class="num big">{{ r.number }}</td><td><strong>{{ r.name }}</strong></td><td>{{ r.pos or '—' }}</td><td>{{ r.ht or '—' }}</td><td>{{ r.cls_name or r.cls }}</td></tr>{% endfor %}
+    </tbody>
+  </table>
+  {% if not p.roster | selectattr('pos') | list | length == p.roster | length %}<p class="key">A dash: position or height not on the preseason roster.</p>{% endif %}
+  {% if p.stats %}
+  <h2 class="sub">{{ label }} statistics{% if p.through %} <span class="det">through {{ p.through | d }}</span>{% endif %}</h2>
+  {% set keys = [('gp','G'),('pts','PTS'),('ppg','PPG'),('reb','REB'),('rpg','RPG'),('ast','AST'),('stl','STL'),('blk','BLK'),('to','TO'),('fg_pct','FG%'),('tp_pct','3P%'),('ft_pct','FT%')] %}
+  <table class="tbl stats">
+    <thead><tr><th class="num">No.</th><th>Player</th>{% for k, h in keys %}<th class="num">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for r in p.stats %}<tr><td class="num">{{ r.number }}</td><td>{{ r.name }}</td>{% for k, h in keys %}<td class="num">{{ r[k] }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table>
+  {% endif %}
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'profiles' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  {% set keys = [('gp','G'),('pts','PTS'),('ppg','PPG'),('reb','REB'),('rpg','RPG'),('ast','AST'),('stl','STL'),('blk','BLK'),('fg_pct','FG%'),('tp_pct','3P%'),('ft_pct','FT%')] %}
+  {% for pl in p.players %}
+  <article class="prof">
+    <div class="prof-pic">{% if pl.photo %}<img src="{{ root }}{{ pl.photo.url }}" alt="{{ pl.name }}">{% else %}<div class="pic-ph"><span>{{ pl.number }}</span><small>Headshot</small></div>{% endif %}</div>
+    <div class="prof-main">
+      <h2 class="prof-name"><span class="prof-no">{{ pl.number }}</span> {{ pl.name }}</h2>
+      <p class="prof-meta">{{ [pl.pos, pl.ht, pl.cls_name, ('Class of ' ~ pl.grad) if pl.grad else ''] | select | join(' · ') }}</p>
+      {% if pl.bio %}<p class="prof-bio">{{ pl.bio }}</p>{% else %}{{ ph("a sentence or two about " ~ pl.name.split()[0] ~ " (role, strengths, last season, other sports)") }}{% endif %}
+      {% if pl.rows %}
+      <table class="tbl mini">
+        <thead><tr><th>Season</th>{% for k, h in keys %}<th class="num">{{ h }}</th>{% endfor %}</tr></thead>
+        <tbody>
+        {% for r in pl.rows %}<tr{% if r.current %} class="cur"{% endif %}><td>{{ r.season }}{% if r.current %}*{% endif %}</td>{% for k, h in keys %}<td class="num">{{ r[k] }}</td>{% endfor %}</tr>{% endfor %}
+        {% if pl.career %}<tr class="tot"><td>Career</td>{% for k, h in keys %}<td class="num">{{ pl.career[k] }}</td>{% endfor %}</tr>{% endif %}
+        </tbody>
+      </table>
+      {% else %}<p class="det">First varsity season.</p>{% endif %}
+      {% if pl.highs %}<p class="highs"><strong>Career highs:</strong> {% for h in pl.highs %}{{ h.value }} {{ h.label }} ({{ h.vs }}){{ '; ' if not loop.last }}{% endfor %}</p>{% endif %}
+      {% if pl.honors %}<p class="highs"><strong>Honors:</strong> {% for h in pl.honors %}{{ h.honor }} ({{ h.season | replace('-', '–') }}){{ '; ' if not loop.last }}{% endfor %}</p>{% endif %}
+    </div>
+  </article>
+  {% endfor %}
+  <p class="key">* {{ label }}, through {{ through | d if through else 'the start of the season' }}.</p>
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'coach' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  {% set c = p.coach %}
+  {% if c %}
+  <article class="prof coach">
+    <div class="prof-pic"><div class="pic-ph"><span class="coach-ini">{{ c.name.split()[0][0] }}{{ c.name.split()[-1][0] }}</span><small>Headshot</small></div></div>
+    <div class="prof-main">
+      <h2 class="prof-name">{{ c.name }}</h2>
+      <p class="prof-meta">Head coach · {{ p.nth }} season at Bangor</p>
+      <div class="tiles row">
+        <div class="tile"><span class="tile-v">{{ c.w }}–{{ c.l }}{% if c.t %}–{{ c.t }}{% endif %}</span><span class="tile-k">Record at Bangor</span></div>
+        <div class="tile"><span class="tile-v">{{ c.pct }}</span><span class="tile-k">Winning pct.</span></div>
+        <div class="tile"><span class="tile-v">{{ c.titles }}</span><span class="tile-k">Conference titles</span></div>
+        <div class="tile"><span class="tile-v">{{ c.regional }}</span><span class="tile-k">Regional titles</span></div>
+      </div>
+      {% if p.coach_bio %}{% for para in p.coach_bio.split('\n') if para.strip() %}<p class="prof-bio">{{ para }}</p>{% endfor %}{% else %}{{ ph("the head coach's bio: background, playing career, years coaching, family") }}{% endif %}
+    </div>
+  </article>
+  <h2 class="sub">Year by year under Coach {{ c.name.split()[-1] }}</h2>
+  <table class="tbl">
+    <thead><tr><th>Season</th><th class="num">W–L</th><th class="num">Pct.</th><th>Notes</th></tr></thead>
+    <tbody>{% for s in p.d.seasons %}<tr{% if s.season == season %} class="cur"{% endif %}><td>{{ s.season | replace('-', '–') }}</td><td class="num">{{ s.w }}–{{ s.l }}</td><td class="num">{{ s.pct_txt }}</td><td class="det">{{ s.notes }}{% if s.season == season and through %}Through {{ through | d }}{% endif %}</td></tr>{% endfor %}</tbody>
+  </table>
+  {% endif %}
+  <h2 class="sub">Coaching staff</h2>
+  {% if p.staff %}
+  <dl class="facts">{% for s in p.staff %}<dt>{{ s.role }}</dt><dd><strong>{{ s.name }}</strong>{% if s.note %} · {{ s.note }}{% endif %}</dd>{% endfor %}</dl>
+  {% else %}{{ ph("assistant and JV coaches, team managers, statisticians") }}{% endif %}
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'review' %}
+{% set r = p.r %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  <div class="tiles row">
+    <div class="tile"><span class="tile-v">{{ r.s.w }}–{{ r.s.l }}</span><span class="tile-k">Overall</span></div>
+    {% if r.conf %}<div class="tile"><span class="tile-v">{{ r.conf }}</span><span class="tile-k">Conference</span></div>{% endif %}
+    <div class="tile"><span class="tile-v">{{ r.home.w }}–{{ r.home.l }}</span><span class="tile-k">Home</span></div>
+    <div class="tile"><span class="tile-v">{{ r.away.w }}–{{ r.away.l }}</span><span class="tile-k">Away / neutral</span></div>
+    <div class="tile"><span class="tile-v">{{ r.s.ppg }}</span><span class="tile-k">Points per game</span></div>
+    <div class="tile"><span class="tile-v">{{ r.s.oppg }}</span><span class="tile-k">Allowed per game</span></div>
+  </div>
+  {% if r.photo %}<figure class="review-photo"><img src="{{ root }}{{ r.photo.url }}" alt="The {{ r.label }} Bangor Cardinals">{% if r.photo.credit %}<figcaption>Photo: {{ r.photo.credit }}</figcaption>{% endif %}</figure>{% endif %}
+  <h2 class="sub">Results</h2>
+  <table class="tbl results">
+    <thead><tr><th>Date</th><th>Opponent</th><th>Result</th><th class="num">Record</th></tr></thead>
+    <tbody>{% for g in r.games %}<tr><td class="nowrap">{{ g.date | d }}</td><td>{{ vs(g) }}{% if g.conference == 'Y' %}<span class="conf">*</span>{% endif %}{% if g.game_type == 'playoff' %} <span class="tag">Playoff</span>{% endif %}</td><td class="nowrap">{{ rec(g) }}</td><td class="num">{{ g.mg_record }}</td></tr>{% endfor %}</tbody>
+  </table>
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'review_stats' %}
+{% set r = p.r %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  <h2 class="sub">Team leaders</h2>
+  <div class="tiles row">{% for l in r.leaders %}<div class="tile"><span class="tile-v">{{ l.avg }}</span><span class="tile-k">{{ l.label }} per game<br><strong>{{ l.name }}</strong> ({{ l.value }})</span></div>{% endfor %}</div>
+  <h2 class="sub">Player statistics</h2>
+  {% set keys = [('gp','G'),('pts','PTS'),('ppg','PPG'),('reb','REB'),('rpg','RPG'),('ast','AST'),('apg','APG'),('stl','STL'),('blk','BLK'),('to','TO'),('fg_pct','FG%'),('tpm','3PM'),('tp_pct','3P%'),('ft_pct','FT%')] %}
+  <table class="tbl stats">
+    <thead><tr><th class="num">No.</th><th>Player</th>{% for k, h in keys %}<th class="num">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for pl in r.players %}<tr><td class="num">{{ pl.number }}</td><td>{{ pl.name }}</td>{% for k, h in keys %}<td class="num">{{ pl[k] }}</td>{% endfor %}</tr>{% endfor %}
+    <tr class="tot"><td></td><td>Team</td>{% for k, h in keys %}<td class="num">{{ r.team[k] }}</td>{% endfor %}</tr></tbody>
+  </table>
+  <h2 class="sub">Honors</h2>
+  {% if r.honors %}
+  <ul class="honors">{% for h in r.honors %}<li><strong>{{ h.name }}</strong> · {{ h.honor }}{% if h.note %} <span class="det">({{ h.note }})</span>{% endif %}</li>{% endfor %}</ul>
+  {% else %}{{ ph("the " ~ r.label ~ " All-Conference picks and team awards (they go in overrides/honors.csv and show on the site too)") }}{% endif %}
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'series' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  <p class="lede">Bangor's all-time record against every team on the {{ label }} schedule, conference opponents first. Records include every game with a known result.</p>
+  <table class="tbl">
+    <thead><tr><th>Opponent</th><th class="num">W–L</th><th class="num">Pct.</th><th>First</th><th>Last meeting</th><th>Streak</th></tr></thead>
+    <tbody>{% for s in p.series %}<tr><td><strong>{{ s.name }}</strong>{% if s.conf %}<span class="conf">*</span>{% endif %}</td><td class="num">{{ s.w }}–{{ s.l }}</td><td class="num">{{ s.pct }}</td><td>{{ s.first }}</td>
+    <td class="nowrap">{% if s.last %}{{ rec(s.last) }}, {{ (s.last.date | d) if s.last.date else s.last.season | replace('-', '–') }}{% else %}<span class="det">First meeting</span>{% endif %}</td>
+    <td>{% if s.streak %}{{ 'Won' if s.streak[0] == 'W' else 'Lost' }} {{ s.streak[1:] }}{% endif %}</td></tr>{% endfor %}</tbody>
+  </table>
+  <p class="key"><span class="conf">*</span> Conference opponent</p>
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'records' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p, p.section) }}
+  <h2 class="sub big-sub">{{ p.title }}</h2>
+  <div class="rec-grid">
+    {% for c in p.cats %}
+    <div class="rec">
+      <h3>{{ c.title }}{% if c.note %} <span class="det">{{ c.note }}</span>{% endif %}</h3>
+      <table class="tbl rec-t"><tbody>{% for e in c.entries %}{{ rec_entry(c, e) }}{% endfor %}</tbody></table>
+    </div>
+    {% endfor %}
+  </div>
+  <p class="key">Top five in each category, from the stat sheets and the printed record book. The full top 10 in every category is at {{ site_url | replace('https://', '') }}/records.</p>
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'titles' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  {% if p.titles %}<div class="titles">
+    {% for k, title in [('state', 'State tournament'), ('sectional', 'Sectional champions'), ('regional', 'Regional champions'), ('conf', 'Conference champions')] %}
+    <div class="title-col"><h3>{{ title }} <span class="count">{{ p.titles[k] | length }}</span></h3>
+      <ul>{% for s in p.titles[k] %}<li>{{ s }}</li>{% endfor %}</ul></div>
+    {% endfor %}
+  </div>{% endif %}
+  <h2 class="sub">Postseason highlights{% if p.cont %} <span class="det">continued</span>{% endif %}</h2>
+  <table class="tbl">
+    <thead><tr><th>Season</th><th class="num">W–L</th><th>Coach</th><th>Finish</th></tr></thead>
+    <tbody>{% for r in p.post %}<tr><td>{{ r.label }}</td><td class="num">{{ r.rec }}</td><td>{{ r.coach }}</td><td class="det">{{ r.notes }}</td></tr>{% endfor %}</tbody>
+  </table>
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'yby' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  <table class="tbl yby">
+    <thead><tr><th>Season</th><th class="num">W–L</th><th class="num">Pct.</th><th>Coach</th><th>Notes</th></tr></thead>
+    <tbody>{% for r in p.rows %}<tr class="{{ 'champ' if 'hampion' in r.notes else '' }}{{ ' cur' if r.current else '' }}"><td>{{ r.label }}</td><td class="num">{{ r.rec }}</td><td class="num">{{ r.pct }}</td><td>{{ r.coach }}</td><td class="det">{{ r.notes }}{% if r.current and through %}Through {{ through | d }}{% endif %}</td></tr>{% endfor %}</tbody>
+  </table>
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'coaches' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  <table class="tbl">
+    <thead><tr><th>Coach</th><th>Seasons</th><th class="num">Yrs.</th><th class="num">W–L</th><th class="num">Pct.</th><th class="num">Conf. titles</th><th class="num">State trips</th></tr></thead>
+    <tbody>{% for c in p.coaches %}<tr{% if c.name == coach_name %} class="cur"{% endif %}><td><strong>{{ c.name }}</strong></td><td>{{ c.span }}</td><td class="num">{{ c.seasons | length }}</td><td class="num">{{ c.rec }}</td><td class="num">{{ c.pct }}</td><td class="num">{{ c.titles or '' }}</td><td class="num">{{ c.state or '' }}</td></tr>{% endfor %}</tbody>
+  </table>
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'honors' %}
+<section id="p{{ p.n }}" class="page">
+  <div class="body">
+  {{ head(p) }}
+  <div class="hon-cols">
+  {% for s in p.seasons %}
+    <div class="hon"><h3>{{ s.label }}</h3><ul>{% for h in s.list %}<li><strong>{{ h.name }}</strong> <span class="det">{{ h.honor | replace('All-Conference ', '') }}</span></li>{% endfor %}</ul></div>
+  {% endfor %}
+  </div>
+  </div>
+  {{ foot(p) }}
+</section>
+
+{% elif p.kind == 'back' %}
+<section id="p{{ p.n }}" class="page back">
+  <div class="back-inner">
+    <img class="back-logo" src="{{ root }}{{ logo }}" alt="">
+    <p class="cover-school">Bangor Cardinals</p>
+    <p class="cover-sport">Boys Basketball · Since {{ facts.first }}</p>
+    <p class="back-url">{{ site_url | replace('https://', '') }}</p>
+    <p class="back-note">Every season, box score, player and record, online.</p>
+  </div>
+</section>
+{% endif %}
+{% endfor %}
+<script>
+// On screen only: outline any page whose content runs past its bottom edge, so a layout problem is easy to spot.
+document.querySelectorAll(".page .body").forEach(function (b) {
+  if (b.scrollHeight > b.clientHeight + 2 || b.scrollWidth > b.clientWidth + 2) { b.closest(".page").classList.add("overflow"); console.warn("media guide: page overflows", b.closest(".page")); }
+});
+</script>
+</body>
+</html>

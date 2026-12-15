@@ -646,3 +646,9 @@ button.btn-solid:disabled { opacity: .6; cursor: wait; }
 .pre-first { margin: 0 0 14px; line-height: 1.4; }
 .pre-first a strong { font-family: var(--head); font-weight: 600; font-size: 1.15rem; text-transform: uppercase; color: var(--ink); }
 .pre-notes { margin: -4px 0 6px; }
+
+/* ---- media guide landing page (the book itself has its own stylesheet, media-guide.css) */
+.mg-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 8px; }
+.mg-toc { margin: 0; padding-left: 22px; }
+.mg-toc li { padding: 4px 0; border-bottom: 1px solid var(--line); }
+.mg-toc li span { float: right; font-size: .85rem; }

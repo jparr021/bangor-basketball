@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% set section = 'media-guide' %}
+{% block title %}{{ label }} Media Guide · Bangor Cardinals Boys Basketball{% endblock %}
+{% block description %}The {{ label }} Bangor Cardinals boys basketball media guide: schedule, roster, player profiles, last season in review, the record book and program history. Read it online or download the PDF.{% endblock %}
+{% block content %}
+<div class="wrap page-head">
+  <p class="eyebrow">{{ label }} season</p>
+  <h1>Media guide</h1>
+  <p class="muted">The {{ label }} Cardinals in {{ n_pages }} pages: schedule, roster, player profiles, last season in review, the record book and program history. For press, broadcasters, opposing coaches and fans.</p>
+  <p class="mg-actions">
+    {% if pdf %}<a class="btn big live" href="{{ pdf_name }}" download>Download the PDF</a>{% endif %}
+    <a class="btn big" href="{{ season }}.html">Read it online</a>
+  </p>
+  {% if pdf %}<p class="muted small">PDF: {{ pdf.pages }} pages, {{ pdf.size }}{% if pdf.through %}, with stats through {{ pdf.through | d }}{% endif %}.{% if through and pdf.through and through > pdf.through %} The online version has the newer games.{% endif %}</p>
+  {% else %}<p class="muted small">The PDF is on its way. Until then, the online version prints well: open it and use your browser's Print, or Save as PDF.</p>{% endif %}
+</div>
+<div class="wrap">
+  <section class="card narrow">
+    <h2>What's inside</h2>
+    <ol class="mg-toc">
+      {% for title, n in toc %}<li><a href="{{ season }}.html#p{{ n }}">{{ title }}</a><span class="muted">page {{ n }}</span></li>{% endfor %}
+    </ol>
+    {% if through %}<p class="muted small">Stats and results through {{ through | d }}. The guide is rebuilt with the rest of the site after every game.</p>{% endif %}
+  </section>
+</div>
+{% endblock %}

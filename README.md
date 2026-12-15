@@ -37,6 +37,7 @@ A static website with Bangor High School (WI) boys basketball history: every sea
 | `career_totals.csv` | Official career totals where the stat sheets are incomplete. |
 | `game_film.csv` | YouTube film for each game (filled by the film matcher, editable by hand). |
 | `site.json` | The corrections form link for the footer (see *Corrections form*). |
+| `media_guide.json` + `media_guide/` | The media guide's hand-written parts (quick facts, contacts, coaching staff, the coach's bio, player bios), and the guide's printed PDF (see *Media guide*). |
 | `news_stories.csv` | Local news stories linked to games and players (filled by the story finder, editable by hand). |
 | `admin_log.jsonl` | The admin page's change list, one line per change, used for its *Recent changes* and Undo (see *Admin page*). Don't edit it by hand. |
 
@@ -115,6 +116,13 @@ Only add photos you have permission to share (your own, the school's, or with th
 
 ## Help fill in the gaps
 `/history/gaps` (linked from the History page and in search) shows what the site has for every season: results, box scores, player stats, a roster and film. Seasons with everything are marked complete. A "Most wanted" list shows title and tournament teams whose results are still missing, and the page explains what kinds of old material help. It's all worked out from the data each build, so adding a season's results, rosters or clippings updates it automatically. Its "Share something" buttons appear once the corrections form is set up (see *Corrections form*).
+
+## Media guide
+`/media-guide` is the season's media guide: a 26-page book (cover, contents, quick facts, schedule, roster, player profiles, coaching staff, last season in review, series history with this year's opponents, the record book's top fives, championships, year by year, head coaches, All-Conference honors) and a page offering it as a PDF or to read online (`/media-guide/<season>`). It's made by `scripts/sitegen/media_guide.py` with `media_guide_book.html` and `static/media-guide.css`, from the same data as the rest of the site, for whatever season `current_season.json` names.
+
+What the data doesn't have comes from `overrides/media_guide.json` (its `_help` line says how to fill it in). Until a piece is filled in, the guide shows a dashed **To add** box in its place, and the build log lists what's missing. Headshots and the team photo come from `photos.csv`, like the rest of the site.
+
+The PDF is printed by `scripts/media_guide_pdf.py` with Google Chrome, as part of `./build.sh` on a computer. It's reprinted only when the guide changed, saved in `overrides/media_guide/` and committed with the data; the live site serves that copy (Vercel's build has no Chrome, so it can't print one). The pages are laid out in Python so the contents can give page numbers; open the online version to check a layout change: a page whose content runs past its bottom edge gets a red outline, and the PDF script warns when the page counts don't match.
 
 ## Game film
 **Automatic:** every 3 hours, GitHub checks the YouTube channel for new videos (`.github/workflows/film.yml`). It matches them to games by the date and opponent in the title, for example *Bangor vs Necedah - February 10, 2026*, and republishes the site. It only adds film and never removes any. To check right away: GitHub → Actions → *Add new YouTube game film* → **Run workflow**.

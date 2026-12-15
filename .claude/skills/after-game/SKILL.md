@@ -70,5 +70,7 @@ Follow `overrides/game_stories/STYLE.md` exactly (the model story is
   `data/player_games.csv` that the game's rows are there with the right names and classes, that
   `data/conversion_warnings.txt` has nothing new for the season, and the game page in `site/` shows
   both box scores and the half scores.
+- The build also reprints the media guide PDF (`overrides/media_guide/`) when the game changed it; commit it
+  with the rest.
 - Commit the data and overrides (the story only once approved) with a message naming the game, and
   push only when the user says to (pushing redeploys the live site).

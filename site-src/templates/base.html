@@ -41,7 +41,8 @@
         {% set here = section | default('') %}
         {% for key, label, path, show in [('seasons', 'Seasons', 'seasons/index.html', true), ('players', 'Players', 'players/index.html', true),
              ('records', 'Record Book', 'records/index.html', true), ('history', 'History', 'history/index.html', true),
-             ('opponents', 'Opponents', 'opponents/index.html', true), ('film', 'Film', 'film/index.html', has_film)] if show %}
+             ('opponents', 'Opponents', 'opponents/index.html', true), ('film', 'Film', 'film/index.html', has_film),
+             ('media-guide', 'Media Guide', 'media-guide/index.html', true)] if show %}
         <a href="{{ root }}{{ path }}"{% if here == key %} class="on" aria-current="page"{% endif %}>{{ label }}</a>
         {% endfor %}
       </nav>

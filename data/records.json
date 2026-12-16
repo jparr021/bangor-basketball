@@ -3328,6 +3328,16 @@
     },
     {
      "value": 5,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "date": "2026-12-14",
+     "opponent": "Melrose-Mindoro",
+     "site": "away",
+     "season": "2026-27",
+     "game_id": "2026-27-05"
+    },
+    {
+     "value": 5,
      "name": "Brad Skaer",
      "player": "brad-skaer",
      "date": "2002-01-21",
@@ -8487,11 +8497,11 @@
      "gp": 48
     },
     {
-     "value": 118,
+     "value": 119,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 56
+     "gp": 57
     },
     {
      "value": 114,
@@ -8647,7 +8657,7 @@
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 56
+     "gp": 57
     },
     {
      "value": 65,
@@ -9046,18 +9056,18 @@
      "gp": 43
     },
     {
+     "value": 185,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 57
+    },
+    {
      "value": 179,
      "name": "Merlin Jones",
      "player": "merlin-jones",
      "season": "1989-90 to 1991-92",
      "gp": 64
-    },
-    {
-     "value": 179,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 56
     },
     {
      "value": 174,
@@ -9365,18 +9375,18 @@
      "gp": 57
     },
     {
+     "value": 45,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 57
+    },
+    {
      "value": 41,
      "name": "Nolan Michek",
      "player": "nolan-michek",
      "season": "2021-22 to 2023-24",
      "gp": 52
-    },
-    {
-     "value": 40,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 56
     },
     {
      "value": 38,
@@ -9432,7 +9442,7 @@
      "name": "Sawyer Jacobson",
      "player": "sawyer-jacobson",
      "season": "2024-25 to 2026-27",
-     "gp": 31
+     "gp": 32
     },
     {
      "value": 28,
@@ -9549,18 +9559,18 @@
      "gp": 52
     },
     {
+     "value": 123,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 57
+    },
+    {
      "value": 119,
      "name": "Mathieu Oesterle",
      "player": "mathieu-oesterle",
      "season": "2018-19 to 2021-22",
      "gp": 88
-    },
-    {
-     "value": 115,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 56
     },
     {
      "value": 110,
@@ -9605,6 +9615,13 @@
      "gp": 43
     },
     {
+     "value": 94,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "season": "2024-25 to 2026-27",
+     "gp": 32
+    },
+    {
      "value": 93,
      "name": "Justin Peterson",
      "player": "justin-peterson",
@@ -9617,13 +9634,6 @@
      "player": "jaymeson-freit",
      "season": "2017-18 to 2018-19",
      "gp": 48
-    },
-    {
-     "value": 92,
-     "name": "Sawyer Jacobson",
-     "player": "sawyer-jacobson",
-     "season": "2024-25 to 2026-27",
-     "gp": 31
     }
    ],
    "ftm": [
@@ -10326,20 +10336,20 @@
      "detail": "126-269"
     },
     {
+     "value": 0.467172,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 57,
+     "detail": "185-396"
+    },
+    {
      "value": 0.466179,
      "name": "Brody Edwards",
      "player": "brody-edwards",
      "season": "2024-25 to 2025-26",
      "gp": 51,
      "detail": "255-547"
-    },
-    {
-     "value": 0.466146,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 56,
-     "detail": "179-384"
     },
     {
      "value": 0.463785,
@@ -10432,6 +10442,14 @@
      "detail": "95-259"
     },
     {
+     "value": 0.365854,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 57,
+     "detail": "45-123"
+    },
+    {
      "value": 0.359173,
      "name": "Tanner Jones",
      "player": "tanner-jones",
@@ -10446,14 +10464,6 @@
      "season": "1989-90 to 1991-92",
      "gp": 62,
      "detail": "70-200"
-    },
-    {
-     "value": 0.347826,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 56,
-     "detail": "40-115"
     },
     {
      "value": 0.343137,
@@ -10472,14 +10482,6 @@
      "detail": "31-92"
     },
     {
-     "value": 0.326087,
-     "name": "Sawyer Jacobson",
-     "player": "sawyer-jacobson",
-     "season": "2024-25 to 2026-27",
-     "gp": 31,
-     "detail": "30-92"
-    },
-    {
      "value": 0.32,
      "name": "Andrew Piske",
      "player": "andrew-piske",
@@ -10494,6 +10496,14 @@
      "season": "2018-19 to 2021-22",
      "gp": 88,
      "detail": "38-119"
+    },
+    {
+     "value": 0.319149,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "season": "2024-25 to 2026-27",
+     "gp": 32,
+     "detail": "30-94"
     },
     {
      "value": 0.316327,
@@ -12354,6 +12364,14 @@
      "site": "home",
      "season": "2026-27",
      "game_id": "2026-27-02"
+    },
+    {
+     "value": 10,
+     "date": "2026-12-14",
+     "opponent": "Melrose-Mindoro",
+     "site": "away",
+     "season": "2026-27",
+     "game_id": "2026-27-05"
     }
    ],
    "tpa": [
@@ -12380,6 +12398,14 @@
      "site": "home",
      "season": "2026-27",
      "game_id": "2026-27-04"
+    },
+    {
+     "value": 35,
+     "date": "2026-12-14",
+     "opponent": "Melrose-Mindoro",
+     "site": "away",
+     "season": "2026-27",
+     "game_id": "2026-27-05"
     },
     {
      "value": 34,
@@ -14802,14 +14828,14 @@
      "detail": "0-0"
     },
     {
+     "value": 47,
+     "season": "2026-27",
+     "detail": "1-4"
+    },
+    {
      "value": 45,
      "season": "1989-90",
      "detail": "0-0"
-    },
-    {
-     "value": 37,
-     "season": "2026-27",
-     "detail": "1-3"
     },
     {
      "value": 32,
@@ -14924,6 +14950,11 @@
      "detail": "0-0"
     },
     {
+     "value": 157,
+     "season": "2026-27",
+     "detail": "1-4"
+    },
+    {
      "value": 154,
      "season": "1989-90",
      "detail": "0-0"
@@ -14937,11 +14968,6 @@
      "value": 130,
      "season": "1987-88",
      "detail": "0-0"
-    },
-    {
-     "value": 122,
-     "season": "2026-27",
-     "detail": "1-3"
     },
     {
      "value": 115,
@@ -15658,7 +15684,7 @@
     {
      "value": 4,
      "season": "2026-27",
-     "detail": "1-3"
+     "detail": "1-4"
     }
    ],
    "fg_pct": [

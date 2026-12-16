@@ -49,5 +49,6 @@ Length: 300–500 words, not counting Top Performers.
 - **No quote is published until Coach has approved it** (see Quote above).
 - **Every number must match** the Hudl report and the sheet. Where they differ (Hudl counts team
   rebounds the sheet doesn't), go with the Hudl team stats for team totals and say so to the user.
+- Games are two 18-minute halves. Never mention quarters, in the story or in a drafted quote.
 - Spell names as the sheet and Hudl do; title-case names Hudl writes in capitals.
 - Nothing goes live until the user has read the draft and said to publish it.

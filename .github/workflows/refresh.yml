@@ -22,13 +22,13 @@ jobs:
       - name: Trigger Vercel rebuild
         env:
           HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
-          SITE: ${{ vars.SITE_URL || 'https://bangor-basketball.vercel.app' }}
+          SITE: ${{ vars.SITE_URL || 'https://www.bangorboysbasketball.com' }}
           GAME_NIGHT: ${{ github.event.schedule == '5,25,45 1-5 * 11,12,1,2,3 *' }}
         run: |
           if [ -z "$HOOK" ]; then echo "VERCEL_DEPLOY_HOOK secret is not set yet"; exit 0; fi
           if [ "$GAME_NIGHT" = "true" ]; then
             today=$(TZ=America/Chicago date +%F)
-            if ! curl -fsS "$SITE/game-days.json" | grep -q "\"$today\""; then
+            if ! curl -fsSL "$SITE/game-days.json" | grep -q "\"$today\""; then
               echo "No game on $today; skipping the game-night refresh."
               exit 0
             fi

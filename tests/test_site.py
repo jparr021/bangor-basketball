@@ -74,7 +74,7 @@ class BuiltSite(unittest.TestCase):
     def test_unlisted_pages_stay_out_of_the_sitemap(self):
         sm = read("sitemap.xml")
         for p in ("/admin", "/sheet-check", "/404"):
-            self.assertNotIn(f"vercel.app{p}<", sm)
+            self.assertNotIn(f"{p}</loc>", sm)
         self.assertIn("Disallow: /admin", read("robots.txt"))
         for p in ("admin/index.html", "sheet-check.html"):
             self.assertIn('content="noindex', read(p))

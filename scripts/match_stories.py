@@ -28,7 +28,7 @@ STORIES = os.path.join(ROOT, "overrides", "news_stories.csv")
 REVIEW = os.path.join(ROOT, "data", "stories_review.csv")
 FIELDS = ["published", "outlet", "kind", "title", "url", "access", "game_date", "opponent", "player", "matched_by"]
 REVIEW_FIELDS = ["published", "outlet", "kind", "title", "url", "reason", "candidates"]
-UA = "bangor-bb-site-builder (+https://bangor-basketball.vercel.app)"
+UA = "bangor-bb-site-builder (+https://www.bangorboysbasketball.com)"
 
 SOURCES = [  # (outlet name, site, search words, access)
     ("WKBT News 8", "www.news8000.com", "bangor", "free"),

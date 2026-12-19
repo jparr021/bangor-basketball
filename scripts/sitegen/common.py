@@ -22,10 +22,10 @@ PLAYER_ALIASES = {"Konnor Kaiser": "Connor Kaiser"}
 
 # The site's public address, used for share previews, canonical links and the sitemap.
 # On Vercel this comes from the project's production domain automatically: the
-# *.vercel.app address today, and a custom domain as soon as one is added. SITE_URL overrides it.
+# custom domain (www.bangorboysbasketball.com) once it is the primary domain. SITE_URL overrides it.
 _vercel_host = os.environ.get("VERCEL_PROJECT_PRODUCTION_URL", "").strip()
 SITE_URL = (os.environ.get("SITE_URL") or (f"https://{_vercel_host}" if _vercel_host
-                                           else "https://bangor-basketball.vercel.app")).rstrip("/")
+                                           else "https://www.bangorboysbasketball.com")).rstrip("/")
 # Clean links (/players/hayden-massman instead of players/hayden-massman.html) when building on
 # Vercel, which serves them (vercel.json cleanUrls). Local builds keep .html links so the files
 # open straight from disk. Set CLEAN_URLS=1 to force clean links.

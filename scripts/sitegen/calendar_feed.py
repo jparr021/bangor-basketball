@@ -4,6 +4,9 @@ from sitegen.stats import *  # noqa: F401,F403  (everything defined before this 
 
 CAL_FILE = "schedule.ics"
 CAL_HOST = re.sub(r"^https?://", "", SITE_URL)
+# Event IDs keep the site's first address so they never change when the address does:
+# calendars that imported the schedule would otherwise show each game twice after re-importing.
+UID_HOST = "bangor-basketball.vercel.app"
 _VTIMEZONE = """BEGIN:VTIMEZONE
 TZID:America/Chicago
 BEGIN:DAYLIGHT
@@ -67,7 +70,7 @@ def calendar_feed(season):
             desc.append(f"Watch live: {g['stream_url']}")
         desc.append(f"Game page: {url}")
         tm = re.match(r"(\d{1,2}):(\d{2})\s*(AM|PM)?", g["time"] or "", re.I)
-        ev = ["BEGIN:VEVENT", f"UID:{g['game_id']}@{CAL_HOST}", f"DTSTAMP:{stamp}"]
+        ev = ["BEGIN:VEVENT", f"UID:{g['game_id']}@{UID_HOST}", f"DTSTAMP:{stamp}"]
         if tm:
             h = int(tm.group(1)) % 12 + (12 if (tm.group(3) or "PM").upper() == "PM" else 0)
             start = dt.datetime.combine(d, dt.time(h, int(tm.group(2))))

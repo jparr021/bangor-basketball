@@ -3850,6 +3850,16 @@
     },
     {
      "value": 9,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "date": "2026-12-17",
+     "opponent": "Brookwood",
+     "site": "away",
+     "season": "2026-27",
+     "game_id": "2026-27-07"
+    },
+    {
+     "value": 9,
      "name": "Brad Skaer",
      "player": "brad-skaer",
      "date": "2002-02-26",
@@ -8497,11 +8507,11 @@
      "gp": 48
     },
     {
-     "value": 119,
+     "value": 122,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 58
+     "gp": 59
     },
     {
      "value": 114,
@@ -8650,7 +8660,7 @@
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 58
+     "gp": 59
     },
     {
      "value": 73,
@@ -9056,11 +9066,11 @@
      "gp": 43
     },
     {
-     "value": 190,
+     "value": 191,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 58
+     "gp": 59
     },
     {
      "value": 179,
@@ -9268,11 +9278,11 @@
      "gp": 87
     },
     {
-     "value": 411,
+     "value": 417,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 58
+     "gp": 59
     }
    ],
    "tpm": [
@@ -9375,11 +9385,11 @@
      "gp": 57
     },
     {
-     "value": 47,
+     "value": 48,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 58
+     "gp": 59
     },
     {
      "value": 41,
@@ -9424,6 +9434,13 @@
      "gp": 61
     },
     {
+     "value": 33,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "season": "2024-25 to 2026-27",
+     "gp": 34
+    },
+    {
      "value": 32,
      "name": "Samuel Cropp",
      "player": "samuel-cropp",
@@ -9436,13 +9453,6 @@
      "player": "jaymeson-freit",
      "season": "2017-18 to 2018-19",
      "gp": 48
-    },
-    {
-     "value": 30,
-     "name": "Sawyer Jacobson",
-     "player": "sawyer-jacobson",
-     "season": "2024-25 to 2026-27",
-     "gp": 33
     },
     {
      "value": 28,
@@ -9559,11 +9569,11 @@
      "gp": 52
     },
     {
-     "value": 127,
+     "value": 130,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 58
+     "gp": 59
     },
     {
      "value": 119,
@@ -9587,18 +9597,18 @@
      "gp": 64
     },
     {
+     "value": 106,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "season": "2024-25 to 2026-27",
+     "gp": 34
+    },
+    {
      "value": 102,
      "name": "Dayne Langrehr",
      "player": "dayne-langrehr",
      "season": "2023-24 to 2025-26",
      "gp": 61
-    },
-    {
-     "value": 97,
-     "name": "Sawyer Jacobson",
-     "player": "sawyer-jacobson",
-     "season": "2024-25 to 2026-27",
-     "gp": 33
     },
     {
      "value": 95,
@@ -10352,14 +10362,6 @@
      "detail": "397-856"
     },
     {
-     "value": 0.462287,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 58,
-     "detail": "190-411"
-    },
-    {
      "value": 0.461176,
      "name": "Hank Reader",
      "player": "hank-reader",
@@ -10374,6 +10376,14 @@
      "season": "1993-94 to 1995-96",
      "gp": 58,
      "detail": "170-370"
+    },
+    {
+     "value": 0.459268,
+     "name": "Caleb Miedema",
+     "player": "caleb-miedema",
+     "season": "2015-16 to 2017-18",
+     "gp": 80,
+     "detail": "389-847"
     }
    ],
    "tp_pct": [
@@ -10434,12 +10444,12 @@
      "detail": "88-233"
     },
     {
-     "value": 0.370079,
+     "value": 0.369231,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 58,
-     "detail": "47-127"
+     "gp": 59,
+     "detail": "48-130"
     },
     {
      "value": 0.366795,
@@ -10514,12 +10524,12 @@
      "detail": "60-192"
     },
     {
-     "value": 0.309278,
+     "value": 0.311321,
      "name": "Sawyer Jacobson",
      "player": "sawyer-jacobson",
      "season": "2024-25 to 2026-27",
-     "gp": 33,
-     "detail": "30-97"
+     "gp": 34,
+     "detail": "33-106"
     },
     {
      "value": 0.30363,
@@ -12372,6 +12382,14 @@
      "site": "away",
      "season": "2026-27",
      "game_id": "2026-27-05"
+    },
+    {
+     "value": 10,
+     "date": "2026-12-17",
+     "opponent": "Brookwood",
+     "site": "away",
+     "season": "2026-27",
+     "game_id": "2026-27-07"
     }
    ],
    "tpa": [
@@ -12390,6 +12408,14 @@
      "site": "home",
      "season": "2025-26",
      "game_id": "2025-26-03"
+    },
+    {
+     "value": 38,
+     "date": "2026-12-17",
+     "opponent": "Brookwood",
+     "site": "away",
+     "season": "2026-27",
+     "game_id": "2026-27-07"
     },
     {
      "value": 37,
@@ -14818,6 +14844,11 @@
      "detail": "7-14"
     },
     {
+     "value": 60,
+     "season": "2026-27",
+     "detail": "1-6"
+    },
+    {
      "value": 58,
      "season": "1995-96",
      "detail": "10-11"
@@ -14826,11 +14857,6 @@
      "value": 57,
      "season": "1987-88",
      "detail": "0-0"
-    },
-    {
-     "value": 50,
-     "season": "2026-27",
-     "detail": "1-5"
     },
     {
      "value": 45,
@@ -14940,6 +14966,11 @@
      "detail": "15-8"
     },
     {
+     "value": 217,
+     "season": "2026-27",
+     "detail": "1-6"
+    },
+    {
      "value": 215,
      "season": "1995-96",
      "detail": "10-11"
@@ -14948,11 +14979,6 @@
      "value": 201,
      "season": "1991-92",
      "detail": "0-0"
-    },
-    {
-     "value": 179,
-     "season": "2026-27",
-     "detail": "1-5"
     },
     {
      "value": 154,
@@ -15682,9 +15708,9 @@
      "detail": "17-7"
     },
     {
-     "value": 4,
+     "value": 5,
      "season": "2026-27",
-     "detail": "1-5"
+     "detail": "1-6"
     }
    ],
    "fg_pct": [

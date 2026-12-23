@@ -8500,18 +8500,18 @@
      "gp": 46
     },
     {
+     "value": 125,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 60
+    },
+    {
      "value": 124,
      "name": "Jaymeson Freit",
      "player": "jaymeson-freit",
      "season": "2017-18 to 2018-19",
      "gp": 48
-    },
-    {
-     "value": 122,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 59
     },
     {
      "value": 114,
@@ -8660,7 +8660,7 @@
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 59
+     "gp": 60
     },
     {
      "value": 73,
@@ -9066,11 +9066,11 @@
      "gp": 43
     },
     {
-     "value": 191,
+     "value": 194,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 59
+     "gp": 60
     },
     {
      "value": 179,
@@ -9264,6 +9264,13 @@
      "gp": 78
     },
     {
+     "value": 428,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 60
+    },
+    {
      "value": 426,
      "name": "Eli Tucker",
      "player": "eli-tucker",
@@ -9276,13 +9283,6 @@
      "player": "canon-oheron",
      "season": "2011-12 to 2014-15",
      "gp": 87
-    },
-    {
-     "value": 417,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 59
     }
    ],
    "tpm": [
@@ -9378,18 +9378,18 @@
      "gp": 33
     },
     {
+     "value": 49,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 60
+    },
+    {
      "value": 48,
      "name": "Andy Kick",
      "player": "andy-kick",
      "season": "1985-86 to 1987-88",
      "gp": 57
-    },
-    {
-     "value": 48,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 59
     },
     {
      "value": 41,
@@ -9427,18 +9427,18 @@
      "gp": 40
     },
     {
+     "value": 36,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "season": "2024-25 to 2026-27",
+     "gp": 35
+    },
+    {
      "value": 35,
      "name": "Dayne Langrehr",
      "player": "dayne-langrehr",
      "season": "2023-24 to 2025-26",
      "gp": 61
-    },
-    {
-     "value": 33,
-     "name": "Sawyer Jacobson",
-     "player": "sawyer-jacobson",
-     "season": "2024-25 to 2026-27",
-     "gp": 34
     },
     {
      "value": 32,
@@ -9569,11 +9569,11 @@
      "gp": 52
     },
     {
-     "value": 130,
+     "value": 135,
      "name": "Alex Felch",
      "player": "alex-felch",
      "season": "2024-25 to 2026-27",
-     "gp": 59
+     "gp": 60
     },
     {
      "value": 119,
@@ -9581,6 +9581,13 @@
      "player": "mathieu-oesterle",
      "season": "2018-19 to 2021-22",
      "gp": 88
+    },
+    {
+     "value": 113,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "season": "2024-25 to 2026-27",
+     "gp": 35
     },
     {
      "value": 110,
@@ -9595,13 +9602,6 @@
      "player": "samuel-cropp",
      "season": "2021-22 to 2023-24",
      "gp": 64
-    },
-    {
-     "value": 106,
-     "name": "Sawyer Jacobson",
-     "player": "sawyer-jacobson",
-     "season": "2024-25 to 2026-27",
-     "gp": 34
     },
     {
      "value": 102,
@@ -10444,20 +10444,20 @@
      "detail": "88-233"
     },
     {
-     "value": 0.369231,
-     "name": "Alex Felch",
-     "player": "alex-felch",
-     "season": "2024-25 to 2026-27",
-     "gp": 59,
-     "detail": "48-130"
-    },
-    {
      "value": 0.366795,
      "name": "Brody Edwards",
      "player": "brody-edwards",
      "season": "2024-25 to 2025-26",
      "gp": 51,
      "detail": "95-259"
+    },
+    {
+     "value": 0.362963,
+     "name": "Alex Felch",
+     "player": "alex-felch",
+     "season": "2024-25 to 2026-27",
+     "gp": 60,
+     "detail": "49-135"
     },
     {
      "value": 0.359173,
@@ -10508,6 +10508,14 @@
      "detail": "38-119"
     },
     {
+     "value": 0.318584,
+     "name": "Sawyer Jacobson",
+     "player": "sawyer-jacobson",
+     "season": "2024-25 to 2026-27",
+     "gp": 35,
+     "detail": "36-113"
+    },
+    {
      "value": 0.316327,
      "name": "Eli Tucker",
      "player": "eli-tucker",
@@ -10522,14 +10530,6 @@
      "season": "1995-96 to 1997-98",
      "gp": 33,
      "detail": "60-192"
-    },
-    {
-     "value": 0.311321,
-     "name": "Sawyer Jacobson",
-     "player": "sawyer-jacobson",
-     "season": "2024-25 to 2026-27",
-     "gp": 34,
-     "detail": "33-106"
     },
     {
      "value": 0.30363,
@@ -12504,6 +12504,14 @@
      "site": "away",
      "season": "2026-27",
      "game_id": "2026-27-01"
+    },
+    {
+     "value": 29,
+     "date": "2026-12-21",
+     "opponent": "Westby",
+     "site": "home",
+     "season": "2026-27",
+     "game_id": "2026-27-08"
     },
     {
      "value": 28,
@@ -14839,14 +14847,14 @@
      "detail": "0-0"
     },
     {
+     "value": 66,
+     "season": "2026-27",
+     "detail": "1-7"
+    },
+    {
      "value": 61,
      "season": "1994-95",
      "detail": "7-14"
-    },
-    {
-     "value": 60,
-     "season": "2026-27",
-     "detail": "1-6"
     },
     {
      "value": 58,
@@ -14951,6 +14959,11 @@
      "detail": "13-8"
     },
     {
+     "value": 246,
+     "season": "2026-27",
+     "detail": "1-7"
+    },
+    {
      "value": 240,
      "season": "1996-97",
      "detail": "13-9"
@@ -14964,11 +14977,6 @@
      "value": 223,
      "season": "1993-94",
      "detail": "15-8"
-    },
-    {
-     "value": 217,
-     "season": "2026-27",
-     "detail": "1-6"
     },
     {
      "value": 215,
@@ -15708,9 +15716,9 @@
      "detail": "17-7"
     },
     {
-     "value": 5,
+     "value": 6,
      "season": "2026-27",
-     "detail": "1-6"
+     "detail": "1-7"
     }
    ],
    "fg_pct": [

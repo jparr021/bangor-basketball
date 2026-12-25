@@ -73,6 +73,6 @@ def write_downloads(sections):
                              c["title"], ("T-" if e["tied"] else "") + str(e["rank"]), e["display"], e.get("name") or "",
                              e.get("season") or (g or {}).get("season", ""), e.get("date") or (g or {}).get("date", ""),
                              e.get("opponent") or (g or {}).get("opponent", ""), e.get("detail") or "",
-                             {"book": "Record book", "news": "Newspaper"}.get(e.get("source"), "Stat sheets")])
+                             {"book": "Record book", "news": "Newspaper", "sheet": "1964-73 stat sheet"}.get(e.get("source"), "Stat sheets")])
     _dl_write("bangor-record-book.csv", ["Scope", "Period", "Category", "Rank", "Value", "Player", "Season", "Date",
                                          "Opponent", "Detail", "Source"], book)

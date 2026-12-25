@@ -88,6 +88,21 @@ class Lines(unittest.TestCase):
                 self.assertNotIn((r["season"], r["name"], r["honor"]), seen, "listed twice")
                 seen.add((r["season"], r["name"], r["honor"]))
 
+    def test_composite_careers(self):
+        seen = set()
+        for i, r in enumerate(rows("composite_careers.csv")[1], 2):
+            with self.subTest(line=i, name=r["name"]):
+                self.assertNotIn(r["name"], seen, "player listed twice")
+                seen.add(r["name"])
+                self.assertIn(r["coverage"], ("full", "from 1963-64", "through 1972-73"))
+                hold = set(filter(None, r["hold"].split("|")))
+                n = {k: int(r[k]) for k in ("seasons", "pts", "fgm", "fga", "ftm", "fta", "oreb", "dreb", "ast", "pf")}
+                self.assertLessEqual(n["ftm"], n["fta"])
+                if "fgm" not in hold:
+                    self.assertLessEqual(n["fgm"], n["fga"])
+                    if "pts" not in hold:  # the typist was off by a point on a few lines
+                        self.assertLessEqual(abs(2 * n["fgm"] + n["ftm"] - n["pts"]), 1)
+
     def test_same_names(self):
         roster = rows("rosters.csv")[1]
         on_rosters = ({(r["season"], r["name"].strip()) for r in roster}  # "D. Hussa #21" names one numbered line

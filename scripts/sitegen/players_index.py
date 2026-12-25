@@ -69,6 +69,37 @@ if os.path.exists(os.path.join(OV, "newspaper_stats.csv")):
 for _sl, _a in ARCHIVE.items():
     PLAYER_PAGES[_sl] = _a["name"]
 
+# Career totals from the typed 1963-64 to 1972-73 composite stat sheet (overrides/composite_careers.csv), for
+# players with no season stats. Numbers are as typed; a stat named in `hold` contradicts the rest of its row and
+# isn't shown. `coverage` is "full", or says which end of the career the sheet misses: those are never ranked.
+COMPOSITE = OrderedDict()
+COMPOSITE_SPAN = "1963–64 to 1972–73"
+if os.path.exists(os.path.join(OV, "composite_careers.csv")):
+    for _r in load(os.path.join(OV, "composite_careers.csv")):
+        _sl = _r["page"].strip() or slug(_r["name"])
+        if _sl not in ARCHIVE:
+            print(f"composite_careers.csv: {_r['name']} has no archive page ({_sl}), skipped")
+            continue
+        _hold = set(filter(None, _r["hold"].split("|")))
+        _c = {k: num(_r[k]) for k in ("pts", "fgm", "fga", "ftm", "fta", "oreb", "dreb", "ast", "pf")}
+        _c["reb"] = _c["oreb"] + _c["dreb"]
+        for _k in _hold:
+            _c[_k] = None
+        for _k, _m, _t in (("fg_pct", "fgm", "fga"), ("ft_pct", "ftm", "fta")):
+            _c[_k] = _c[_m] / _c[_t] if _c[_m] is not None and _c[_t] else None
+        _n, _cov = int(_r["seasons"]), _r["coverage"].strip()
+        # years played, only when the varsity rosters name him in as many seasons as the sheet counts
+        _yrs = sorted(r["season"] for r in ARCHIVE[_sl]["roster"] if "second team" not in (r.get("position") or "").lower()
+                      and "1963-64" <= r["season"] <= "1972-73")
+        for _h in ARCHIVE[_sl]["book"]:  # or the record book gives his years
+            _rng = re.search(r"(\d{4}-\d{2}) to (\d{4}-\d{2})", _h["season"])
+            if _rng and len(_season_span(*_rng.groups())) == _n:
+                _yrs = _season_span(*_rng.groups())
+        _count = f"{_n} season" + ("s" if _n != 1 else "")
+        COMPOSITE[_sl] = {**_c, "name": ARCHIVE[_sl]["name"], "slug": _sl, "n": _n, "held": bool(_hold),
+                          "full": _cov == "full", "coverage": _cov.replace("-", "–"),
+                          "years": f"{_yrs[0][:4]}–{season_end_year(_yrs[-1])}" if len(_yrs) == _n else _count}
+
 # Honors (overrides/honors.csv: season, name, honor, note): All-Conference picks, area and state honors, team
 # awards and captains, from the coach's season summaries. Each links to the player's page for that season:
 # the roster or stat-sheet player of that name, else a roster line with his initial ("L. Friell" for Lee Friell).

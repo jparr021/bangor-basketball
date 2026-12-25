@@ -135,6 +135,10 @@ def career_boards():
                            "years": prev.get("years") or career_years(h["season"]), "gp": gp,
                            "avg": fmt_avg(v, gp) if gp and stat != "gp" else "", "book": True, "active": False,
                            "avg_raw": v / int(gp) if gp and stat != "gp" else None, "avg_gp": int(gp or 0)}
+        for sl, c in COMPOSITE.items():  # whole careers from the 1963-64 to 1972-73 composite stat sheet
+            if c["full"] and c.get(stat) and sl not in entries:
+                entries[sl] = {"name": c["name"], "slug": sl, "value": c[stat], "years": c["years"], "gp": "", "avg": "",
+                               "book": False, "sheet": True, "active": False, "avg_raw": None, "avg_gp": 0}
         ranked = sorted(entries.values(), key=lambda e: (-e["value"], e["name"]))
         rank, prev_v = 0, None
         for i, e in enumerate(ranked):

@@ -144,10 +144,18 @@ ld=[ld_person(name, f"players/{sl}.html", image=(PLAYER_PHOTOS.get(sl) or {}).ge
                     lst.append(x)
         book_career = [{"stat": h["stat"], "value": fmt_int(h["value"]), "gp": h["gp"], "season": career_years(h["season"]),
                         "note": h["note"]} for h in a["book"] if h["period"] == "career" and h["value"]]
+        comp = COMPOSITE.get(sl)
         marks = {b["stat"]: b for b in book_career}
+        if comp:
+            for k in ("pts", "reb", "ast"):
+                if k not in marks and comp[k] is not None:
+                    marks[k] = {"value": fmt_int(comp[k]), "gp": "", "sub": f"{comp['n']} season{'s' if comp['n'] != 1 else ''}"
+                                if comp["full"] else comp["coverage"] + (" on" if comp["coverage"].startswith("from") else "")}
+            # the record book's totals that the sheet repeats are in the sheet's table already
+            book_career = [b for b in book_career if comp.get(b["stat"]) is None or fmt_int(comp[b["stat"]]) != b["value"]]
         tiles = [{"label": f"Career {lbl}", "value": marks[k]["value"],
                   "sub": (f"{fmt_avg(float(marks[k]['value'].replace(',', '')), int(marks[k]['gp']))} per game"
-                          if marks[k]["gp"] else "Record book")}
+                          if marks[k]["gp"] else marks[k].get("sub", "Record book"))}
                  for k, lbl in (("pts", "points"), ("reb", "rebounds"), ("ast", "assists")) if k in marks]
         gp = next((b["gp"] for b in book_career if b["gp"]), "")
         if gp:
@@ -163,7 +171,8 @@ ld=[ld_person(name, f"players/{sl}.html", image=(PLAYER_PHOTOS.get(sl) or {}).ge
         clips = [{**c, **{k: fmt_int(c[k]) for k, _ in clip_cols}} for c in clips]
         sources = [x for x, have in (("game programs and team photos" if any("program" in r["source"].lower() for r in a["roster"])
                                       else "team photos and line-ups", a["roster"]),
-                                     ("the Bangor record book", a["book"]), ("newspaper clippings", clips)) if have]
+                                     ("the Bangor record book", a["book"]),
+                                     ("a typed 1964–73 stat sheet", comp), ("newspaper clippings", clips)) if have]
         player_news = [{"outlet": f["outlet"], "title": f["title"], "access": f.get("access", ""),
                         "links": [{"kind": f["kind"], "url": f["url"]}], "published": f["published"], "g": None}
                        for f in FEATURES_BY_PLAYER.get(sl, [])]
@@ -182,7 +191,7 @@ ld=[ld_person(name, f"players/{sl}.html", image=(PLAYER_PHOTOS.get(sl) or {}).ge
         render("player_archive.html", f"players/{sl}.html", edit={"kind": "player", "name": a["name"], "slug": sl, "plain": slug(a["name"]) == sl},
 ld=[ld_person(a["name"], f"players/{sl}.html", image=(PLAYER_PHOTOS.get(sl) or {}).get("url"), years=years), ld_crumbs(("Players", "players/index.html"), (a["name"], f"players/{sl}.html"))],
                name=a["name"], years=years, numbers=numbers,
-               positions=positions, grad=grad, seasons=seasons, book_career=book_career, tiles=tiles, clips=clips,
+               positions=positions, grad=grad, seasons=seasons, book_career=book_career, comp=comp, comp_span=COMPOSITE_SPAN, tiles=tiles, clips=clips,
                clip_cols=clip_cols, record_badges=B["player"].get(sl, []), player_news=player_news, sources=sources,
                headshot=PLAYER_PHOTOS.get(sl), honors=HONORS_BY_PLAYER.get(sl, []), **sh)
     plist.sort(key=lambda p: p["name"].split()[-1] + " " + p["name"])

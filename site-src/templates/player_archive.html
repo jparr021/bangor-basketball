@@ -48,6 +48,21 @@
   </section>
   {% endif %}
 
+  {% if comp %}
+  {% macro n(v) %}{{ '—' if v is none else v | int }}{% endmacro %}
+  {% macro p(v) %}{{ '—' if v is none else '%.1f%%' | format(100 * v) }}{% endmacro %}
+  <section class="card">
+    <h2>{{ 'Career stats' if comp.full else 'Known stats' }}, {{ comp_span }}</h2>
+    <div class="scroll">
+    <table class="tbl stats compact">
+      <thead><tr><th class="num">Seasons</th><th class="num">PTS</th><th class="num">FG</th><th class="num">FG%</th><th class="num">FT</th><th class="num">FT%</th><th class="num">OREB</th><th class="num">DREB</th><th class="num">REB</th><th class="num">AST</th><th class="num">PF</th></tr></thead>
+      <tbody><tr><td class="num">{{ comp.n }}</td><td class="num strong">{{ n(comp.pts) }}</td><td class="num nowrap">{{ n(comp.fgm) }}-{{ n(comp.fga) }}</td><td class="num">{{ p(comp.fg_pct) }}</td><td class="num nowrap">{{ n(comp.ftm) }}-{{ n(comp.fta) }}</td><td class="num">{{ p(comp.ft_pct) }}</td><td class="num">{{ n(comp.oreb) }}</td><td class="num">{{ n(comp.dreb) }}</td><td class="num">{{ n(comp.reb) }}</td><td class="num">{{ n(comp.ast) }}</td><td class="num">{{ n(comp.pf) }}</td></tr></tbody>
+    </table>
+    </div>
+    <p class="note">Varsity totals from a typed stat sheet covering {{ comp_span }}. It doesn't list games played.{% if comp.coverage.startswith('from') %} Stats weren't kept before 1963–64, so any earlier varsity seasons aren't included.{% elif not comp.full %} It stops after 1972–73, so his 1973–74 season isn't included.{% endif %}{% if comp.held %} A dash marks a number on the sheet that doesn't agree with the rest of his line.{% endif %}</p>
+  </section>
+  {% endif %}
+
   {% if book_career %}
   <section class="card">
     <h2>Career, from the record book</h2>

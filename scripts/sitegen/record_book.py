@@ -226,6 +226,16 @@ def merged(scope, period, stat, kind):
                         "date": h["date"] or None, "season": h["season"], "opponent": h["opponent"] or None,
                         "gp": int(h["gp"]) if h["gp"] else None, "detail": h["note"],
                         "source": "news" if (h.get("source") or "").strip().lower() == "newspaper" else "book"})
+    # whole careers from the 1963-64 to 1972-73 composite stat sheet, unless the player's career is already listed
+    if (scope, period) == ("individual", "career"):
+        listed = {e.get("player") for e in entries}
+        for c in COMPOSITE.values():
+            need, made = {"fg_pct": ("fga", "fgm"), "ft_pct": ("fta", "ftm")}.get(stat, (None, None))
+            if not c["full"] or not c.get(stat) or c["slug"] in listed or (need and c[need] < MINS[f"career_{stat[:2]}"]):
+                continue
+            entries.append({"value": c[stat], "name": c["name"], "player": c["slug"], "date": None, "season": c["years"],
+                            "opponent": None, "gp": None, "source": "sheet",
+                            "detail": f"{fmt_int(c[made])}-{fmt_int(c[need])}" if need else ""})
     entries.sort(key=lambda e: e["value"], reverse=reverse)
     out, rank, prev = [], 0, None
     for idx, e in enumerate(entries):
@@ -283,6 +293,10 @@ def partial_known(stat):
             f"{seasons[0][:4]}–{season_end_year(seasons[-1])}"
         out.append({"name": c["name"], "slug": c["slug"] if c["slug"] in PLAYER_PAGES else None, "value": v,
                     "display": fmt_int(v), "span": span})
+    for c in COMPOSITE.values():  # careers that began before, or went on after, the 1963-73 composite sheet
+        if not c["full"] and c.get(stat) and slug(c["name"]) not in book:
+            out.append({"name": c["name"], "slug": c["slug"], "value": c[stat], "display": fmt_int(c[stat]),
+                        "span": c["coverage"] + (" on" if c["coverage"].startswith("from") else "")})
     return sorted(out, key=lambda e: (-e["value"], e["name"]))
 
 
@@ -324,7 +338,8 @@ def collect_badges(sections):
                      "title": c["title"], "abbr": BADGE_ABBR.get(c["stat"], c["title"]), "display": e["display"],
                      "period": period, "anchor": f"{sec['id']}-{c['stat']}", "season": e.get("season"),
                      "g": games_by_id.get(gid) if gid else None, "name": e.get("name"), "slug": e.get("player"),
-                     "book": e.get("source") == "book", "news": e.get("source") == "news"}
+                     "book": e.get("source") == "book", "news": e.get("source") == "news",
+                     "sheet": e.get("source") == "sheet"}
                 if scope == "team":
                     if period == "game" and gid:
                         out["game_team"][gid].append(b)

@@ -35,6 +35,7 @@ A static website with Bangor High School (WI) boys basketball history: every sea
 | `photos.csv` + `photos/` | Team photos and player headshots (see *Photos*). |
 | `grad_years.csv` | Class years (name, grad_year, note) for players the sheets don't give one for, or to fix an estimated year. Also on the admin page's *Class years* tab. |
 | `career_totals.csv` | Official career totals where the stat sheets are incomplete. |
+| `composite_careers.csv` | Varsity career totals for 1963–64 to 1972–73, from a typed composite stat sheet (transcribed in full, with its typing errors flagged, in `transcriptions/1964-73-composite-stats.xlsx`). Numbers are as typed. `page` is only for a player whose page address isn't his plain name. `coverage` is `full`, or `from 1963-64` / `through 1972-73` for a career that began earlier or went on later: those show on the player's page but aren't ranked. `hold` names stats (separated by `\|`) that contradict the rest of the line and aren't shown; `note` says why. Joe and Jerry Steigerwald, Dean and Doug Hussa and Curt Bosshard are on the sheet but left out until it's known which roster lines are theirs. |
 | `game_film.csv` | YouTube film for each game (filled by the film matcher, editable by hand). |
 | `site.json` | The corrections form link for the footer (see *Corrections form*). |
 | `media_guide.json` + `media_guide/` | The media guide's hand-written parts (quick facts, contacts, coaching staff, the coach's bio, player bios), and the guide's printed PDF (see *Media guide*). |

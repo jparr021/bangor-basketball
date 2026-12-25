@@ -72,6 +72,11 @@ for _sl, _a in ARCHIVE.items():
 # Career totals from the typed 1963-64 to 1972-73 composite stat sheet (overrides/composite_careers.csv), for
 # players with no season stats. Numbers are as typed; a stat named in `hold` contradicts the rest of its row and
 # isn't shown. `coverage` is "full", or says which end of the career the sheet misses: those are never ranked.
+def seasons_text(seasons):
+    """'1970-71 to 1971-72', or the one season."""
+    return seasons[0] + (f" to {seasons[-1]}" if len(seasons) > 1 else "")
+
+
 COMPOSITE = OrderedDict()
 COMPOSITE_SPAN = "1963–64 to 1972–73"
 if os.path.exists(os.path.join(OV, "composite_careers.csv")):
@@ -98,7 +103,31 @@ if os.path.exists(os.path.join(OV, "composite_careers.csv")):
         _count = f"{_n} season" + ("s" if _n != 1 else "")
         COMPOSITE[_sl] = {**_c, "name": ARCHIVE[_sl]["name"], "slug": _sl, "n": _n, "held": bool(_hold),
                           "full": _cov == "full", "coverage": _cov.replace("-", "–"),
-                          "years": f"{_yrs[0][:4]}–{season_end_year(_yrs[-1])}" if len(_yrs) == _n else _count}
+                          "years": f"{_yrs[0][:4]}–{season_end_year(_yrs[-1])}" if len(_yrs) == _n else _count,
+                          "seasons": _yrs if len(_yrs) == _n else [],
+                          "season": seasons_text(_yrs) if len(_yrs) == _n else _count}
+
+
+def book_seasons(h):
+    """The seasons of a record-book career mark. Where the book gives only a class year ("Class of 1996") and the
+    player's page accounts for his whole varsity career, that career ("1993-94 to 1995-96"); else the book's words."""
+    m = re.fullmatch(r"Class of (\d{4})", h["season"].strip())
+    if not m:
+        return h["season"]
+    sl = slug(h["name"])
+    count = re.search(r"(\d) varsity season", h["note"])
+    if sl in COMPOSITE and COMPOSITE[sl]["full"]:
+        yrs, whole = COMPOSITE[sl]["seasons"], True
+    elif sl in ARCHIVE:  # the varsity photos, without any year on the second team
+        yrs = sorted({r["season"] for r in ARCHIVE[sl]["roster"] if "second team" not in (r.get("position") or "").lower()})
+        whole = bool(count) and len(yrs) == int(count.group(1))
+    else:
+        yrs = sorted({r["season"] for r in ps_by_player.get(sl, [])})
+        whole = any(c["slug"] == sl and c.get("partial") != "Y" for c in pcareers) \
+            or bool(count) and len(yrs) == int(count.group(1))
+    if not whole or not yrs or season_end_year(yrs[-1]) != int(m.group(1)) or yrs != _season_span(yrs[0], yrs[-1]):
+        return h["season"]
+    return seasons_text(yrs)
 
 # Honors (overrides/honors.csv: season, name, honor, note): All-Conference picks, area and state honors, team
 # awards and captains, from the coach's season summaries. Each links to the player's page for that season:

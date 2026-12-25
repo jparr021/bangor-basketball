@@ -132,7 +132,7 @@ def career_boards():
             prev = entries.get(sl, {})
             gp = int(h["gp"]) if h["gp"] else prev.get("gp", "")
             entries[sl] = {"name": h["name"], "slug": sl if sl in PLAYER_PAGES else None, "value": v,
-                           "years": prev.get("years") or career_years(h["season"]), "gp": gp,
+                           "years": prev.get("years") or career_years(book_seasons(h)), "gp": gp,
                            "avg": fmt_avg(v, gp) if gp and stat != "gp" else "", "book": True, "active": False,
                            "avg_raw": v / int(gp) if gp and stat != "gp" else None, "avg_gp": int(gp or 0)}
         for sl, c in COMPOSITE.items():  # whole careers from the 1963-64 to 1972-73 composite stat sheet

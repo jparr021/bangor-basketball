@@ -223,7 +223,7 @@ def merged(scope, period, stat, kind):
         if dup:
             continue
         entries.append({"value": float(h["value"]), "name": h["name"] or None, "player": slug(h["name"]) if h["name"] else None,
-                        "date": h["date"] or None, "season": h["season"], "opponent": h["opponent"] or None,
+                        "date": h["date"] or None, "season": book_seasons(h) if period == "career" else h["season"], "opponent": h["opponent"] or None,
                         "gp": int(h["gp"]) if h["gp"] else None, "detail": h["note"],
                         "source": "news" if (h.get("source") or "").strip().lower() == "newspaper" else "book"})
     # whole careers from the 1963-64 to 1972-73 composite stat sheet, unless the player's career is already listed
@@ -233,7 +233,7 @@ def merged(scope, period, stat, kind):
             need, made = {"fg_pct": ("fga", "fgm"), "ft_pct": ("fta", "ftm")}.get(stat, (None, None))
             if not c["full"] or not c.get(stat) or c["slug"] in listed or (need and c[need] < MINS[f"career_{stat[:2]}"]):
                 continue
-            entries.append({"value": c[stat], "name": c["name"], "player": c["slug"], "date": None, "season": c["years"],
+            entries.append({"value": c[stat], "name": c["name"], "player": c["slug"], "date": None, "season": c["season"],
                             "opponent": None, "gp": None, "source": "sheet",
                             "detail": f"{fmt_int(c[made])}-{fmt_int(c[need])}" if need else ""})
     entries.sort(key=lambda e: e["value"], reverse=reverse)
@@ -296,7 +296,8 @@ def partial_known(stat):
     for c in COMPOSITE.values():  # careers that began before, or went on after, the 1963-73 composite sheet
         if not c["full"] and c.get(stat) and slug(c["name"]) not in book:
             out.append({"name": c["name"], "slug": c["slug"], "value": c[stat], "display": fmt_int(c[stat]),
-                        "span": c["coverage"] + (" on" if c["coverage"].startswith("from") else "")})
+                        "span": (", ".join(c["seasons"]) + (" only" if c["n"] == 1 else "")).replace("-", "–") if c["seasons"] else
+                        c["coverage"] + (" on" if c["coverage"].startswith("from") else "")})
     return sorted(out, key=lambda e: (-e["value"], e["name"]))
 
 

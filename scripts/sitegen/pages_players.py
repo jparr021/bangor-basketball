@@ -105,7 +105,7 @@ def player_pages(B):
                  f"{rows[0]['season'][:4]}–{season_end_year(rows[-1]['season'])}") if rows else "")
         if part:
             tiles = [(v, f"Points, {span}" if l == "Career points" else l) for v, l in tiles]
-        book_career = [{"stat": h["stat"], "value": fmt_int(h["value"]), "gp": h["gp"], "season": career_years(h["season"]),
+        book_career = [{"stat": h["stat"], "value": fmt_int(h["value"]), "gp": h["gp"], "season": career_years(book_seasons(h)),
                         "note": h["note"]}
                        for h in hist_records if h["scope"] == "individual" and h["period"] == "career" and h["value"]
                        and h["name"] and slug(h["name"]) == sl]
@@ -142,14 +142,14 @@ ld=[ld_person(name, f"players/{sl}.html", image=(PLAYER_PHOTOS.get(sl) or {}).ge
             for x, lst in ((num_, numbers), (pos, positions)):
                 if x and x not in lst:
                     lst.append(x)
-        book_career = [{"stat": h["stat"], "value": fmt_int(h["value"]), "gp": h["gp"], "season": career_years(h["season"]),
+        book_career = [{"stat": h["stat"], "value": fmt_int(h["value"]), "gp": h["gp"], "season": career_years(book_seasons(h)),
                         "note": h["note"]} for h in a["book"] if h["period"] == "career" and h["value"]]
         comp = COMPOSITE.get(sl)
         marks = {b["stat"]: b for b in book_career}
         if comp:
             for k in ("pts", "reb", "ast"):
                 if k not in marks and comp[k] is not None:
-                    marks[k] = {"value": fmt_int(comp[k]), "gp": "", "sub": f"{comp['n']} season{'s' if comp['n'] != 1 else ''}"
+                    marks[k] = {"value": fmt_int(comp[k]), "gp": "", "sub": comp["years"]
                                 if comp["full"] else comp["coverage"] + (" on" if comp["coverage"].startswith("from") else "")}
             # the record book's totals that the sheet repeats are in the sheet's table already
             book_career = [b for b in book_career if comp.get(b["stat"]) is None or fmt_int(comp[b["stat"]]) != b["value"]]

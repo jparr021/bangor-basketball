@@ -147,8 +147,8 @@ class Lines(unittest.TestCase):
     def test_photos_have_their_files(self):
         for i, r in enumerate(rows("photos.csv")[1], 2):
             with self.subTest(line=i, image=r["image"]):
-                self.assertIn(r["kind"], ("team", "player"))
-                if r["kind"] == "team":
+                self.assertIn(r["kind"], ("team", "player", "guide"))
+                if r["kind"] in ("team", "guide"):
                     self.assertRegex(r["season"], SEASON)
                 else:
                     self.assertTrue(r["player"].strip())

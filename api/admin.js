@@ -37,7 +37,7 @@ const game = (r, dateKey) => `${fmtDate(r[dateKey])} ${r.opponent}`;
 const TABLES = {
   photos: {
     path: "overrides/photos.csv", cols: ["kind", "season", "player", "image", "caption", "credit"],
-    label: (r) => (r.kind === "team" ? `${r.season} team photo` : `headshot of ${r.player}`),
+    label: (r) => (r.kind === "team" ? `${r.season} team photo` : r.kind === "guide" ? `${r.season} media guide cover photo` : `headshot of ${r.player}`),
   },
   news: {
     path: "overrides/news_stories.csv",

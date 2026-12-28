@@ -372,7 +372,7 @@
         thumb.src = local ? ROOT + "static/photos/" + p.image.replace(/\.[^.]+$/, "").toLowerCase().replace(/['.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") + ".jpg?t=" + Date.now() : p.image;
         thumb.onerror = function () { thumb.replaceWith(el("span", "admin-thumb muted small", "Publishing…")); };
         var info = el("div");
-        info.appendChild(el("strong", "", p.kind === "team" ? dash(p.season) + " team photo" : p.player));
+        info.appendChild(el("strong", "", p.kind === "team" ? dash(p.season) + " team photo" : p.kind === "guide" ? dash(p.season) + " media guide cover" : p.player));
         info.appendChild(el("span", "muted small", [p.kind === "player" ? "Headshot" : "", p.caption, p.credit ? "Photo: " + p.credit : ""].filter(Boolean).join(" · ")));
         var rm = el("button", "link-btn danger", "Remove"); rm.type = "button";
         rm.addEventListener("click", function () {

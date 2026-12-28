@@ -281,7 +281,7 @@ def media_guide(sections, opps):
                     [(_rec(cw, cl) if done else None, f"{label} record"), (len(roster), "Players"),
                      (f"{FACTS['w']:,}–{FACTS['l']:,}", "All-time record")])
     ctx = dict(pages=pages, season=season, label=label, coach_name=coach_name, through=through,
-               logo="static/img/cardinal.png", team_photo=(TEAM_PHOTOS.get(season) or [None])[0],
+               logo="static/img/cardinal.png", team_photo=(GUIDE_PHOTOS.get(season) or TEAM_PHOTOS.get(season) or [None])[0],
                school=quick[0][1], pdf_name=pdf_filename(season), **sh)
     render("media_guide_book.html", f"media-guide/{season}.html", **ctx)
     PAGES.remove(f"media-guide/{season}.html")  # the landing page is the one search engines should find
@@ -321,7 +321,7 @@ def mg_todo(cfg, roster, coach_bio, quick):
     nop = [p["name"] for p in roster if p["slug"] not in PLAYER_PHOTOS]
     if nop:
         missing.append(f"{len(nop)} headshot{'s' if len(nop) != 1 else ''}")
-    if not TEAM_PHOTOS.get(CURRENT):
+    if not (GUIDE_PHOTOS.get(CURRENT) or TEAM_PHOTOS.get(CURRENT)):
         missing.append("team photo")
     if missing:
         print("media guide: still to add (overrides/media_guide.json, overrides/photos.csv): " + ", ".join(missing))

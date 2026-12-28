@@ -110,7 +110,7 @@ Season pages have a spot for the team photo and player pages for a headshot. Unt
 
 **By hand:**
 1. Put the image file (JPEG, PNG or WebP, any size) in `overrides/photos/`.
-2. Add a line to `overrides/photos.csv`: `kind` (`team` or `player`), `season` (for a team photo, e.g. `1925-26`), `player` (for a headshot, the name as the site spells it), `image` (the file name, or a full `https://` link to a photo hosted elsewhere), and an optional `caption` and `credit`.
+2. Add a line to `overrides/photos.csv`: `kind` (`team`, `player`, or `guide` for a media guide cover that isn't the season's team photo), `season` (for a team or guide photo, e.g. `1925-26`), `player` (for a headshot, the name as the site spells it), `image` (the file name, or a full `https://` link to a photo hosted elsewhere), and an optional `caption` and `credit`.
 3. Rebuild. The build shrinks each photo to a web size (team photos 1,600 px wide, headshots 600 px) so pages stay fast. A season can have more than one team photo. A file listed but missing is skipped and named in the build log.
 
 Only add photos you have permission to share (your own, the school's, or with the photographer's OK).

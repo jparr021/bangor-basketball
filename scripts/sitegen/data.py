@@ -253,6 +253,7 @@ ANALYTICS = SETTINGS.get("vercel_analytics") is True and os.environ.get("VERCEL"
 PHOTO_DIR = os.path.join(OV, "photos")
 TEAM_PHOTOS = defaultdict(list)
 PLAYER_PHOTOS = {}
+GUIDE_PHOTOS = defaultdict(list)  # a media guide cover photo, when it isn't the season's team photo
 if os.path.exists(os.path.join(OV, "photos.csv")):
     for _r in load(os.path.join(OV, "photos.csv")):
         _img = (_r.get("image") or "").strip()
@@ -263,6 +264,8 @@ if os.path.exists(os.path.join(OV, "photos.csv")):
               "caption": (_r.get("caption") or "").strip(), "credit": (_r.get("credit") or "").strip()}
         if _kind == "team" and (_r.get("season") or "").strip():
             TEAM_PHOTOS[_r["season"].strip()].append(_p)
+        elif _kind == "guide" and (_r.get("season") or "").strip():
+            GUIDE_PHOTOS[_r["season"].strip()].append(_p)
         elif _kind == "player" and (_r.get("player") or "").strip():
             PLAYER_PHOTOS.setdefault(slug(canon(_r["player"])), _p)
 
@@ -273,7 +276,7 @@ def publish_photos():
     from PIL import Image, ImageOps
     out_dir = os.path.join(OUT, "static", "photos")
     os.makedirs(out_dir, exist_ok=True)
-    for photos, max_w in ((p for ps in TEAM_PHOTOS.values() for p in ps), 1600), (PLAYER_PHOTOS.values(), 600):
+    for photos, max_w in ((p for d in (TEAM_PHOTOS, GUIDE_PHOTOS) for ps in d.values() for p in ps), 1600), (PLAYER_PHOTOS.values(), 600):
         for p in list(photos):
             if not p["local"]:
                 continue
@@ -296,8 +299,9 @@ def publish_photos():
             with open(os.path.join(out_dir, name), "rb") as f:
                 v = hashlib.md5(f.read()).hexdigest()[:8]
             p["url"] = f"static/photos/{name}?v={v}"
-    for s in list(TEAM_PHOTOS):
-        TEAM_PHOTOS[s] = [p for p in TEAM_PHOTOS[s] if not p.get("missing")]
+    for d in (TEAM_PHOTOS, GUIDE_PHOTOS):
+        for s in list(d):
+            d[s] = [p for p in d[s] if not p.get("missing")]
     for k in [k for k, p in PLAYER_PHOTOS.items() if p.get("missing")]:
         del PLAYER_PHOTOS[k]
 

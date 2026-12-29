@@ -320,6 +320,13 @@ def coach_page_data(c):
                 continue
             a = agg.setdefault(r["slug"], {"name": r["name"], "slug": r["slug"], "pts": 0, "gp": 0, "seasons": []})
             a["pts"] += r["pts"]; a["gp"] += r.get("gp") or 0; a["seasons"].append(s)
+    # the stat sheets are missing games for some players: when a whole career was under this coach, use the
+    # record book's career total (overrides/career_totals.csv), so this list agrees with the career leaders
+    book_total = False
+    for sl, a in agg.items():
+        cr = career_by_player.get(sl) or {}
+        if "pts: " in (cr.get("override_note") or "") and set(cr["seasons"].split("|")) <= set(c["seasons"]):
+            a["pts"], a["gp"], book_total = cr["pts"], cr["gp"], True
     players = [{**a, "pts": fmt_int(a["pts"]), "avg": fmt_avg(a["pts"], a["gp"]),
                 "years": a["seasons"][0][:4] + "–" + str(season_end_year(a["seasons"][-1]))}
                for a in sorted(agg.values(), key=lambda a: -a["pts"])[:10]]
@@ -334,8 +341,8 @@ def coach_page_data(c):
                            f"{s['season'].replace('-', '–')}" + (f"\n{s['notes']}" if s["notes"] else "")}
                    for i, s in enumerate(seasons)]
     chart = charts.pct_columns(chart_items, f"{c['name']}'s winning percentage each season") if len(seasons) >= 2 else ""
-    return {"seasons": seasons, "playoff": playoff, "best": best, "players": players, "opps": opps, "chart": chart,
-            "data_games": len(data_gs)}
+    return {"seasons": seasons, "playoff": playoff, "best": best, "players": players, "book_total": book_total, "opps": opps,
+            "chart": chart, "data_games": len(data_gs)}
 
 
 # ---------------------------------------------------------------- graduating classes

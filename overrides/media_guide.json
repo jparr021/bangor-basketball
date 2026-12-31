@@ -3,15 +3,17 @@
   "facts": {
     "school": "Bangor High School",
     "location": "Bangor, Wisconsin",
-    "enrollment": "",
+    "enrollment": "225",
     "conference": "Scenic Bluffs",
-    "division": "",
-    "gym": "",
-    "capacity": ""
+    "division": "Division 4",
+    "gym": "Bangor High School",
+    "capacity": "950"
   },
   "head_coach": "",
   "coach_bio": "",
   "staff": [],
-  "contacts": [],
+  "contacts": [
+    {"role": "Athletic director", "name": "Shane Schmeling", "detail": "608-486-5265 · sschmeling@bangorsd.net"}
+  ],
   "players": {}
 }

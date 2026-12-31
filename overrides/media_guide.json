@@ -11,7 +11,12 @@
   },
   "head_coach": "",
   "coach_bio": "",
-  "staff": [],
+  "staff": [
+    {"name": "Ryan Schroeder", "role": "Varsity assistant"},
+    {"name": "Jeff Parr", "role": "Varsity assistant"},
+    {"name": "Tim Langrehr", "role": "JV coach"},
+    {"name": "Austin Hare", "role": "JVR coach"}
+  ],
   "contacts": [
     {"role": "Athletic director", "name": "Shane Schmeling", "detail": "608-486-5265 · sschmeling@bangorsd.net"}
   ],
